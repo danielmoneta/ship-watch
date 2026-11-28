@@ -1,112 +1,5 @@
 {
   "calls": {
-    "MSC AUDREY|QX645E": {
-      "call_id": "MSC AUDREY|QX645E",
-      "name": "MSC AUDREY",
-      "shipper": "MSC",
-      "voyage_in": "QX645E",
-      "voyage_out": "QX645E",
-      "status": "DEPARTED",
-      "eta": "2026-11-18T06:30:00+01:00",
-      "etd": "2026-11-20T03:00:00+01:00",
-      "ata": "2026-11-18T11:10:00+01:00",
-      "atd": "2026-11-20T03:30:00+01:00",
-      "phase": "departed",
-      "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
-      "listed": true,
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-11-20T03:00:01+01:00",
-        "found": false
-      },
-      "imo": "9540065",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636022450-msc-audrey",
-        "fetched_at": "2026-11-20T02:30:00+01:00",
-        "mmsi": "636022450",
-        "imo": "9540065",
-        "name": "MSC AUDREY",
-        "last_heard": "2026-11-19T18:27:00.000Z",
-        "position": {
-          "lat": 45.297,
-          "lon": 14.4045,
-          "at": "2026-11-19T19:23:00.000Z",
-          "status": null,
-          "speed_kn": null
-        },
-        "quay_distance_km": 4.67,
-        "at_quay": false,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-11-19T07:00:00.000Z",
-        "previous_port": {
-          "locode": "ITTRS",
-          "name": "Trieste",
-          "country": "Italy",
-          "arrived_at": "2026-11-14T04:51:54.473Z",
-          "departed_at": "2026-11-17T08:16:21.568Z",
-          "url": "https://shiptrail.io/port/ittrs-trieste"
-        },
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-11-18T09:21:13.000Z",
-            "departed_at": "2026-11-19T08:07:10.000Z"
-          },
-          {
-            "locode": "ITTRS",
-            "name": "Trieste",
-            "country": "Italy",
-            "arrived_at": "2026-11-14T04:51:54.473Z",
-            "departed_at": "2026-11-17T08:16:21.568Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-11-11T09:38:08.349Z",
-            "departed_at": "2026-11-13T05:49:31.671Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-11-10T17:12:55.328Z",
-            "departed_at": "2026-11-11T08:28:30.218Z"
-          },
-          {
-            "locode": "ILHFA",
-            "name": "Haifa",
-            "country": "Israel",
-            "arrived_at": "2026-11-05T08:14:19.342Z",
-            "departed_at": "2026-11-06T20:41:05.006Z"
-          },
-          {
-            "locode": "ILHFA",
-            "name": "Haifa",
-            "country": "Israel",
-            "arrived_at": "2026-11-05T06:28:46.424Z",
-            "departed_at": "2026-11-05T06:48:15.869Z"
-          }
-        ],
-        "particulars": {
-          "grossTonnage": 150783,
-          "netTonnage": 65402,
-          "deadweight": 135574,
-          "service": "Freight Ship"
-        },
-        "still_in_port": null
-      }
-    },
     "UNITY ONE|13": {
       "call_id": "UNITY ONE|13",
       "name": "UNITY ONE",
@@ -120,7 +13,7 @@
       "atd": "2026-11-23T12:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -239,7 +132,7 @@
       "atd": "2026-11-20T18:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -362,7 +255,7 @@
       "atd": "2026-11-21T11:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "imo": "9961350",
       "ais": {
@@ -477,7 +370,7 @@
       "atd": "2026-11-26T17:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-19T13:00:00+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -557,7 +450,7 @@
       "atd": "2026-11-27T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -658,7 +551,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -779,12 +672,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-quest-232061535",
-        "checked_at": "2026-11-28T23:30:00+01:00",
+        "checked_at": "2026-11-29T00:00:01+01:00",
         "found": true,
         "mmsi": "232061535",
         "distance_km": 4.3,
@@ -804,19 +697,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/232061535-cma-cgm-quest",
-        "fetched_at": "2026-11-28T23:00:00+01:00",
+        "fetched_at": "2026-11-29T00:00:01+01:00",
         "mmsi": "232061535",
         "imo": "9734159",
         "name": "CMA CGM QUEST",
-        "last_heard": "2026-11-28T21:44:48.000Z",
+        "last_heard": "2026-11-28T22:53:48.000Z",
         "position": {
-          "lat": 45.31941,
-          "lon": 14.45522,
-          "at": "2026-11-28T21:44:48.000Z",
+          "lat": 45.31948,
+          "lon": 14.45521,
+          "at": "2026-11-28T22:53:48.000Z",
           "status": "Moored",
-          "speed_kn": 0
+          "speed_kn": 0.1
         },
-        "quay_distance_km": 0.09,
+        "quay_distance_km": 0.08,
         "at_quay": true,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -904,17 +797,17 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-carmen-248039000",
-        "checked_at": "2026-11-28T23:30:00+01:00",
+        "checked_at": "2026-11-29T00:00:01+01:00",
         "found": true,
         "mmsi": "248039000",
         "distance_km": null,
-        "nav": "16.1 kn",
+        "nav": "16.2 kn",
         "destination_raw": "HRRJK",
         "destination": {
           "locode": "HRRJK",
@@ -982,17 +875,17 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-11-28T23:30:00+01:00",
+      "last_seen": "2026-11-29T00:00:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/sc-medford-636020667",
-        "checked_at": "2026-11-28T23:30:00+01:00",
+        "checked_at": "2026-11-29T00:00:01+01:00",
         "found": true,
         "mmsi": "636020667",
         "distance_km": null,
-        "nav": "8.5 kn",
+        "nav": "8.3 kn",
         "destination_raw": "HRRJK",
         "destination": {
           "locode": "HRRJK",
@@ -1085,6 +978,113 @@
           "registry": "Madeira",
           "portOfRegistry": "Madeira",
           "yardNumber": "216"
+        },
+        "still_in_port": null
+      }
+    },
+    "MSC AUDREY|QX645E": {
+      "call_id": "MSC AUDREY|QX645E",
+      "name": "MSC AUDREY",
+      "shipper": "MSC",
+      "voyage_in": "QX645E",
+      "voyage_out": "QX645E",
+      "status": "DEPARTED",
+      "eta": "2026-11-18T06:30:00+01:00",
+      "etd": "2026-11-20T03:00:00+01:00",
+      "ata": "2026-11-18T11:10:00+01:00",
+      "atd": "2026-11-20T03:30:00+01:00",
+      "phase": "departed",
+      "first_seen": "2026-11-16T16:12:47+01:00",
+      "last_seen": "2026-11-28T23:30:00+01:00",
+      "listed": false,
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-11-20T03:00:01+01:00",
+        "found": false
+      },
+      "imo": "9540065",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636022450-msc-audrey",
+        "fetched_at": "2026-11-20T02:30:00+01:00",
+        "mmsi": "636022450",
+        "imo": "9540065",
+        "name": "MSC AUDREY",
+        "last_heard": "2026-11-19T18:27:00.000Z",
+        "position": {
+          "lat": 45.297,
+          "lon": 14.4045,
+          "at": "2026-11-19T19:23:00.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 4.67,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-11-19T07:00:00.000Z",
+        "previous_port": {
+          "locode": "ITTRS",
+          "name": "Trieste",
+          "country": "Italy",
+          "arrived_at": "2026-11-14T04:51:54.473Z",
+          "departed_at": "2026-11-17T08:16:21.568Z",
+          "url": "https://shiptrail.io/port/ittrs-trieste"
+        },
+        "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-11-18T09:21:13.000Z",
+            "departed_at": "2026-11-19T08:07:10.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-11-14T04:51:54.473Z",
+            "departed_at": "2026-11-17T08:16:21.568Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-11-11T09:38:08.349Z",
+            "departed_at": "2026-11-13T05:49:31.671Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-11-10T17:12:55.328Z",
+            "departed_at": "2026-11-11T08:28:30.218Z"
+          },
+          {
+            "locode": "ILHFA",
+            "name": "Haifa",
+            "country": "Israel",
+            "arrived_at": "2026-11-05T08:14:19.342Z",
+            "departed_at": "2026-11-06T20:41:05.006Z"
+          },
+          {
+            "locode": "ILHFA",
+            "name": "Haifa",
+            "country": "Israel",
+            "arrived_at": "2026-11-05T06:28:46.424Z",
+            "departed_at": "2026-11-05T06:48:15.869Z"
+          }
+        ],
+        "particulars": {
+          "grossTonnage": 150783,
+          "netTonnage": 65402,
+          "deadweight": 135574,
+          "service": "Freight Ship"
         },
         "still_in_port": null
       }
