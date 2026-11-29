@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-20T03:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-20T04:15:01+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5631,6 +5620,17 @@
     },
     {
       "at": "2026-11-29T22:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "CMA CGM CARMEN"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-11-29T23:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
       "berth": [
