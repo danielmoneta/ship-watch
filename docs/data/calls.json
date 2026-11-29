@@ -13,7 +13,7 @@
       "atd": "2026-11-23T12:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -132,7 +132,7 @@
       "atd": "2026-11-20T18:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -255,7 +255,7 @@
       "atd": "2026-11-21T11:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "imo": "9961350",
       "ais": {
@@ -370,7 +370,7 @@
       "atd": "2026-11-26T17:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-19T13:00:00+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -450,7 +450,7 @@
       "atd": "2026-11-27T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -551,7 +551,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -672,7 +672,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -797,26 +797,26 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-carmen-248039000",
-        "checked_at": "2026-11-29T07:30:00+01:00",
+        "checked_at": "2026-11-29T07:37:29+01:00",
         "found": true,
         "mmsi": "248039000",
-        "distance_km": 2,
-        "nav": "5.3 kn",
+        "distance_km": 4.4,
+        "nav": "Stopped",
         "destination_raw": "HRRJK",
         "destination": {
           "locode": "HRRJK",
           "name": "Rijeka, Croatia"
         },
         "destination_kind": "ais_destination",
-        "berth_consistent": false,
-        "last_report": "2026-11-29T05:26:00.000Z",
-        "nearest_port_label": null,
+        "berth_consistent": true,
+        "last_report": "2026-11-29T06:29:00.000Z",
+        "nearest_port_label": "Kostrena",
         "imo": "9997000"
       },
       "trail": {
@@ -884,13 +884,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-11-29T07:30:00+01:00",
+      "last_seen": "2026-11-29T07:37:29+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/sc-medford-636020667",
-        "checked_at": "2026-11-29T07:30:00+01:00",
+        "checked_at": "2026-11-29T07:37:29+01:00",
         "found": true,
         "mmsi": "636020667",
         "distance_km": null,
