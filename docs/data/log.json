@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-19T21:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 15,
-      "berth": [
-        "UNITY ONE",
-        "MSC AUDREY"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-19T22:30:01+01:00",
       "terminal_ok": true,
       "rows": 15,
@@ -5653,6 +5641,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-11-29T08:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "CMA CGM CARMEN"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6118,6 +6117,14 @@
       "name": "CMA CGM CARMEN",
       "at": "2026-11-29T06:45:00+01:00",
       "observed": "2026-11-29T06:45:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM CARMEN|PHX010E19",
+      "name": "CMA CGM CARMEN",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-11-29T08:45:00+01:00"
     }
   ]
 }
