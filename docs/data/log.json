@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-20T09:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "MSC CAITLIN II",
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-20T10:45:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5629,6 +5617,17 @@
         "CMA CGM CARMEN"
       ],
       "events": 2,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-11-30T07:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "CMA CGM CARMEN"
+      ],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
