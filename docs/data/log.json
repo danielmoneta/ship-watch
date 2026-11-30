@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-20T11:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "MSC CAITLIN II",
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-20T12:00:01+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5625,6 +5613,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-11-30T10:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "CMA CGM CARMEN"
+      ],
+      "events": 3,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6114,6 +6113,27 @@
       "from": "2026-11-30T22:30:00+01:00",
       "to": "2026-12-01T14:30:00+01:00",
       "observed": "2026-11-30T06:45:00+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "MSC CAITLIN II|AH647A",
+      "name": "MSC CAITLIN II",
+      "at": "2026-12-03T22:30:00+01:00",
+      "observed": "2026-11-30T10:15:00+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "MSC FAITH|QX646E",
+      "name": "MSC FAITH",
+      "at": "2026-12-06T14:30:00+01:00",
+      "observed": "2026-11-30T10:15:00+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "CMA CGM EUGENIE|PHX030E19",
+      "name": "CMA CGM EUGENIE",
+      "at": "2026-12-08T06:30:00+01:00",
+      "observed": "2026-11-30T10:15:00+01:00"
     }
   ]
 }
