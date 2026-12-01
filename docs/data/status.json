@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T18:30:01+01:00",
+  "generated_at": "2026-12-01T19:00:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=21.11.2026&to=22.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-01T18:30:01+01:00",
-    "last_attempt_at": "2026-12-01T18:30:01+01:00",
+    "fetched_at": "2026-12-01T19:00:00+01:00",
+    "last_attempt_at": "2026-12-01T19:00:00+01:00",
     "rows": 10,
     "error": null
   },
@@ -32,7 +32,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/sc-medford-636020667",
-        "checked_at": "2026-12-01T18:30:01+01:00",
+        "checked_at": "2026-12-01T19:00:00+01:00",
         "found": true,
         "mmsi": "636020667",
         "distance_km": 1.5,
@@ -249,25 +249,25 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T18:30:01+01:00",
+        "checked_at": "2026-12-01T19:00:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-01T18:00:01+01:00",
+        "fetched_at": "2026-12-01T19:00:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-01T16:58:32.000Z",
+        "last_heard": "2026-12-01T17:58:23.000Z",
         "position": {
-          "lat": 45.45022,
-          "lon": 13.2676,
-          "at": "2026-12-01T16:58:32.000Z",
+          "lat": 45.56169,
+          "lon": 13.4895,
+          "at": "2026-12-01T17:58:23.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 11.8
+          "speed_kn": 11.5
         },
-        "quay_distance_km": 93.82,
+        "quay_distance_km": 79.94,
         "at_quay": false,
         "destination_raw": "MTMAR > SIKOP",
         "bound_for": {
@@ -340,7 +340,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-          "retrieved_at": "2026-12-01T18:00:01+01:00",
+          "retrieved_at": "2026-12-01T19:00:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -1003,8 +1003,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-01T18:30:01+01:00",
-      "last_attempt_at": "2026-12-01T18:30:01+01:00",
+      "fetched_at": "2026-12-01T19:00:00+01:00",
+      "last_attempt_at": "2026-12-01T19:00:00+01:00",
       "error": null,
       "summary": "47 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 29
@@ -1013,8 +1013,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-01T18:30:01+01:00",
-      "last_attempt_at": "2026-12-01T18:30:01+01:00",
+      "fetched_at": "2026-12-01T19:00:00+01:00",
+      "last_attempt_at": "2026-12-01T19:00:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1025,8 +1025,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-01T18:30:01+01:00",
-      "last_attempt_at": "2026-12-01T18:30:01+01:00",
+      "fetched_at": "2026-12-01T19:00:00+01:00",
+      "last_attempt_at": "2026-12-01T19:00:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1112,6 +1112,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-01T19:30:01+01:00",
+  "next_check_at": "2026-12-01T20:00:00+01:00",
   "stale_grace_minutes": 100
 }
