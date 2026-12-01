@@ -13,7 +13,7 @@
       "atd": "2026-11-23T12:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -132,7 +132,7 @@
       "atd": "2026-11-26T17:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-19T13:00:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -212,7 +212,7 @@
       "atd": "2026-11-27T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -313,7 +313,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -434,7 +434,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -559,7 +559,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -633,19 +633,19 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T23:00:01+01:00",
+        "checked_at": "2026-12-01T23:30:01+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-01T22:30:00+01:00",
+        "fetched_at": "2026-12-01T23:30:01+01:00",
         "mmsi": "636020667",
         "imo": "9275103",
         "name": "SC MEDFORD",
@@ -742,13 +742,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T23:00:01+01:00",
+        "checked_at": "2026-12-01T23:30:01+01:00",
         "found": false
       },
       "trail": {
@@ -848,12 +848,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T23:00:01+01:00",
+        "checked_at": "2026-12-01T23:30:01+01:00",
         "found": false
       },
       "imo": "9842085",
@@ -942,7 +942,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-01T23:00:01+01:00",
+      "last_seen": "2026-12-01T23:30:01+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH645A": {
