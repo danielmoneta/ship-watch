@@ -1,0 +1,108 @@
+{
+  "imo": "9842085",
+  "name": "MSC FAITH",
+  "aliases": [],
+  "mmsi": "636019213",
+  "fields": {
+    "flag": {
+      "value": "Liberia",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "high"
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "Flexport Atlas / FleetMon (via search summary)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9842085/mmsi:636019213/name:msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2019,
+      "source": "Shiptrail + Wikipedia (MSC Josseline-class)",
+      "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 366,
+      "source": "Shiptrail (AIS dimensions)",
+      "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium",
+      "note": "AIS dimension; search summaries give about 365.9 m"
+    },
+    "beam_m": {
+      "value": 48,
+      "source": "Shiptrail (AIS dimensions)",
+      "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium"
+    },
+    "teu": {
+      "value": 14336,
+      "source": "Wikipedia (MSC Josseline-class) + Flexport (via search summary)",
+      "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium",
+      "note": "Maximum theoretical capacity; other listings give 14,300 or 14,436"
+    },
+    "gross_tonnage": {
+      "value": 141000,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium",
+      "note": "Search summaries give 140,976"
+    },
+    "deadweight_t": {
+      "value": 158463,
+      "source": "TrustedDocks (via search summary)",
+      "source_url": "https://www.trusteddocks.com/vessel/9842085-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "low",
+      "note": "Single source via search summary"
+    },
+    "builder": {
+      "value": "Hyundai Heavy Industries",
+      "source": "Wikipedia (MSC Josseline-class) + Shipspotting (via search summary)",
+      "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "high"
+    },
+    "operator": {
+      "value": "MSC",
+      "source": "Search summary of tracker listings",
+      "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium"
+    },
+    "owner": {
+      "value": "MSC (Mediterranean Shipping Company)",
+      "source": "Search summary of tracker listings",
+      "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "low",
+      "note": "Registered owner company not confirmed"
+    },
+    "callsign": {
+      "value": "D5TM2",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+      "retrieved_at": "2026-12-01T19:50:00+01:00",
+      "confidence": "medium"
+    }
+  },
+  "facts": [],
+  "photo": null,
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-01T19:50:00+01:00",
+    "missing": [
+      "photo",
+      "class"
+    ],
+    "notes": "IMO 9842085 / MMSI 636019213 from Shiptrail, confirmed by search results (Flexport, FleetMon, Wikipedia Josseline-class). No Commons photo under IMO or name."
+  }
+}
