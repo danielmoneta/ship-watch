@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-21T11:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-11-21T12:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5527,6 +5514,19 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-01T19:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 1,
+      "research_needed": [
+        "MSC FAITH"
+      ],
+      "errors": []
     }
   ],
   "events": [
@@ -6084,6 +6084,13 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-01T18:00:01+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "SC MEDFORD|153W",
+      "name": "SC MEDFORD",
+      "at": "2026-12-01T19:40:00+01:00",
+      "observed": "2026-12-01T19:45:00+01:00"
     }
   ]
 }
