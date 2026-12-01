@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-21T12:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-11-21T12:31:53+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5526,6 +5513,17 @@
       "research_needed": [
         "MSC FAITH"
       ],
+      "errors": []
+    },
+    {
+      "at": "2026-12-01T20:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 0,
+      "research_needed": [],
       "errors": []
     }
   ],
