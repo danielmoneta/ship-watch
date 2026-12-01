@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-21T13:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-21T14:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5525,6 +5514,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-01T21:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6089,6 +6089,14 @@
       "name": "SC MEDFORD",
       "at": "2026-12-01T19:40:00+01:00",
       "observed": "2026-12-01T19:45:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "SC MEDFORD|153W",
+      "name": "SC MEDFORD",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-01T21:45:00+01:00"
     }
   ]
 }
