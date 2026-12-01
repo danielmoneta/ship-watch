@@ -1,20 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-21T09:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CMA CGM ALTAMIRA",
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-11-21T10:00:01+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5544,6 +5530,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-01T18:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6093,6 +6088,14 @@
       "name": "CMA CGM CARMEN",
       "at": "2026-12-01T17:30:00+01:00",
       "observed": "2026-12-01T16:45:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM CARMEN|PHX010E19",
+      "name": "CMA CGM CARMEN",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-01T18:00:01+01:00"
     }
   ]
 }
