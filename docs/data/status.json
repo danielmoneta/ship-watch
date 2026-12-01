@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T07:00:01+01:00",
+  "generated_at": "2026-12-01T07:30:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=21.11.2026&to=22.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-01T07:00:01+01:00",
-    "last_attempt_at": "2026-12-01T07:00:01+01:00",
+    "fetched_at": "2026-12-01T07:30:00+01:00",
+    "last_attempt_at": "2026-12-01T07:30:00+01:00",
     "rows": 10,
     "error": null
   },
@@ -30,13 +30,13 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-01T07:00:01+01:00",
+          "checked_at": "2026-12-01T07:30:00+01:00",
           "found": false
         },
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/248039000-cma-cgm-carmen",
-          "fetched_at": "2026-12-01T06:30:01+01:00",
+          "fetched_at": "2026-12-01T07:30:00+01:00",
           "mmsi": "248039000",
           "imo": "9997000",
           "name": "CMA CGM CARMEN",
@@ -93,7 +93,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/248039000-cma-cgm-carmen",
-            "retrieved_at": "2026-12-01T06:30:01+01:00",
+            "retrieved_at": "2026-12-01T07:30:00+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -216,7 +216,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/sc-medford-636020667",
-        "checked_at": "2026-12-01T07:00:01+01:00",
+        "checked_at": "2026-12-01T07:30:00+01:00",
         "found": true,
         "mmsi": "636020667",
         "distance_km": 4.1,
@@ -233,19 +233,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-01T06:30:01+01:00",
+        "fetched_at": "2026-12-01T07:30:00+01:00",
         "mmsi": "636020667",
         "imo": "9275103",
         "name": "SC MEDFORD",
-        "last_heard": "2026-12-01T05:23:30.000Z",
+        "last_heard": "2026-12-01T05:35:24.000Z",
         "position": {
-          "lat": 45.27958,
-          "lon": 14.39903,
-          "at": "2026-12-01T05:23:30.000Z",
+          "lat": 45.28005,
+          "lon": 14.39856,
+          "at": "2026-12-01T05:35:24.000Z",
           "status": "At anchor",
-          "speed_kn": 0.1
+          "speed_kn": 0.2
         },
-        "quay_distance_km": 6.25,
+        "quay_distance_km": 6.24,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -318,7 +318,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-          "retrieved_at": "2026-12-01T06:30:01+01:00",
+          "retrieved_at": "2026-12-01T07:30:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -433,7 +433,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T07:00:01+01:00",
+        "checked_at": "2026-12-01T07:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -1222,8 +1222,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-01T07:00:01+01:00",
-      "last_attempt_at": "2026-12-01T07:00:01+01:00",
+      "fetched_at": "2026-12-01T07:30:00+01:00",
+      "last_attempt_at": "2026-12-01T07:30:00+01:00",
       "error": null,
       "summary": "46 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 28
@@ -1232,8 +1232,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-01T07:00:01+01:00",
-      "last_attempt_at": "2026-12-01T07:00:01+01:00",
+      "fetched_at": "2026-12-01T07:30:00+01:00",
+      "last_attempt_at": "2026-12-01T07:30:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1244,8 +1244,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-01T07:00:01+01:00",
-      "last_attempt_at": "2026-12-01T07:00:01+01:00",
+      "fetched_at": "2026-12-01T07:30:00+01:00",
+      "last_attempt_at": "2026-12-01T07:30:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1332,6 +1332,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-01T08:00:01+01:00",
+  "next_check_at": "2026-12-01T08:30:00+01:00",
   "stale_grace_minutes": 100
 }
