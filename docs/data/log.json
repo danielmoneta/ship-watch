@@ -1,20 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-21T07:01:45+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CMA CGM ALTAMIRA",
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-11-21T07:15:01+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5563,6 +5549,17 @@
     },
     {
       "at": "2026-12-01T14:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "CMA CGM CARMEN"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-01T15:00:00+01:00",
       "terminal_ok": true,
       "rows": 10,
       "berth": [
