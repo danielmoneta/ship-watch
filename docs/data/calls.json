@@ -13,7 +13,7 @@
       "atd": "2026-11-23T12:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -132,7 +132,7 @@
       "atd": "2026-11-26T17:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-19T13:00:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -212,7 +212,7 @@
       "atd": "2026-11-27T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -313,7 +313,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -434,7 +434,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -559,7 +559,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -633,13 +633,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T21:45:00+01:00",
+        "checked_at": "2026-12-01T22:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -742,31 +742,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T21:45:00+01:00",
+        "checked_at": "2026-12-01T22:00:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-01T21:00:01+01:00",
+        "fetched_at": "2026-12-01T22:00:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-01T19:58:13.000Z",
+        "last_heard": "2026-12-01T20:57:03.000Z",
         "position": {
-          "lat": 45.5654,
-          "lon": 13.68344,
-          "at": "2026-12-01T19:58:13.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 2
+          "lat": 45.55316,
+          "lon": 13.73549,
+          "at": "2026-12-01T20:57:03.000Z",
+          "status": "Moored",
+          "speed_kn": 0
         },
-        "quay_distance_km": 66.05,
+        "quay_distance_km": 61.8,
         "at_quay": false,
         "destination_raw": "MTMAR > SIKOP",
         "bound_for": {
@@ -775,15 +775,15 @@
           "country": "Slovenia"
         },
         "destination_eta": "2026-12-01T19:00:00.000Z",
-        "previous_port": {
-          "locode": "MTMLA",
-          "name": "Valletta",
-          "country": "Malta",
-          "arrived_at": "2026-11-28T11:15:04.000Z",
-          "departed_at": "2026-11-29T05:35:14.000Z",
-          "url": "https://shiptrail.io/port/mtmla-valletta"
-        },
+        "previous_port": null,
         "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-01T20:46:12.000Z",
+            "departed_at": null
+          },
           {
             "locode": "MTMLA",
             "name": "Valletta",
@@ -818,13 +818,6 @@
             "country": "Croatia",
             "arrived_at": "2026-11-18T16:05:20.000Z",
             "departed_at": "2026-11-19T10:51:19.000Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-11-17T08:09:03.000Z",
-            "departed_at": "2026-11-18T03:26:50.000Z"
           }
         ],
         "particulars": {
@@ -836,7 +829,10 @@
           "portOfRegistry": "Monrovia",
           "yardNumber": "338"
         },
-        "still_in_port": null
+        "still_in_port": {
+          "locode": "SIKOP",
+          "name": "Koper"
+        }
       }
     },
     "MSC FAITH|QX646E": {
@@ -852,31 +848,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-01T21:45:00+01:00",
+        "checked_at": "2026-12-01T22:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-01T21:00:01+01:00",
+        "fetched_at": "2026-12-01T22:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
         "name": "MSC FAITH",
-        "last_heard": "2026-12-01T19:58:27.000Z",
+        "last_heard": "2026-12-01T20:58:36.000Z",
         "position": {
-          "lat": 44.30266,
-          "lon": 13.95573,
-          "at": "2026-12-01T19:58:27.000Z",
+          "lat": 44.49763,
+          "lon": 13.77778,
+          "at": "2026-12-01T20:58:36.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 13.8
+          "speed_kn": 13.9
         },
-        "quay_distance_km": 119.77,
+        "quay_distance_km": 105.84,
         "at_quay": false,
         "destination_raw": "ITTRS",
         "bound_for": {
@@ -946,7 +942,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-01T21:45:00+01:00",
+      "last_seen": "2026-12-01T22:00:00+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH645A": {
