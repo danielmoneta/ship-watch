@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-22T02:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-11-22T03:00:00+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5509,6 +5496,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-02T13:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6081,6 +6079,14 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-01T21:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC FAITH|QX646E",
+      "name": "MSC FAITH",
+      "from": "2026-12-07T06:30:00+01:00",
+      "to": "2026-12-07T14:30:00+01:00",
+      "observed": "2026-12-02T13:00:01+01:00"
     }
   ]
 }
