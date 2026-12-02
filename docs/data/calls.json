@@ -13,7 +13,7 @@
       "atd": "2026-11-23T12:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -132,7 +132,7 @@
       "atd": "2026-11-26T17:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-19T13:00:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -212,7 +212,7 @@
       "atd": "2026-11-27T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -313,7 +313,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -434,7 +434,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -559,7 +559,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -633,13 +633,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-02T05:30:00+01:00",
+        "checked_at": "2026-12-02T06:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -742,31 +742,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-02T05:30:00+01:00",
+        "checked_at": "2026-12-02T06:00:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-02T05:00:00+01:00",
+        "fetched_at": "2026-12-02T06:00:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-02T03:54:06.000Z",
+        "last_heard": "2026-12-02T04:54:09.000Z",
         "position": {
-          "lat": 45.55306,
-          "lon": 13.73554,
-          "at": "2026-12-02T03:54:06.000Z",
+          "lat": 45.55315,
+          "lon": 13.73558,
+          "at": "2026-12-02T04:54:09.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
-        "quay_distance_km": 61.79,
+        "quay_distance_km": 61.8,
         "at_quay": false,
         "destination_raw": "MTMAR > SIKOP",
         "bound_for": {
@@ -848,31 +848,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-02T05:30:00+01:00",
+        "checked_at": "2026-12-02T06:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636019213-msc-f",
-        "fetched_at": "2026-12-02T05:00:00+01:00",
+        "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+        "fetched_at": "2026-12-02T06:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
-        "name": "MSC F",
-        "last_heard": "2026-12-02T03:58:25.000Z",
+        "name": "MSC FAITH",
+        "last_heard": "2026-12-02T04:58:15.000Z",
         "position": {
-          "lat": 45.6382,
-          "lon": 13.61033,
-          "at": "2026-12-02T03:58:25.000Z",
+          "lat": 45.63791,
+          "lon": 13.6021,
+          "at": "2026-12-02T04:58:15.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 0.9
+          "speed_kn": 0.8
         },
-        "quay_distance_km": 74.72,
+        "quay_distance_km": 75.27,
         "at_quay": false,
         "destination_raw": "ITTRS",
         "bound_for": {
@@ -881,15 +881,15 @@
           "country": "Italy"
         },
         "destination_eta": "2026-12-02T04:00:00.000Z",
-        "previous_port": {
-          "locode": "ILHFA",
-          "name": "Haifa",
-          "country": "Israel",
-          "arrived_at": "2026-11-25T10:31:51.000Z",
-          "departed_at": "2026-11-25T21:10:37.000Z",
-          "url": "https://shiptrail.io/port/ilhfa-haifa"
-        },
+        "previous_port": null,
         "recent_calls": [
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-12-02T04:42:26.000Z",
+            "departed_at": null
+          },
           {
             "locode": "ILHFA",
             "name": "Haifa",
@@ -919,8 +919,17 @@
             "departed_at": "2026-11-23T09:32:41.000Z"
           }
         ],
-        "particulars": null,
-        "still_in_port": null
+        "particulars": {
+          "built": "2019",
+          "grossTonnage": 141000,
+          "netTonnage": 65266,
+          "service": "Freight Ship",
+          "registry": "Liberia"
+        },
+        "still_in_port": {
+          "locode": "ITTRS",
+          "name": "Trieste"
+        }
       }
     },
     "CMA CGM EUGENIE|PHX030E19": {
@@ -936,7 +945,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-02T05:30:00+01:00",
+      "last_seen": "2026-12-02T06:00:00+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH645A": {
