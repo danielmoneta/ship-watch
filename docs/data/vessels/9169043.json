@@ -72,11 +72,11 @@
   "facts": [],
   "research": {
     "status": "partial",
-    "researched_at": "2026-11-18T17:00:37+01:00",
+    "researched_at": "2026-12-02T17:30:00+01:00",
     "missing": [
       "teu",
       "photo"
     ],
-    "notes": "TEU only from one source (Flexport, 1,388) and sources conflict on size; omitted. No Commons photo."
+    "notes": "TEU only from one source (Flexport Atlas, 1,388; MagicPort/Maritime Optima disagree on deadweight), omitted. No Commons photo under IMO or name (rechecked 2026-12-02)."
   }
 }
