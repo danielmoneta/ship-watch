@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-21T16:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-21T16:30:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5517,6 +5506,17 @@
     },
     {
       "at": "2026-12-02T00:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-02T01:00:00+01:00",
       "terminal_ok": true,
       "rows": 10,
       "berth": [
