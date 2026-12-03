@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-22T15:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-22T16:00:00+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5470,6 +5459,17 @@
       "research_needed": [
         "CMA CGM EUGENIE"
       ],
+      "errors": []
+    },
+    {
+      "at": "2026-12-03T06:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "MSC CAITLIN II"
+      ],
+      "events": 0,
+      "research_needed": [],
       "errors": []
     }
   ],
