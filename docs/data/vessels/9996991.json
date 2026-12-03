@@ -1,0 +1,88 @@
+{
+  "imo": "9996991",
+  "name": "CMA CGM EUGENIE",
+  "aliases": [],
+  "mmsi": "249920000",
+  "fields": {
+    "flag": {
+      "value": "Malta",
+      "source": "Shiptrail (AIS)",
+      "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail and web search summaries agree."
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "Flexport Atlas (via web search summary)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9996991/mmsi:249920000/name:cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "medium"
+    },
+    "length_m": {
+      "value": 366,
+      "source": "Shiptrail (AIS dimensions); Maritime Optima",
+      "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "high"
+    },
+    "beam_m": {
+      "value": 51,
+      "source": "Shiptrail (AIS dimensions); Maritime Optima",
+      "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "high"
+    },
+    "callsign": {
+      "value": "9HA6435",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2025,
+      "source": "Flexport Atlas (via web search summary)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9996991/mmsi:249920000/name:cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "low",
+      "note": "Search summary only."
+    },
+    "teu": {
+      "value": 15000,
+      "source": "Flexport Atlas (via web search summary)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9996991/mmsi:249920000/name:cma-cgm-eugenie",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "low",
+      "note": "Single source; naming-ceremony reports describe a 15,000 TEU dual-fuel methanol ship."
+    },
+    "owner": {
+      "value": "EUGENIE 2792 BAIL 23 SAS",
+      "source": "MagicPort (via web search summary)",
+      "source_url": "https://magicport.ai/owners-managers/france/eugenie-2792-bail-23-sas",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "low",
+      "note": "Search summary only."
+    },
+    "operator": {
+      "value": "CMA CGM",
+      "source": "MagicPort (via web search summary)",
+      "source_url": "https://magicport.ai/vessels/container/cma-cgm-eugenie-mmsi-249920000",
+      "retrieved_at": "2026-12-03T12:00:00+01:00",
+      "confidence": "low",
+      "note": "Commercial manager CMA CGM SA; ISM manager CMA SHIPS SAS."
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-03T12:00:00+01:00",
+    "missing": [
+      "gross_tonnage",
+      "builder",
+      "photo"
+    ],
+    "notes": "IMO 9996991 confirmed by Shiptrail and web search (Flexport, Maritime Optima, MarineLink, Tradlinx). Last AIS 2026-11-21 near Port Said. No Commons photo found. Most particulars from search summaries only."
+  }
+}
