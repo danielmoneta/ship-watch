@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T06:30:00+01:00",
+  "generated_at": "2026-12-03T07:00:01+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=23.11.2026&to=24.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-03T06:30:00+01:00",
-    "last_attempt_at": "2026-12-03T06:30:00+01:00",
+    "fetched_at": "2026-12-03T07:00:01+01:00",
+    "last_attempt_at": "2026-12-03T07:00:01+01:00",
     "rows": 10,
     "error": null
   },
@@ -20,7 +20,7 @@
         "shipper": "MSC",
         "voyage_in": "AH647A",
         "voyage_out": "AH647A",
-        "status": "ARRIVED",
+        "status": "UNDER OPS",
         "eta": "2026-12-03T06:30:00+01:00",
         "etd": "2026-12-03T22:30:00+01:00",
         "ata": "2026-12-03T06:00:00+01:00",
@@ -30,13 +30,13 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-03T06:30:00+01:00",
+          "checked_at": "2026-12-03T07:00:01+01:00",
           "found": false
         },
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-          "fetched_at": "2026-12-03T06:00:00+01:00",
+          "fetched_at": "2026-12-03T07:00:01+01:00",
           "mmsi": "636018323",
           "imo": "9169043",
           "name": "MSC CAITLIN II",
@@ -121,7 +121,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-            "retrieved_at": "2026-12-03T06:00:00+01:00",
+            "retrieved_at": "2026-12-03T07:00:01+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -231,22 +231,22 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-03T06:30:00+01:00",
+        "checked_at": "2026-12-03T07:00:01+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-03T06:00:00+01:00",
+        "fetched_at": "2026-12-03T07:00:01+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
         "name": "MSC FAITH",
-        "last_heard": "2026-12-03T04:58:05.000Z",
+        "last_heard": "2026-12-03T05:58:01.000Z",
         "position": {
-          "lat": 45.62819,
-          "lon": 13.75903,
-          "at": "2026-12-03T04:58:05.000Z",
+          "lat": 45.62824,
+          "lon": 13.75906,
+          "at": "2026-12-03T05:58:01.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -433,7 +433,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-03T06:30:00+01:00",
+        "checked_at": "2026-12-03T07:00:01+01:00",
         "found": false
       },
       "imo": "9996991",
@@ -1172,8 +1172,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-03T06:30:00+01:00",
-      "last_attempt_at": "2026-12-03T06:30:00+01:00",
+      "fetched_at": "2026-12-03T07:00:01+01:00",
+      "last_attempt_at": "2026-12-03T07:00:01+01:00",
       "error": null,
       "summary": "47 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 32
@@ -1182,8 +1182,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-03T06:30:00+01:00",
-      "last_attempt_at": "2026-12-03T06:30:00+01:00",
+      "fetched_at": "2026-12-03T07:00:01+01:00",
+      "last_attempt_at": "2026-12-03T07:00:01+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1194,20 +1194,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-03T06:30:00+01:00",
-      "last_attempt_at": "2026-12-03T06:30:00+01:00",
+      "fetched_at": "2026-12-03T07:00:01+01:00",
+      "last_attempt_at": "2026-12-03T07:00:01+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "departed",
-      "call_id": "CMA CGM CARMEN|PHX010E19",
-      "name": "CMA CGM CARMEN",
-      "at": "2026-12-01T17:30:00+01:00",
-      "observed": "2026-12-01T16:45:01+01:00"
-    },
     {
       "type": "status_changed",
       "call_id": "CMA CGM CARMEN|PHX010E19",
@@ -1276,11 +1269,19 @@
       "name": "MSC CAITLIN II",
       "at": "2026-12-03T06:00:00+01:00",
       "observed": "2026-12-03T06:15:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MSC CAITLIN II|AH647A",
+      "name": "MSC CAITLIN II",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-03T07:00:01+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-03T07:30:00+01:00",
+  "next_check_at": "2026-12-03T08:00:01+01:00",
   "stale_grace_minutes": 100
 }
