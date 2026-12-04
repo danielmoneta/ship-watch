@@ -1,0 +1,108 @@
+{
+  "imo": "9304746",
+  "name": "MSC ANTWERP III",
+  "aliases": [],
+  "mmsi": "636021517",
+  "fields": {
+    "type": {
+      "value": "Container ship",
+      "source": "VesselFinder; Shiptrail",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9304746",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "high"
+    },
+    "flag": {
+      "value": "Liberia",
+      "source": "Shiptrail (AIS); VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail particulars list Malta as registry; AIS and VesselFinder show Liberia."
+    },
+    "year_built": {
+      "value": 2005,
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 211,
+      "source": "Shiptrail (AIS); Flexport Atlas (via web search)",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "high"
+    },
+    "beam_m": {
+      "value": 29,
+      "source": "Shiptrail (AIS broadcast)",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "medium"
+    },
+    "teu": {
+      "value": 2490,
+      "source": "Flexport Atlas, as reported in a web search summary",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9304746/mmsi:636021517/name:msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "low",
+      "note": "Single source, seen only through a search summary."
+    },
+    "gross_tonnage": {
+      "value": 27059,
+      "source": "Shiptrail; Flexport Atlas (via web search)",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "high"
+    },
+    "deadweight_t": {
+      "value": 37924,
+      "source": "Flexport Atlas, as reported in a web search summary",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9304746/mmsi:636021517/name:msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "low",
+      "note": "MagicPort gives 34,444 t; sources disagree."
+    },
+    "builder": {
+      "value": "Howaldtswerke-Deutsche Werft",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "5LEI3",
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "high"
+    },
+    "former_names": {
+      "value": [
+        "Antwerp Trader"
+      ],
+      "source": "Italian ship register page (via web search)",
+      "source_url": "https://www.naviecapitani.it/gallerie%20navi/Containers/schede%20navi/A/AN/Antwerp%20Trader.htm",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "low",
+      "note": "Single search-result snippet."
+    },
+    "operator": {
+      "value": "MSC",
+      "source": "MSC name and MSC Shipmanagement (via web search)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9304746/mmsi:636021517/name:msc-antwerp-iii",
+      "retrieved_at": "2026-12-04T08:35:00+01:00",
+      "confidence": "low"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-04T08:35:00+01:00",
+    "missing": [
+      "photo"
+    ],
+    "notes": "Identity confirmed by Shiptrail and VesselFinder/Flexport (IMO 9304746, MMSI 636021517). No photo on Wikimedia Commons under IMO or name."
+  }
+}
