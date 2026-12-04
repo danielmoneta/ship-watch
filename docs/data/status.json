@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T11:00:00+01:00",
+  "generated_at": "2026-12-04T11:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=24.11.2026&to=25.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-04T11:00:00+01:00",
-    "last_attempt_at": "2026-12-04T11:00:00+01:00",
+    "fetched_at": "2026-12-04T11:15:00+01:00",
+    "last_attempt_at": "2026-12-04T11:15:00+01:00",
     "rows": 14,
     "error": null
   },
@@ -31,7 +31,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-04T11:00:00+01:00",
+        "checked_at": "2026-12-04T11:15:00+01:00",
         "found": false
       },
       "imo": "9842085",
@@ -233,7 +233,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-eugenie-249920000",
-        "checked_at": "2026-12-04T11:00:00+01:00",
+        "checked_at": "2026-12-04T11:15:00+01:00",
         "found": true,
         "mmsi": "249920000",
         "distance_km": 2168,
@@ -396,14 +396,28 @@
       }
     },
     {
+      "call_id": "CMA CGM SAHARA|BMS0P0E19",
+      "name": "CMA CGM SAHARA",
+      "shipper": "CMA",
+      "voyage_in": "BMS0P0E19",
+      "voyage_out": "BMS0P0E19",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-10T22:30:00+01:00",
+      "etd": "2026-12-11T14:30:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "profile": null
+    },
+    {
       "call_id": "MSC ANTWERP III|AH648A",
       "name": "MSC ANTWERP III",
       "shipper": "MSC",
       "voyage_in": "AH648A",
       "voyage_out": "AH648A",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-09T06:30:00+01:00",
-      "etd": "2026-12-09T22:30:00+01:00",
+      "eta": "2026-12-11T14:30:00+01:00",
+      "etd": "2026-12-12T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
@@ -510,14 +524,14 @@
       "profile": null
     },
     {
-      "call_id": "CMA CGM SAHARA|BMS0P0E19",
-      "name": "CMA CGM SAHARA",
-      "shipper": "CMA",
-      "voyage_in": "BMS0P0E19",
-      "voyage_out": "BMS0P0E19",
+      "call_id": "MSC SALERNO|QX648E",
+      "name": "MSC SALERNO",
+      "shipper": "MSC",
+      "voyage_in": "QX648E",
+      "voyage_out": "QX648E",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-09T22:30:00+01:00",
-      "etd": "2026-12-10T14:30:00+01:00",
+      "eta": "2026-12-12T06:30:00+01:00",
+      "etd": "2026-12-13T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
@@ -530,26 +544,12 @@
       "voyage_in": "154W",
       "voyage_out": "154E",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-10T14:30:00+01:00",
-      "etd": "2026-12-11T14:30:00+01:00",
+      "eta": "2026-12-13T06:30:00+01:00",
+      "etd": "2026-12-14T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "imo": "9275103",
-      "profile": null
-    },
-    {
-      "call_id": "MSC SALERNO|QX648E",
-      "name": "MSC SALERNO",
-      "shipper": "MSC",
-      "voyage_in": "QX648E",
-      "voyage_out": "QX648E",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-12T06:30:00+01:00",
-      "etd": "2026-12-13T06:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
       "profile": null
     },
     {
@@ -1168,18 +1168,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-04T11:00:00+01:00",
-      "last_attempt_at": "2026-12-04T11:00:00+01:00",
+      "fetched_at": "2026-12-04T11:15:00+01:00",
+      "last_attempt_at": "2026-12-04T11:15:00+01:00",
       "error": null,
-      "summary": "51 vessels reported within 15 km in the last 24 hours",
+      "summary": "49 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 27
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-04T11:00:00+01:00",
-      "last_attempt_at": "2026-12-04T11:00:00+01:00",
+      "fetched_at": "2026-12-04T11:15:00+01:00",
+      "last_attempt_at": "2026-12-04T11:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1190,35 +1190,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-04T11:00:00+01:00",
-      "last_attempt_at": "2026-12-04T11:00:00+01:00",
+      "fetched_at": "2026-12-04T11:15:00+01:00",
+      "last_attempt_at": "2026-12-04T11:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "arrived",
-      "call_id": "MSC CAITLIN II|AH647A",
-      "name": "MSC CAITLIN II",
-      "at": "2026-12-03T06:00:00+01:00",
-      "observed": "2026-12-03T06:15:00+01:00"
-    },
-    {
-      "type": "status_changed",
-      "call_id": "MSC CAITLIN II|AH647A",
-      "name": "MSC CAITLIN II",
-      "from": "ARRIVED",
-      "to": "UNDER OPS",
-      "observed": "2026-12-03T07:00:01+01:00"
-    },
-    {
-      "type": "departed",
-      "call_id": "MSC CAITLIN II|AH647A",
-      "name": "MSC CAITLIN II",
-      "at": "2026-12-03T20:30:00+01:00",
-      "observed": "2026-12-03T20:00:00+01:00"
-    },
     {
       "type": "status_changed",
       "call_id": "MSC CAITLIN II|AH647A",
@@ -1269,11 +1247,35 @@
       "from": "2026-12-16T22:30:00+01:00",
       "to": "2026-12-09T04:00:00+01:00",
       "observed": "2026-12-04T11:00:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM SAHARA|BMS0P0E19",
+      "name": "CMA CGM SAHARA",
+      "from": "2026-12-09T22:30:00+01:00",
+      "to": "2026-12-10T22:30:00+01:00",
+      "observed": "2026-12-04T11:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "from": "2026-12-09T06:30:00+01:00",
+      "to": "2026-12-11T14:30:00+01:00",
+      "observed": "2026-12-04T11:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "SC MEDFORD|154W",
+      "name": "SC MEDFORD",
+      "from": "2026-12-10T14:30:00+01:00",
+      "to": "2026-12-13T06:30:00+01:00",
+      "observed": "2026-12-04T11:15:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-04T12:00:00+01:00",
+  "next_check_at": "2026-12-04T12:15:00+01:00",
   "stale_grace_minutes": 100
 }
