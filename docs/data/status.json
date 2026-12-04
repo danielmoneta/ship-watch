@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T15:00:00+01:00",
+  "generated_at": "2026-12-04T16:00:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=24.11.2026&to=25.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-04T15:00:00+01:00",
-    "last_attempt_at": "2026-12-04T15:00:00+01:00",
+    "fetched_at": "2026-12-04T16:00:00+01:00",
+    "last_attempt_at": "2026-12-04T16:00:00+01:00",
     "rows": 14,
     "error": null
   },
@@ -31,34 +31,34 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-04T15:00:00+01:00",
+        "checked_at": "2026-12-04T16:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636019213-msc-f-de-p-8-f-6a",
-        "fetched_at": "2026-12-04T15:00:00+01:00",
+        "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+        "fetched_at": "2026-12-04T16:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
-        "name": "MSC F@DE@P@@8@F?6A/",
-        "last_heard": "2026-12-04T13:58:09.000Z",
+        "name": "MSC FAITH",
+        "last_heard": "2026-12-04T14:58:12.000Z",
         "position": {
           "lat": 45.62823,
-          "lon": 13.75904,
-          "at": "2026-12-04T13:58:09.000Z",
+          "lon": 13.75907,
+          "at": "2026-12-04T14:58:12.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
         "quay_distance_km": 64.15,
         "at_quay": false,
-        "destination_raw": "ITVCE",
+        "destination_raw": "ITTRS",
         "bound_for": {
-          "locode": "ITVCE",
-          "name": "Venezia",
+          "locode": "ITTRS",
+          "name": "Trieste",
           "country": "Italy"
         },
-        "destination_eta": "2026-12-01T17:00:00.000Z",
+        "destination_eta": "2026-12-02T04:00:00.000Z",
         "previous_port": null,
         "still_in_port": {
           "locode": "ITTRS",
@@ -233,11 +233,11 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-eugenie-249920000",
-        "checked_at": "2026-12-04T15:00:00+01:00",
+        "checked_at": "2026-12-04T16:00:00+01:00",
         "found": true,
         "mmsi": "249920000",
-        "distance_km": 2103,
-        "nav": "12.1 kn",
+        "distance_km": 2084,
+        "nav": "12.6 kn",
         "destination_raw": "HRRJK",
         "destination": {
           "locode": "HRRJK",
@@ -251,7 +251,7 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-04T15:00:00+01:00",
+        "fetched_at": "2026-12-04T16:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
@@ -301,7 +301,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-          "retrieved_at": "2026-12-04T15:00:00+01:00",
+          "retrieved_at": "2026-12-04T16:00:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -1168,18 +1168,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-04T15:00:00+01:00",
-      "last_attempt_at": "2026-12-04T15:00:00+01:00",
+      "fetched_at": "2026-12-04T16:00:00+01:00",
+      "last_attempt_at": "2026-12-04T16:00:00+01:00",
       "error": null,
-      "summary": "47 vessels reported within 15 km in the last 24 hours",
-      "vessels_listed": 27
+      "summary": "43 vessels reported within 15 km in the last 24 hours",
+      "vessels_listed": 28
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-04T15:00:00+01:00",
-      "last_attempt_at": "2026-12-04T15:00:00+01:00",
+      "fetched_at": "2026-12-04T16:00:00+01:00",
+      "last_attempt_at": "2026-12-04T16:00:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1190,8 +1190,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-04T15:00:00+01:00",
-      "last_attempt_at": "2026-12-04T15:00:00+01:00",
+      "fetched_at": "2026-12-04T16:00:00+01:00",
+      "last_attempt_at": "2026-12-04T16:00:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1276,6 +1276,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-04T16:00:00+01:00",
+  "next_check_at": "2026-12-04T17:00:00+01:00",
   "stale_grace_minutes": 100
 }
