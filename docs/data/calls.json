@@ -13,7 +13,7 @@
       "atd": "2026-11-26T17:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-19T13:00:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -93,7 +93,7 @@
       "atd": "2026-11-27T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-16T16:12:47+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -194,7 +194,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -315,7 +315,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -440,7 +440,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -514,7 +514,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -636,7 +636,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -759,39 +759,39 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-04T14:00:00+01:00",
+        "checked_at": "2026-12-04T15:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-04T14:00:00+01:00",
+        "source_url": "https://shiptrail.io/vessel/636019213-msc-f-de-p-8-f-6a",
+        "fetched_at": "2026-12-04T15:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
-        "name": "MSC FAITH",
-        "last_heard": "2026-12-04T12:58:12.000Z",
+        "name": "MSC F@DE@P@@8@F?6A/",
+        "last_heard": "2026-12-04T13:58:09.000Z",
         "position": {
-          "lat": 45.62822,
-          "lon": 13.75897,
-          "at": "2026-12-04T12:58:12.000Z",
+          "lat": 45.62823,
+          "lon": 13.75904,
+          "at": "2026-12-04T13:58:09.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
         "quay_distance_km": 64.15,
         "at_quay": false,
-        "destination_raw": "ITTRS",
+        "destination_raw": "ITVCE",
         "bound_for": {
-          "locode": "ITTRS",
-          "name": "Trieste",
+          "locode": "ITVCE",
+          "name": "Venezia",
           "country": "Italy"
         },
-        "destination_eta": "2026-12-02T04:00:00.000Z",
+        "destination_eta": "2026-12-01T17:00:00.000Z",
         "previous_port": null,
         "recent_calls": [
           {
@@ -837,13 +837,7 @@
             "departed_at": "2026-11-23T09:32:41.000Z"
           }
         ],
-        "particulars": {
-          "built": "2019",
-          "grossTonnage": 141000,
-          "netTonnage": 65266,
-          "service": "Freight Ship",
-          "registry": "Liberia"
-        },
+        "particulars": null,
         "still_in_port": {
           "locode": "ITTRS",
           "name": "Trieste"
@@ -863,15 +857,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-eugenie-249920000",
-        "checked_at": "2026-12-04T14:00:00+01:00",
+        "checked_at": "2026-12-04T15:00:00+01:00",
         "found": true,
         "mmsi": "249920000",
-        "distance_km": 2118,
+        "distance_km": 2103,
         "nav": "12.1 kn",
         "destination_raw": "HRRJK",
         "destination": {
@@ -886,7 +880,7 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-04T14:00:00+01:00",
+        "fetched_at": "2026-12-04T15:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
@@ -941,7 +935,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true
     },
     "MSC ANTWERP III|AH648A": {
@@ -957,7 +951,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -1066,7 +1060,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true
     },
     "SC MEDFORD|154W": {
@@ -1082,7 +1076,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -1099,7 +1093,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-04T14:00:00+01:00",
+      "last_seen": "2026-12-04T15:00:00+01:00",
       "listed": true
     },
     "UNITY ONE|13": {
