@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T08:30:01+01:00",
+  "generated_at": "2026-12-04T08:41:03+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=24.11.2026&to=25.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-04T08:30:01+01:00",
-    "last_attempt_at": "2026-12-04T08:30:01+01:00",
+    "fetched_at": "2026-12-04T08:41:03+01:00",
+    "last_attempt_at": "2026-12-04T08:41:03+01:00",
     "rows": 14,
     "error": null
   },
@@ -31,7 +31,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-04T08:30:01+01:00",
+        "checked_at": "2026-12-04T08:41:03+01:00",
         "found": false
       },
       "imo": "9842085",
@@ -233,10 +233,211 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-04T08:30:01+01:00",
+        "checked_at": "2026-12-04T08:41:03+01:00",
         "found": false
       },
-      "profile": null
+      "imo": "9304746",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+        "fetched_at": "2026-12-04T08:41:03+01:00",
+        "mmsi": "636021517",
+        "imo": "9304746",
+        "name": "MSC ANTWERP III",
+        "last_heard": "2026-12-04T07:40:28.000Z",
+        "position": {
+          "lat": 36.10032,
+          "lon": 14.96886,
+          "at": "2026-12-04T07:40:28.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 6.9
+        },
+        "quay_distance_km": 1026.09,
+        "at_quay": false,
+        "destination_raw": "MTMAR",
+        "bound_for": {
+          "locode": "MTMAR",
+          "name": "Marsaxlokk",
+          "country": "Malta"
+        },
+        "destination_eta": "2026-12-04T13:00:00.000Z",
+        "previous_port": {
+          "locode": "ITGIT",
+          "name": "Gioia Tauro",
+          "country": "Italy",
+          "arrived_at": "2026-12-01T15:57:00.000Z",
+          "departed_at": "2026-12-03T14:16:34.000Z",
+          "url": "https://shiptrail.io/port/itgit-gioia-tauro"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "ITGIT",
+            "name": "Gioia Tauro",
+            "country": "Italy",
+            "arrived_at": "2026-12-01T15:57:00.000Z",
+            "departed_at": "2026-12-03T14:16:34.000Z"
+          },
+          {
+            "locode": "ITVCE",
+            "name": "Venezia",
+            "country": "Italy",
+            "arrived_at": "2026-11-26T16:36:42.097Z",
+            "departed_at": "2026-11-29T08:51:05.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-11-25T05:40:40.000Z",
+            "departed_at": "2026-11-25T22:50:44.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-11-25T03:51:52.848Z",
+            "departed_at": "2026-11-25T04:52:53.725Z"
+          },
+          {
+            "locode": "ITTLY",
+            "name": "Porto San Vitale",
+            "country": "Italy",
+            "arrived_at": "2026-11-21T09:27:15.000Z",
+            "departed_at": "2026-11-21T17:21:18.000Z"
+          },
+          {
+            "locode": "ITTLY",
+            "name": "Porto San Vitale",
+            "country": "Italy",
+            "arrived_at": "2026-11-21T07:15:26.000Z",
+            "departed_at": "2026-11-21T07:51:25.000Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Gioia Tauro",
+          "locode": "ITGIT",
+          "country": "Italy",
+          "arrived_at": "2026-12-01T16:57:00+01:00",
+          "departed_at": "2026-12-03T15:16:34+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+          "retrieved_at": "2026-12-04T08:41:03+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": {
+        "imo": "9304746",
+        "name": "MSC ANTWERP III",
+        "aliases": [],
+        "mmsi": "636021517",
+        "fields": {
+          "type": {
+            "value": "Container ship",
+            "source": "VesselFinder; Shiptrail",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9304746",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "high"
+          },
+          "flag": {
+            "value": "Liberia",
+            "source": "Shiptrail (AIS); VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "high",
+            "note": "Shiptrail particulars list Malta as registry; AIS and VesselFinder show Liberia."
+          },
+          "year_built": {
+            "value": 2005,
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "high"
+          },
+          "length_m": {
+            "value": 211,
+            "source": "Shiptrail (AIS); Flexport Atlas (via web search)",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "high"
+          },
+          "beam_m": {
+            "value": 29,
+            "source": "Shiptrail (AIS broadcast)",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "medium"
+          },
+          "teu": {
+            "value": 2490,
+            "source": "Flexport Atlas, as reported in a web search summary",
+            "source_url": "https://atlas.flexport.com/vessel/imo:9304746/mmsi:636021517/name:msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "low",
+            "note": "Single source, seen only through a search summary."
+          },
+          "gross_tonnage": {
+            "value": 27059,
+            "source": "Shiptrail; Flexport Atlas (via web search)",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "high"
+          },
+          "deadweight_t": {
+            "value": 37924,
+            "source": "Flexport Atlas, as reported in a web search summary",
+            "source_url": "https://atlas.flexport.com/vessel/imo:9304746/mmsi:636021517/name:msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "low",
+            "note": "MagicPort gives 34,444 t; sources disagree."
+          },
+          "builder": {
+            "value": "Howaldtswerke-Deutsche Werft",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "5LEI3",
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "high"
+          },
+          "former_names": {
+            "value": [
+              "Antwerp Trader"
+            ],
+            "source": "Italian ship register page (via web search)",
+            "source_url": "https://www.naviecapitani.it/gallerie%20navi/Containers/schede%20navi/A/AN/Antwerp%20Trader.htm",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "low",
+            "note": "Single search-result snippet."
+          },
+          "operator": {
+            "value": "MSC",
+            "source": "MSC name and MSC Shipmanagement (via web search)",
+            "source_url": "https://atlas.flexport.com/vessel/imo:9304746/mmsi:636021517/name:msc-antwerp-iii",
+            "retrieved_at": "2026-12-04T08:35:00+01:00",
+            "confidence": "low"
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "partial",
+          "researched_at": "2026-12-04T08:35:00+01:00",
+          "missing": [
+            "photo"
+          ],
+          "notes": "Identity confirmed by Shiptrail and VesselFinder/Flexport (IMO 9304746, MMSI 636021517). No photo on Wikimedia Commons under IMO or name."
+        }
+      }
     },
     {
       "call_id": "CMA CGM SAHARA|BMS0P0E19",
@@ -976,8 +1177,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-04T08:30:01+01:00",
-      "last_attempt_at": "2026-12-04T08:30:01+01:00",
+      "fetched_at": "2026-12-04T08:41:03+01:00",
+      "last_attempt_at": "2026-12-04T08:41:03+01:00",
       "error": null,
       "summary": "51 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 28
@@ -986,8 +1187,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-04T08:30:01+01:00",
-      "last_attempt_at": "2026-12-04T08:30:01+01:00",
+      "fetched_at": "2026-12-04T08:41:03+01:00",
+      "last_attempt_at": "2026-12-04T08:41:03+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -998,8 +1199,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-04T08:30:01+01:00",
-      "last_attempt_at": "2026-12-04T08:30:01+01:00",
+      "fetched_at": "2026-12-04T08:41:03+01:00",
+      "last_attempt_at": "2026-12-04T08:41:03+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1080,24 +1281,8 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [
-    {
-      "name": "MSC ANTWERP III",
-      "imo": null,
-      "priority": "next_arrival"
-    }
-  ],
-  "research_needed": [
-    {
-      "name": "MSC ANTWERP III",
-      "imo": null,
-      "call_id": "MSC ANTWERP III|AH648A",
-      "priority": "next_arrival",
-      "reasons": [
-        "unidentified: no IMO known for this name"
-      ]
-    }
-  ],
-  "next_check_at": "2026-12-04T09:30:01+01:00",
+  "research_pending": [],
+  "research_needed": [],
+  "next_check_at": "2026-12-04T09:41:03+01:00",
   "stale_grace_minutes": 100
 }
