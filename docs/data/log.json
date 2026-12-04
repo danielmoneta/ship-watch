@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-23T12:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 15,
-      "berth": [
-        "UNITY ONE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-23T12:45:00+01:00",
       "terminal_ok": true,
       "rows": 15,
@@ -5419,6 +5408,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-04T08:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [],
+      "events": 5,
+      "research_needed": [
+        "MSC ANTWERP III"
+      ],
+      "errors": []
     }
   ],
   "events": [
@@ -6060,6 +6060,41 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-03T20:15:00+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "at": "2026-12-09T06:30:00+01:00",
+      "observed": "2026-12-04T08:30:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "CMA CGM SAHARA|BMS0P0E19",
+      "name": "CMA CGM SAHARA",
+      "at": "2026-12-09T22:30:00+01:00",
+      "observed": "2026-12-04T08:30:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "SC MEDFORD|154W",
+      "name": "SC MEDFORD",
+      "at": "2026-12-10T14:30:00+01:00",
+      "observed": "2026-12-04T08:30:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "MSC SALERNO|QX648E",
+      "name": "MSC SALERNO",
+      "at": "2026-12-12T06:30:00+01:00",
+      "observed": "2026-12-04T08:30:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "CMA CGM ARGON|PHX050E19",
+      "name": "CMA CGM ARGON",
+      "at": "2026-12-14T06:30:00+01:00",
+      "observed": "2026-12-04T08:30:01+01:00"
     }
   ]
 }
