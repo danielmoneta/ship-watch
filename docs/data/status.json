@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T09:00:01+01:00",
+  "generated_at": "2026-12-05T10:00:01+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=25.11.2026&to=26.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-05T09:00:01+01:00",
-    "last_attempt_at": "2026-12-05T09:00:01+01:00",
+    "fetched_at": "2026-12-05T10:00:01+01:00",
+    "last_attempt_at": "2026-12-05T10:00:01+01:00",
     "rows": 14,
     "error": null
   },
@@ -31,26 +31,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-05T09:00:01+01:00",
+        "checked_at": "2026-12-05T10:00:01+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-05T09:00:01+01:00",
+        "fetched_at": "2026-12-05T10:00:01+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
         "name": "MSC FAITH",
-        "last_heard": "2026-12-05T07:58:18.000Z",
+        "last_heard": "2026-12-05T08:58:33.000Z",
         "position": {
-          "lat": 45.6282,
-          "lon": 13.75902,
-          "at": "2026-12-05T07:58:18.000Z",
-          "status": "Moored",
-          "speed_kn": 0
+          "lat": 45.65236,
+          "lon": 13.62588,
+          "at": "2026-12-05T08:58:33.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 5.7
         },
-        "quay_distance_km": 64.15,
+        "quay_distance_km": 74.42,
         "at_quay": false,
         "destination_raw": "SIKOP",
         "bound_for": {
@@ -59,18 +59,22 @@
           "country": "Slovenia"
         },
         "destination_eta": "2026-12-05T12:00:00.000Z",
-        "previous_port": null,
-        "still_in_port": {
+        "previous_port": {
           "locode": "ITTRS",
-          "name": "Trieste"
+          "name": "Trieste",
+          "country": "Italy",
+          "arrived_at": "2026-12-02T08:22:12.000Z",
+          "departed_at": "2026-12-05T08:12:28.000Z",
+          "url": "https://shiptrail.io/port/ittrs-trieste"
         },
+        "still_in_port": null,
         "recent_calls": [
           {
             "locode": "ITTRS",
             "name": "Trieste",
             "country": "Italy",
             "arrived_at": "2026-12-02T08:22:12.000Z",
-            "departed_at": null
+            "departed_at": "2026-12-05T08:12:28.000Z"
           },
           {
             "locode": "ITTRS",
@@ -108,6 +112,21 @@
             "departed_at": "2026-11-23T09:32:41.000Z"
           }
         ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Trieste",
+          "locode": "ITTRS",
+          "country": "Italy",
+          "arrived_at": "2026-12-02T09:22:12+01:00",
+          "departed_at": "2026-12-05T09:12:28+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+          "retrieved_at": "2026-12-05T10:00:01+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
       },
       "profile": {
         "imo": "9842085",
@@ -233,14 +252,14 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-05T09:00:01+01:00",
+        "checked_at": "2026-12-05T10:00:01+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-05T09:00:01+01:00",
+        "fetched_at": "2026-12-05T10:00:01+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
@@ -290,7 +309,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-          "retrieved_at": "2026-12-05T09:00:01+01:00",
+          "retrieved_at": "2026-12-05T10:00:01+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -1157,18 +1176,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-05T09:00:01+01:00",
-      "last_attempt_at": "2026-12-05T09:00:01+01:00",
+      "fetched_at": "2026-12-05T10:00:01+01:00",
+      "last_attempt_at": "2026-12-05T10:00:01+01:00",
       "error": null,
-      "summary": "45 vessels reported within 15 km in the last 24 hours",
+      "summary": "46 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-05T09:00:01+01:00",
-      "last_attempt_at": "2026-12-05T09:00:01+01:00",
+      "fetched_at": "2026-12-05T10:00:01+01:00",
+      "last_attempt_at": "2026-12-05T10:00:01+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1179,8 +1198,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-05T09:00:01+01:00",
-      "last_attempt_at": "2026-12-05T09:00:01+01:00",
+      "fetched_at": "2026-12-05T10:00:01+01:00",
+      "last_attempt_at": "2026-12-05T10:00:01+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1265,6 +1284,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-05T10:00:01+01:00",
+  "next_check_at": "2026-12-05T11:00:01+01:00",
   "stale_grace_minutes": 100
 }
