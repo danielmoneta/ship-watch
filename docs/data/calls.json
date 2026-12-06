@@ -583,22 +583,22 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-06T10:12:42+01:00",
+        "checked_at": "2026-12-06T11:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-06T10:00:00+01:00",
+        "fetched_at": "2026-12-06T11:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
         "name": "MSC FAITH",
-        "last_heard": "2026-12-06T08:57:16.000Z",
+        "last_heard": "2026-12-06T10:00:21.000Z",
         "position": {
-          "lat": 45.55305,
-          "lon": 13.73248,
-          "at": "2026-12-06T08:57:16.000Z",
+          "lat": 45.55304,
+          "lon": 13.73247,
+          "at": "2026-12-06T10:00:21.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -687,14 +687,14 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-06T10:12:42+01:00",
+        "checked_at": "2026-12-06T11:00:00+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-06T10:00:00+01:00",
+        "fetched_at": "2026-12-06T11:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",

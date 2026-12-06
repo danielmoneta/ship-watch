@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-24T13:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 15,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-24T13:15:01+01:00",
       "terminal_ok": true,
       "rows": 15,
@@ -5437,6 +5428,17 @@
     },
     {
       "at": "2026-12-06T10:12:42+01:00",
+      "terminal_ok": false,
+      "rows": null,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": [
+        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds"
+      ]
+    },
+    {
+      "at": "2026-12-06T11:00:00+01:00",
       "terminal_ok": false,
       "rows": null,
       "berth": [],
