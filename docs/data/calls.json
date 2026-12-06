@@ -13,7 +13,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -134,7 +134,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -259,7 +259,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -333,7 +333,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -455,7 +455,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -578,47 +578,54 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-06T20:00:00+01:00",
+        "checked_at": "2026-12-06T21:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-06T20:00:00+01:00",
+        "fetched_at": "2026-12-06T21:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
         "name": "MSC FAITH",
-        "last_heard": "2026-12-06T18:57:17.000Z",
+        "last_heard": "2026-12-06T19:57:49.564Z",
         "position": {
-          "lat": 45.55307,
-          "lon": 13.73253,
-          "at": "2026-12-06T18:57:17.000Z",
-          "status": "Moored",
-          "speed_kn": 0
+          "lat": 45.55704,
+          "lon": 13.71139,
+          "at": "2026-12-06T19:57:49.564Z",
+          "status": "Under way under engine power",
+          "speed_kn": 1.3
         },
-        "quay_distance_km": 62.01,
+        "quay_distance_km": 63.69,
         "at_quay": false,
-        "destination_raw": "SIKOP",
+        "destination_raw": "HRRJK",
         "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-07T11:00:00.000Z",
+        "previous_port": {
           "locode": "SIKOP",
           "name": "Koper",
-          "country": "Slovenia"
+          "country": "Slovenia",
+          "arrived_at": "2026-12-05T15:48:08.000Z",
+          "departed_at": "2026-12-06T19:47:22.354Z",
+          "url": "https://shiptrail.io/port/sikop-koper"
         },
-        "destination_eta": "2026-12-07T15:00:00.000Z",
-        "previous_port": null,
         "recent_calls": [
           {
             "locode": "SIKOP",
             "name": "Koper",
             "country": "Slovenia",
             "arrived_at": "2026-12-05T15:48:08.000Z",
-            "departed_at": null
+            "departed_at": "2026-12-06T19:47:22.354Z"
           },
           {
             "locode": "SIKOP",
@@ -663,10 +670,7 @@
           "service": "Freight Ship",
           "registry": "Liberia"
         },
-        "still_in_port": {
-          "locode": "SIKOP",
-          "name": "Koper"
-        }
+        "still_in_port": null
       }
     },
     "CMA CGM EUGENIE|PHX030E19": {
@@ -682,19 +686,19 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-06T20:00:00+01:00",
+        "checked_at": "2026-12-06T21:00:00+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-06T20:00:00+01:00",
+        "fetched_at": "2026-12-06T21:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
@@ -749,7 +753,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true
     },
     "MSC ANTWERP III|AH648A": {
@@ -765,7 +769,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -874,7 +878,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true
     },
     "SC MEDFORD|154W": {
@@ -890,7 +894,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -907,7 +911,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-06T20:00:00+01:00",
+      "last_seen": "2026-12-06T21:00:00+01:00",
       "listed": true
     },
     "GANDA|15": {
