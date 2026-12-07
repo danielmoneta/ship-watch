@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T13:30:00+01:00",
+  "generated_at": "2026-12-07T13:43:29+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=27.11.2026&to=28.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-07T13:30:00+01:00",
-    "last_attempt_at": "2026-12-07T13:30:00+01:00",
+    "fetched_at": "2026-12-07T13:43:29+01:00",
+    "last_attempt_at": "2026-12-07T13:43:29+01:00",
     "rows": 12,
     "error": null
   },
@@ -29,7 +29,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-07T13:30:00+01:00",
+          "checked_at": "2026-12-07T13:43:29+01:00",
           "found": false
         },
         "imo": "9842085",
@@ -257,7 +257,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-07T13:30:00+01:00",
+        "checked_at": "2026-12-07T13:43:29+01:00",
         "found": false
       },
       "imo": "9996991",
@@ -423,10 +423,196 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-07T13:30:00+01:00",
+        "checked_at": "2026-12-07T13:43:29+01:00",
         "found": false
       },
-      "profile": null
+      "imo": "9220861",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+        "fetched_at": "2026-12-07T13:43:29+01:00",
+        "mmsi": "242494400",
+        "imo": "9220861",
+        "name": "CMA CGM SAHARA",
+        "last_heard": "2026-12-07T12:41:54.000Z",
+        "position": {
+          "lat": 35.79581,
+          "lon": 14.63229,
+          "at": "2026-12-07T12:41:54.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 5.9
+        },
+        "quay_distance_km": 1059.15,
+        "at_quay": false,
+        "destination_raw": "MTMAR",
+        "bound_for": {
+          "locode": "MTMAR",
+          "name": "Marsaxlokk",
+          "country": "Malta"
+        },
+        "destination_eta": "2026-12-07T12:00:00.000Z",
+        "previous_port": {
+          "locode": "TRYPO",
+          "name": "Yilport",
+          "country": "Türkiye",
+          "arrived_at": "2026-12-01T15:38:58.000Z",
+          "departed_at": "2026-12-02T10:42:30.000Z",
+          "url": "https://shiptrail.io/port/trypo-yilport"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "TRYPO",
+            "name": "Yilport",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-01T15:38:58.000Z",
+            "departed_at": "2026-12-02T10:42:30.000Z"
+          },
+          {
+            "locode": "TRAMR",
+            "name": "Ambarli",
+            "country": "Türkiye",
+            "arrived_at": "2026-11-29T23:38:39.000Z",
+            "departed_at": "2026-11-30T16:57:03.000Z"
+          },
+          {
+            "locode": "TRALI",
+            "name": "Aliaga",
+            "country": "Türkiye",
+            "arrived_at": "2026-11-28T05:06:43.000Z",
+            "departed_at": "2026-11-28T12:12:43.000Z"
+          },
+          {
+            "locode": "TRIZM",
+            "name": "Izmir",
+            "country": "Türkiye",
+            "arrived_at": "2026-11-27T11:57:25.000Z",
+            "departed_at": "2026-11-27T21:17:27.000Z"
+          },
+          {
+            "locode": "CYLMS",
+            "name": "Limassol",
+            "country": "Cyprus",
+            "arrived_at": "2026-11-10T19:44:51.745Z",
+            "departed_at": "2026-11-11T18:51:40.049Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-10-29T03:45:28.691Z",
+            "departed_at": "2026-10-30T16:20:49.632Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Yilport",
+          "locode": "TRYPO",
+          "country": "Türkiye",
+          "arrived_at": "2026-12-01T16:38:58+01:00",
+          "departed_at": "2026-12-02T11:42:30+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+          "retrieved_at": "2026-12-07T13:43:29+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": {
+        "imo": "9220861",
+        "name": "CMA CGM SAHARA",
+        "aliases": [],
+        "mmsi": "242494400",
+        "fields": {
+          "flag": {
+            "value": "Morocco",
+            "source": "Shiptrail (AIS); VesselFinder (agree)",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "high",
+            "note": "Shiptrail particulars list Bahamas registry (likely stale, from former name Nicolas Delmas); current AIS flag and VesselFinder say Morocco."
+          },
+          "type": {
+            "value": "Container ship",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "medium"
+          },
+          "year_built": {
+            "value": 2002,
+            "source": "Shiptrail; VesselFinder (agree)",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "high"
+          },
+          "length_m": {
+            "value": 196,
+            "source": "Shiptrail (AIS broadcast dimensions)",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "medium"
+          },
+          "beam_m": {
+            "value": 30,
+            "source": "Shiptrail (AIS broadcast dimensions)",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "medium"
+          },
+          "gross_tonnage": {
+            "value": 26061,
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "medium"
+          },
+          "builder": {
+            "value": "CSBC Corporation, Taiwan",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "CNA6064",
+            "source": "Shiptrail (AIS)",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "medium"
+          },
+          "former_names": {
+            "value": [
+              "Nicolas Delmas"
+            ],
+            "source": "Shiptrail; Gard (agree)",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "high"
+          },
+          "class": {
+            "value": "CSBC 2200-class container ship",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+            "retrieved_at": "2026-12-07T13:40:00+01:00",
+            "confidence": "low",
+            "note": "Shiptrail's 'vesselClass' is a ship-series label, not a classification society."
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "partial",
+          "researched_at": "2026-12-07T13:40:00+01:00",
+          "missing": [
+            "teu",
+            "photo"
+          ],
+          "notes": "IMO confirmed by Shiptrail and VesselFinder/Maritime Optima/Gard search results. No TEU from a reliable source. No Commons photo under IMO or name. A different, newer 5,500 TEU ship has also carried the name CMA CGM Sahara; IMO 9220861 is the one in the Med now."
+        }
+      }
     },
     {
       "call_id": "MSC ANTWERP III|AH648A",
@@ -1187,8 +1373,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-07T13:30:00+01:00",
-      "last_attempt_at": "2026-12-07T13:30:00+01:00",
+      "fetched_at": "2026-12-07T13:43:29+01:00",
+      "last_attempt_at": "2026-12-07T13:43:29+01:00",
       "error": null,
       "summary": "42 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
@@ -1197,8 +1383,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-07T13:30:00+01:00",
-      "last_attempt_at": "2026-12-07T13:30:00+01:00",
+      "fetched_at": "2026-12-07T13:43:29+01:00",
+      "last_attempt_at": "2026-12-07T13:43:29+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1209,8 +1395,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-07T13:30:00+01:00",
-      "last_attempt_at": "2026-12-07T13:30:00+01:00",
+      "fetched_at": "2026-12-07T13:43:29+01:00",
+      "last_attempt_at": "2026-12-07T13:43:29+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1292,24 +1478,8 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [
-    {
-      "name": "CMA CGM SAHARA",
-      "imo": null,
-      "priority": "next_arrival"
-    }
-  ],
-  "research_needed": [
-    {
-      "name": "CMA CGM SAHARA",
-      "imo": null,
-      "call_id": "CMA CGM SAHARA|BMS0P0E19",
-      "priority": "next_arrival",
-      "reasons": [
-        "unidentified: no IMO known for this name"
-      ]
-    }
-  ],
-  "next_check_at": "2026-12-07T14:30:00+01:00",
+  "research_pending": [],
+  "research_needed": [],
+  "next_check_at": "2026-12-07T14:43:29+01:00",
   "stale_grace_minutes": 100
 }
