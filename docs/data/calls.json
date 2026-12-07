@@ -13,7 +13,7 @@
       "atd": "2026-11-28T20:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -134,7 +134,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -259,7 +259,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -333,7 +333,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -455,7 +455,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -578,31 +578,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-07T05:00:00+01:00",
+        "checked_at": "2026-12-07T06:00:00+01:00",
         "found": false
       },
       "imo": "9842085",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-        "fetched_at": "2026-12-07T05:00:00+01:00",
+        "fetched_at": "2026-12-07T06:00:00+01:00",
         "mmsi": "636019213",
         "imo": "9842085",
         "name": "MSC FAITH",
-        "last_heard": "2026-12-07T03:57:53.000Z",
+        "last_heard": "2026-12-07T04:57:53.000Z",
         "position": {
-          "lat": 44.77048,
-          "lon": 13.43223,
-          "at": "2026-12-07T03:57:53.000Z",
+          "lat": 44.62281,
+          "lon": 13.57033,
+          "at": "2026-12-07T04:57:53.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 10.7
+          "speed_kn": 9.8
         },
-        "quay_distance_km": 100.91,
+        "quay_distance_km": 104.15,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -686,19 +686,19 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-07T05:00:00+01:00",
+        "checked_at": "2026-12-07T06:00:00+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-07T05:00:00+01:00",
+        "fetched_at": "2026-12-07T06:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
@@ -753,7 +753,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true
     },
     "MSC ANTWERP III|AH648A": {
@@ -769,7 +769,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -878,7 +878,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true
     },
     "SC MEDFORD|154W": {
@@ -894,7 +894,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -911,7 +911,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-07T05:00:00+01:00",
+      "last_seen": "2026-12-07T06:00:00+01:00",
       "listed": true
     },
     "GANDA|15": {
