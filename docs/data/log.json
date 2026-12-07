@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-25T19:15:01+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "CMA CGM ANTIGONE",
-        "GANDA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-25T20:00:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5366,6 +5354,17 @@
     },
     {
       "at": "2026-12-08T00:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC FAITH"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-08T00:43:46+01:00",
       "terminal_ok": true,
       "rows": 11,
       "berth": [
