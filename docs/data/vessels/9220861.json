@@ -1,0 +1,93 @@
+{
+  "imo": "9220861",
+  "name": "CMA CGM SAHARA",
+  "aliases": [],
+  "mmsi": "242494400",
+  "fields": {
+    "flag": {
+      "value": "Morocco",
+      "source": "Shiptrail (AIS); VesselFinder (agree)",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail particulars list Bahamas registry (likely stale, from former name Nicolas Delmas); current AIS flag and VesselFinder say Morocco."
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2002,
+      "source": "Shiptrail; VesselFinder (agree)",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 196,
+      "source": "Shiptrail (AIS broadcast dimensions)",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 30,
+      "source": "Shiptrail (AIS broadcast dimensions)",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 26061,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "medium"
+    },
+    "builder": {
+      "value": "CSBC Corporation, Taiwan",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "CNA6064",
+      "source": "Shiptrail (AIS)",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "medium"
+    },
+    "former_names": {
+      "value": [
+        "Nicolas Delmas"
+      ],
+      "source": "Shiptrail; Gard (agree)",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "high"
+    },
+    "class": {
+      "value": "CSBC 2200-class container ship",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
+      "retrieved_at": "2026-12-07T13:40:00+01:00",
+      "confidence": "low",
+      "note": "Shiptrail's 'vesselClass' is a ship-series label, not a classification society."
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-07T13:40:00+01:00",
+    "missing": [
+      "teu",
+      "photo"
+    ],
+    "notes": "IMO confirmed by Shiptrail and VesselFinder/Maritime Optima/Gard search results. No TEU from a reliable source. No Commons photo under IMO or name. A different, newer 5,500 TEU ship has also carried the name CMA CGM Sahara; IMO 9220861 is the one in the Med now."
+  }
+}
