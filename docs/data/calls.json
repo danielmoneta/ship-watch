@@ -13,7 +13,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -138,7 +138,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -212,7 +212,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -334,7 +334,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -457,12 +457,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T12:00:00+01:00",
+        "checked_at": "2026-12-08T12:30:00+01:00",
         "found": false
       },
       "imo": "9842085",
@@ -559,18 +559,18 @@
       "voyage_in": "PHX030E19",
       "voyage_out": "PHX030E19",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-09T04:00:00+01:00",
-      "etd": "2026-12-10T22:00:00+01:00",
+      "eta": "2026-12-08T22:30:00+01:00",
+      "etd": "2026-12-10T22:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T12:00:00+01:00",
+        "checked_at": "2026-12-08T12:30:00+01:00",
         "found": false
       },
       "imo": "9996991",
@@ -619,6 +619,115 @@
         "still_in_port": null
       }
     },
+    "MSC ANTWERP III|AH648A": {
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "shipper": "MSC",
+      "voyage_in": "AH648A",
+      "voyage_out": "AH648A",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-11T06:30:00+01:00",
+      "etd": "2026-12-11T14:30:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "first_seen": "2026-12-04T08:30:01+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
+      "listed": true,
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-08T12:30:00+01:00",
+        "found": false
+      },
+      "imo": "9304746",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
+        "fetched_at": "2026-12-08T12:30:00+01:00",
+        "mmsi": "636021517",
+        "imo": "9304746",
+        "name": "MSC ANTWERP III",
+        "last_heard": "2026-12-08T11:27:55.000Z",
+        "position": {
+          "lat": 45.55221,
+          "lon": 13.72586,
+          "at": "2026-12-08T11:27:55.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 3
+        },
+        "quay_distance_km": 62.44,
+        "at_quay": false,
+        "destination_raw": "SIKOP",
+        "bound_for": {
+          "locode": "SIKOP",
+          "name": "Koper",
+          "country": "Slovenia"
+        },
+        "destination_eta": "2026-12-07T08:00:00.000Z",
+        "previous_port": {
+          "locode": "SIKOP",
+          "name": "Koper",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-07T08:15:27.000Z",
+          "departed_at": "2026-12-08T11:11:49.000Z",
+          "url": "https://shiptrail.io/port/sikop-koper"
+        },
+        "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-07T08:15:27.000Z",
+            "departed_at": "2026-12-08T11:11:49.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-04T12:44:38.000Z",
+            "departed_at": "2026-12-05T05:22:53.000Z"
+          },
+          {
+            "locode": "ITGIT",
+            "name": "Gioia Tauro",
+            "country": "Italy",
+            "arrived_at": "2026-12-01T15:57:00.000Z",
+            "departed_at": "2026-12-03T14:16:34.000Z"
+          },
+          {
+            "locode": "ITVCE",
+            "name": "Venezia",
+            "country": "Italy",
+            "arrived_at": "2026-11-26T16:36:42.097Z",
+            "departed_at": "2026-11-29T08:51:05.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-11-25T05:40:40.000Z",
+            "departed_at": "2026-11-25T22:50:44.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-11-25T03:51:52.848Z",
+            "departed_at": "2026-11-25T04:52:53.725Z"
+          }
+        ],
+        "particulars": {
+          "built": "2005",
+          "grossTonnage": 27059,
+          "builder": "Howaldtswerke-Deutsche Werft",
+          "registry": "Malta",
+          "portOfRegistry": "Valletta",
+          "yardNumber": "380"
+        },
+        "still_in_port": null
+      }
+    },
     "CMA CGM SAHARA|BMS0P0E19": {
       "call_id": "CMA CGM SAHARA|BMS0P0E19",
       "name": "CMA CGM SAHARA",
@@ -626,13 +735,13 @@
       "voyage_in": "BMS0P0E19",
       "voyage_out": "BMS0P0E19",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-10T22:30:00+01:00",
-      "etd": "2026-12-11T14:30:00+01:00",
+      "eta": "2026-12-11T14:30:00+01:00",
+      "etd": "2026-12-12T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -778,115 +887,6 @@
         }
       }
     },
-    "MSC ANTWERP III|AH648A": {
-      "call_id": "MSC ANTWERP III|AH648A",
-      "name": "MSC ANTWERP III",
-      "shipper": "MSC",
-      "voyage_in": "AH648A",
-      "voyage_out": "AH648A",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-11T14:30:00+01:00",
-      "etd": "2026-12-12T06:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
-      "listed": true,
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-04T10:45:00+01:00",
-        "found": false
-      },
-      "imo": "9304746",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
-        "fetched_at": "2026-12-04T10:45:00+01:00",
-        "mmsi": "636021517",
-        "imo": "9304746",
-        "name": "MSC ANTWERP III",
-        "last_heard": "2026-12-04T09:42:47.000Z",
-        "position": {
-          "lat": 35.88855,
-          "lon": 14.85798,
-          "at": "2026-12-04T09:42:47.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 6.7
-        },
-        "quay_distance_km": 1049.28,
-        "at_quay": false,
-        "destination_raw": "MTMAR",
-        "bound_for": {
-          "locode": "MTMAR",
-          "name": "Marsaxlokk",
-          "country": "Malta"
-        },
-        "destination_eta": "2026-12-04T13:00:00.000Z",
-        "previous_port": {
-          "locode": "ITGIT",
-          "name": "Gioia Tauro",
-          "country": "Italy",
-          "arrived_at": "2026-12-01T15:57:00.000Z",
-          "departed_at": "2026-12-03T14:16:34.000Z",
-          "url": "https://shiptrail.io/port/itgit-gioia-tauro"
-        },
-        "recent_calls": [
-          {
-            "locode": "ITGIT",
-            "name": "Gioia Tauro",
-            "country": "Italy",
-            "arrived_at": "2026-12-01T15:57:00.000Z",
-            "departed_at": "2026-12-03T14:16:34.000Z"
-          },
-          {
-            "locode": "ITVCE",
-            "name": "Venezia",
-            "country": "Italy",
-            "arrived_at": "2026-11-26T16:36:42.097Z",
-            "departed_at": "2026-11-29T08:51:05.000Z"
-          },
-          {
-            "locode": "ITTRS",
-            "name": "Trieste",
-            "country": "Italy",
-            "arrived_at": "2026-11-25T05:40:40.000Z",
-            "departed_at": "2026-11-25T22:50:44.000Z"
-          },
-          {
-            "locode": "ITTRS",
-            "name": "Trieste",
-            "country": "Italy",
-            "arrived_at": "2026-11-25T03:51:52.848Z",
-            "departed_at": "2026-11-25T04:52:53.725Z"
-          },
-          {
-            "locode": "ITTLY",
-            "name": "Porto San Vitale",
-            "country": "Italy",
-            "arrived_at": "2026-11-21T09:27:15.000Z",
-            "departed_at": "2026-11-21T17:21:18.000Z"
-          },
-          {
-            "locode": "ITTLY",
-            "name": "Porto San Vitale",
-            "country": "Italy",
-            "arrived_at": "2026-11-21T07:15:26.000Z",
-            "departed_at": "2026-11-21T07:51:25.000Z"
-          }
-        ],
-        "particulars": {
-          "built": "2005",
-          "grossTonnage": 27059,
-          "builder": "Howaldtswerke-Deutsche Werft",
-          "registry": "Malta",
-          "portOfRegistry": "Valletta",
-          "yardNumber": "380"
-        },
-        "still_in_port": null
-      }
-    },
     "MSC SALERNO|QX648E": {
       "call_id": "MSC SALERNO|QX648E",
       "name": "MSC SALERNO",
@@ -900,7 +900,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true
     },
     "SC MEDFORD|154W": {
@@ -911,12 +911,12 @@
       "voyage_out": "154E",
       "status": "IN ARRIVAL",
       "eta": "2026-12-13T06:30:00+01:00",
-      "etd": "2026-12-14T06:30:00+01:00",
+      "etd": "2026-12-13T22:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -927,13 +927,13 @@
       "voyage_in": "PHX050E19",
       "voyage_out": "PHX050E19",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-14T06:30:00+01:00",
-      "etd": "2026-12-16T06:30:00+01:00",
+      "eta": "2026-12-16T06:30:00+01:00",
+      "etd": "2026-12-18T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T12:00:00+01:00",
+      "last_seen": "2026-12-08T12:30:00+01:00",
       "listed": true
     },
     "MICHIGAN|AH646A": {

@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-26T07:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CMA CGM ANTIGONE",
-        "GANDA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-26T07:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5350,6 +5338,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-08T12:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC FAITH"
+      ],
+      "events": 4,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6073,6 +6072,38 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-07T15:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM EUGENIE|PHX030E19",
+      "name": "CMA CGM EUGENIE",
+      "from": "2026-12-09T04:00:00+01:00",
+      "to": "2026-12-08T22:30:00+01:00",
+      "observed": "2026-12-08T12:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "from": "2026-12-11T14:30:00+01:00",
+      "to": "2026-12-11T06:30:00+01:00",
+      "observed": "2026-12-08T12:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM SAHARA|BMS0P0E19",
+      "name": "CMA CGM SAHARA",
+      "from": "2026-12-10T22:30:00+01:00",
+      "to": "2026-12-11T14:30:00+01:00",
+      "observed": "2026-12-08T12:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM ARGON|PHX050E19",
+      "name": "CMA CGM ARGON",
+      "from": "2026-12-14T06:30:00+01:00",
+      "to": "2026-12-16T06:30:00+01:00",
+      "observed": "2026-12-08T12:30:00+01:00"
     }
   ]
 }
