@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T22:30:00+01:00",
+  "generated_at": "2026-12-08T23:00:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=28.11.2026&to=29.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-08T22:30:00+01:00",
-    "last_attempt_at": "2026-12-08T22:30:00+01:00",
+    "fetched_at": "2026-12-08T23:00:00+01:00",
+    "last_attempt_at": "2026-12-08T23:00:00+01:00",
     "rows": 11,
     "error": null
   },
@@ -31,14 +31,14 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T22:30:00+01:00",
+        "checked_at": "2026-12-08T23:00:00+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-08T22:00:00+01:00",
+        "fetched_at": "2026-12-08T23:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
@@ -88,7 +88,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-          "retrieved_at": "2026-12-08T22:00:00+01:00",
+          "retrieved_at": "2026-12-08T23:00:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -197,7 +197,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T22:30:00+01:00",
+        "checked_at": "2026-12-08T23:00:00+01:00",
         "found": false
       },
       "imo": "9304746",
@@ -530,7 +530,7 @@
       "shipper": "MSC",
       "voyage_in": "QX646E",
       "voyage_out": "QX646E",
-      "status": "COMPLETE",
+      "status": "DEPARTED",
       "eta": "2026-12-07T14:30:00+01:00",
       "etd": "2026-12-09T02:00:00+01:00",
       "ata": "2026-12-07T13:30:00+01:00",
@@ -1111,18 +1111,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-08T22:30:00+01:00",
-      "last_attempt_at": "2026-12-08T22:30:00+01:00",
+      "fetched_at": "2026-12-08T23:00:00+01:00",
+      "last_attempt_at": "2026-12-08T23:00:00+01:00",
       "error": null,
-      "summary": "42 vessels reported within 15 km in the last 24 hours",
+      "summary": "43 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-08T22:30:00+01:00",
-      "last_attempt_at": "2026-12-08T22:30:00+01:00",
+      "fetched_at": "2026-12-08T23:00:00+01:00",
+      "last_attempt_at": "2026-12-08T23:00:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1133,21 +1133,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-08T22:30:00+01:00",
-      "last_attempt_at": "2026-12-08T22:30:00+01:00",
+      "fetched_at": "2026-12-08T23:00:00+01:00",
+      "last_attempt_at": "2026-12-08T23:00:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "eta_changed",
-      "call_id": "CMA CGM SAHARA|BMS0P0E19",
-      "name": "CMA CGM SAHARA",
-      "from": "2026-12-09T22:30:00+01:00",
-      "to": "2026-12-10T22:30:00+01:00",
-      "observed": "2026-12-04T11:15:00+01:00"
-    },
     {
       "type": "eta_changed",
       "call_id": "MSC ANTWERP III|AH648A",
@@ -1217,11 +1209,19 @@
       "name": "MSC FAITH",
       "at": "2026-12-08T22:30:00+01:00",
       "observed": "2026-12-08T22:00:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MSC FAITH|QX646E",
+      "name": "MSC FAITH",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-08T23:00:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-08T23:30:00+01:00",
+  "next_check_at": "2026-12-09T00:00:00+01:00",
   "stale_grace_minutes": 100
 }
