@@ -1,245 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T21:30:00+01:00",
+  "generated_at": "2026-12-08T22:00:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=28.11.2026&to=29.12.2026",
     "ok": true,
-    "fetched_at": "2026-12-08T21:30:00+01:00",
-    "last_attempt_at": "2026-12-08T21:30:00+01:00",
+    "fetched_at": "2026-12-08T22:00:00+01:00",
+    "last_attempt_at": "2026-12-08T22:00:00+01:00",
     "rows": 11,
     "error": null
   },
   "berth": {
-    "state": "occupied",
-    "vessels": [
-      {
-        "call_id": "MSC FAITH|QX646E",
-        "name": "MSC FAITH",
-        "shipper": "MSC",
-        "voyage_in": "QX646E",
-        "voyage_out": "QX646E",
-        "status": "UNDER OPS",
-        "eta": "2026-12-07T14:30:00+01:00",
-        "etd": "2026-12-09T02:00:00+01:00",
-        "ata": "2026-12-07T13:30:00+01:00",
-        "atd": null,
-        "phase": "at_berth",
-        "ais": {
-          "source": "Wingo Marine",
-          "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-08T21:30:00+01:00",
-          "found": false
-        },
-        "imo": "9842085",
-        "trail": {
-          "source": "Shiptrail",
-          "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-          "fetched_at": "2026-12-08T21:00:00+01:00",
-          "mmsi": "636019213",
-          "imo": "9842085",
-          "name": "MSC FAITH",
-          "last_heard": "2026-12-07T09:41:00.000Z",
-          "position": {
-            "lat": 45.3152,
-            "lon": 14.4352,
-            "at": "2026-12-07T11:19:00.000Z",
-            "status": null,
-            "speed_kn": null
-          },
-          "quay_distance_km": 1.6,
-          "at_quay": false,
-          "destination_raw": "HRRJK",
-          "bound_for": {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia"
-          },
-          "destination_eta": "2026-12-07T11:00:00.000Z",
-          "previous_port": {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-05T15:48:08.000Z",
-            "departed_at": "2026-12-06T19:47:22.354Z",
-            "url": "https://shiptrail.io/port/sikop-koper"
-          },
-          "still_in_port": null,
-          "recent_calls": [
-            {
-              "locode": "SIKOP",
-              "name": "Koper",
-              "country": "Slovenia",
-              "arrived_at": "2026-12-05T15:48:08.000Z",
-              "departed_at": "2026-12-06T19:47:22.354Z"
-            },
-            {
-              "locode": "SIKOP",
-              "name": "Koper",
-              "country": "Slovenia",
-              "arrived_at": "2026-12-05T10:22:55.000Z",
-              "departed_at": "2026-12-05T15:00:10.031Z"
-            },
-            {
-              "locode": "ITTRS",
-              "name": "Trieste",
-              "country": "Italy",
-              "arrived_at": "2026-12-02T08:22:12.000Z",
-              "departed_at": "2026-12-05T08:12:28.000Z"
-            },
-            {
-              "locode": "ITTRS",
-              "name": "Trieste",
-              "country": "Italy",
-              "arrived_at": "2026-12-02T04:42:26.000Z",
-              "departed_at": "2026-12-02T07:03:55.972Z"
-            },
-            {
-              "locode": "ILHFA",
-              "name": "Haifa",
-              "country": "Israel",
-              "arrived_at": "2026-11-25T10:31:51.000Z",
-              "departed_at": "2026-11-25T21:10:37.000Z"
-            },
-            {
-              "locode": "ILHFA",
-              "name": "Haifa",
-              "country": "Israel",
-              "arrived_at": "2026-11-23T19:14:52.000Z",
-              "departed_at": "2026-11-25T05:43:00.000Z"
-            }
-          ]
-        },
-        "voyage": {
-          "previous_port": {
-            "name": "Koper",
-            "locode": "SIKOP",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-05T16:48:08+01:00",
-            "departed_at": "2026-12-06T20:47:22+01:00",
-            "kind": "actual",
-            "source": "Shiptrail (AIS port-call history)",
-            "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-            "retrieved_at": "2026-12-08T21:00:00+01:00",
-            "auto": true,
-            "confidence": "medium"
-          }
-        },
-        "profile": {
-          "imo": "9842085",
-          "name": "MSC FAITH",
-          "aliases": [],
-          "mmsi": "636019213",
-          "fields": {
-            "flag": {
-              "value": "Liberia",
-              "source": "Shiptrail",
-              "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "high"
-            },
-            "type": {
-              "value": "Container ship",
-              "source": "Flexport Atlas / FleetMon (via search summary)",
-              "source_url": "https://atlas.flexport.com/vessel/imo:9842085/mmsi:636019213/name:msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium"
-            },
-            "year_built": {
-              "value": 2019,
-              "source": "Shiptrail + Wikipedia (MSC Josseline-class)",
-              "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "high"
-            },
-            "length_m": {
-              "value": 366,
-              "source": "Shiptrail (AIS dimensions)",
-              "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium",
-              "note": "AIS dimension; search summaries give about 365.9 m"
-            },
-            "beam_m": {
-              "value": 48,
-              "source": "Shiptrail (AIS dimensions)",
-              "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium"
-            },
-            "teu": {
-              "value": 14336,
-              "source": "Wikipedia (MSC Josseline-class) + Flexport (via search summary)",
-              "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium",
-              "note": "Maximum theoretical capacity; other listings give 14,300 or 14,436"
-            },
-            "gross_tonnage": {
-              "value": 141000,
-              "source": "Shiptrail",
-              "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium",
-              "note": "Search summaries give 140,976"
-            },
-            "deadweight_t": {
-              "value": 158463,
-              "source": "TrustedDocks (via search summary)",
-              "source_url": "https://www.trusteddocks.com/vessel/9842085-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "low",
-              "note": "Single source via search summary"
-            },
-            "builder": {
-              "value": "Hyundai Heavy Industries",
-              "source": "Wikipedia (MSC Josseline-class) + Shipspotting (via search summary)",
-              "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "high"
-            },
-            "operator": {
-              "value": "MSC",
-              "source": "Search summary of tracker listings",
-              "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium"
-            },
-            "owner": {
-              "value": "MSC (Mediterranean Shipping Company)",
-              "source": "Search summary of tracker listings",
-              "source_url": "https://en.wikipedia.org/wiki/MSC_Josseline-class_container_ship",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "low",
-              "note": "Registered owner company not confirmed"
-            },
-            "callsign": {
-              "value": "D5TM2",
-              "source": "Shiptrail",
-              "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
-              "retrieved_at": "2026-12-01T19:50:00+01:00",
-              "confidence": "medium"
-            }
-          },
-          "facts": [],
-          "photo": null,
-          "research": {
-            "status": "partial",
-            "researched_at": "2026-12-01T19:50:00+01:00",
-            "missing": [
-              "photo",
-              "class"
-            ],
-            "notes": "IMO 9842085 / MMSI 636019213 from Shiptrail, confirmed by search results (Flexport, FleetMon, Wikipedia Josseline-class). No Commons photo under IMO or name."
-          }
-        },
-        "corroboration": {
-          "level": "terminal_only",
-          "note": "Not found in the AIS source. Missing AIS is not evidence of absence."
-        }
-      }
-    ]
+    "state": "empty",
+    "vessels": []
   },
   "upcoming": [
     {
@@ -257,26 +31,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T21:30:00+01:00",
+        "checked_at": "2026-12-08T22:00:00+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-08T21:00:00+01:00",
+        "fetched_at": "2026-12-08T22:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
-        "last_heard": "2026-12-08T19:57:23.000Z",
+        "last_heard": "2026-12-08T20:17:48.341Z",
         "position": {
-          "lat": 44.97757,
-          "lon": 14.21339,
-          "at": "2026-12-08T19:57:23.000Z",
+          "lat": 45.06269,
+          "lon": 14.24454,
+          "at": "2026-12-08T20:17:48.341Z",
           "status": "Under way under engine power",
-          "speed_kn": 15.7
+          "speed_kn": 15.6
         },
-        "quay_distance_km": 42.51,
+        "quay_distance_km": 33,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -314,7 +88,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-          "retrieved_at": "2026-12-08T21:00:00+01:00",
+          "retrieved_at": "2026-12-08T22:00:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -423,7 +197,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T21:30:00+01:00",
+        "checked_at": "2026-12-08T22:00:00+01:00",
         "found": false
       },
       "imo": "9304746",
@@ -750,6 +524,120 @@
     }
   ],
   "recent_departures": [
+    {
+      "call_id": "MSC FAITH|QX646E",
+      "name": "MSC FAITH",
+      "shipper": "MSC",
+      "voyage_in": "QX646E",
+      "voyage_out": "QX646E",
+      "status": "COMPLETE",
+      "eta": "2026-12-07T14:30:00+01:00",
+      "etd": "2026-12-09T02:00:00+01:00",
+      "ata": "2026-12-07T13:30:00+01:00",
+      "atd": "2026-12-08T22:30:00+01:00",
+      "phase": "departed",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-08T21:30:00+01:00",
+        "found": false
+      },
+      "imo": "9842085",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+        "fetched_at": "2026-12-08T21:00:00+01:00",
+        "mmsi": "636019213",
+        "imo": "9842085",
+        "name": "MSC FAITH",
+        "last_heard": "2026-12-07T09:41:00.000Z",
+        "position": {
+          "lat": 45.3152,
+          "lon": 14.4352,
+          "at": "2026-12-07T11:19:00.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 1.6,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-07T11:00:00.000Z",
+        "previous_port": {
+          "locode": "SIKOP",
+          "name": "Koper",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-05T15:48:08.000Z",
+          "departed_at": "2026-12-06T19:47:22.354Z",
+          "url": "https://shiptrail.io/port/sikop-koper"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-05T15:48:08.000Z",
+            "departed_at": "2026-12-06T19:47:22.354Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-05T10:22:55.000Z",
+            "departed_at": "2026-12-05T15:00:10.031Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-12-02T08:22:12.000Z",
+            "departed_at": "2026-12-05T08:12:28.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-12-02T04:42:26.000Z",
+            "departed_at": "2026-12-02T07:03:55.972Z"
+          },
+          {
+            "locode": "ILHFA",
+            "name": "Haifa",
+            "country": "Israel",
+            "arrived_at": "2026-11-25T10:31:51.000Z",
+            "departed_at": "2026-11-25T21:10:37.000Z"
+          },
+          {
+            "locode": "ILHFA",
+            "name": "Haifa",
+            "country": "Israel",
+            "arrived_at": "2026-11-23T19:14:52.000Z",
+            "departed_at": "2026-11-25T05:43:00.000Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Koper",
+          "locode": "SIKOP",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-05T16:48:08+01:00",
+          "departed_at": "2026-12-06T20:47:22+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/636019213-msc-faith",
+          "retrieved_at": "2026-12-08T21:00:00+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": null
+    },
     {
       "call_id": "MSC CAITLIN II|AH647A",
       "name": "MSC CAITLIN II",
@@ -1216,133 +1104,6 @@
         }
       },
       "profile": null
-    },
-    {
-      "call_id": "MICHIGAN|AH646A",
-      "name": "MICHIGAN",
-      "shipper": "MSC",
-      "voyage_in": "AH646A",
-      "voyage_out": "AH646A",
-      "status": "DEPARTED",
-      "eta": "2026-11-27T12:00:00+01:00",
-      "etd": "2026-11-28T14:30:00+01:00",
-      "ata": "2026-11-27T10:30:00+01:00",
-      "atd": "2026-11-28T20:15:00+01:00",
-      "phase": "departed",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/ship/michigan-215020000",
-        "checked_at": "2026-11-28T18:30:01+01:00",
-        "found": true,
-        "mmsi": "215020000",
-        "distance_km": 4.1,
-        "nav": "Stopped",
-        "destination_raw": "HRRJK",
-        "destination": {
-          "locode": "HRRJK",
-          "name": "Rijeka, Croatia"
-        },
-        "destination_kind": "ais_destination",
-        "berth_consistent": true,
-        "last_report": "2026-11-28T15:19:00.000Z",
-        "nearest_port_label": "Rijeka",
-        "imo": "9437139"
-      },
-      "imo": "9437139",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/215020000-michigan",
-        "fetched_at": "2026-11-28T18:00:00+01:00",
-        "mmsi": "215020000",
-        "imo": "9437139",
-        "name": "MICHIGAN",
-        "last_heard": "2026-11-28T06:24:55.238Z",
-        "position": {
-          "lat": 45.3199,
-          "lon": 14.4527,
-          "at": "2026-11-28T08:12:39.000Z",
-          "status": null,
-          "speed_kn": null
-        },
-        "quay_distance_km": 0.14,
-        "at_quay": true,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-11-26T04:00:00.000Z",
-        "previous_port": {
-          "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia",
-          "arrived_at": "2026-11-24T22:58:18.000Z",
-          "departed_at": "2026-11-25T15:04:28.000Z",
-          "url": "https://shiptrail.io/port/sikop-koper"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-11-27T09:25:08.000Z",
-            "departed_at": "2026-11-28T08:12:39.000Z"
-          },
-          {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia",
-            "arrived_at": "2026-11-26T04:12:19.000Z",
-            "departed_at": "2026-11-27T08:15:08.000Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-11-24T22:58:18.000Z",
-            "departed_at": "2026-11-25T15:04:28.000Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-11-24T14:30:53.000Z",
-            "departed_at": "2026-11-24T22:14:57.194Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-11-21T06:47:01.000Z",
-            "departed_at": "2026-11-22T02:16:47.000Z"
-          },
-          {
-            "locode": "ITGIT",
-            "name": "Gioia Tauro",
-            "country": "Italy",
-            "arrived_at": "2026-11-19T21:31:30.000Z",
-            "departed_at": "2026-11-20T13:56:27.000Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Koper",
-          "locode": "SIKOP",
-          "country": "Slovenia",
-          "arrived_at": "2026-11-24T23:58:18+01:00",
-          "departed_at": "2026-11-25T16:04:28+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/215020000-michigan",
-          "retrieved_at": "2026-11-28T18:00:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": null
     }
   ],
   "ais": {
@@ -1350,18 +1111,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-08T21:30:00+01:00",
-      "last_attempt_at": "2026-12-08T21:30:00+01:00",
+      "fetched_at": "2026-12-08T22:00:00+01:00",
+      "last_attempt_at": "2026-12-08T22:00:00+01:00",
       "error": null,
-      "summary": "41 vessels reported within 15 km in the last 24 hours",
+      "summary": "42 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-08T21:30:00+01:00",
-      "last_attempt_at": "2026-12-08T21:30:00+01:00",
+      "fetched_at": "2026-12-08T22:00:00+01:00",
+      "last_attempt_at": "2026-12-08T22:00:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1372,21 +1133,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-08T21:30:00+01:00",
-      "last_attempt_at": "2026-12-08T21:30:00+01:00",
+      "fetched_at": "2026-12-08T22:00:00+01:00",
+      "last_attempt_at": "2026-12-08T22:00:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "eta_changed",
-      "call_id": "CMA CGM EUGENIE|PHX030E19",
-      "name": "CMA CGM EUGENIE",
-      "from": "2026-12-16T22:30:00+01:00",
-      "to": "2026-12-09T04:00:00+01:00",
-      "observed": "2026-12-04T11:00:00+01:00"
-    },
     {
       "type": "eta_changed",
       "call_id": "CMA CGM SAHARA|BMS0P0E19",
@@ -1457,11 +1210,18 @@
       "from": "2026-12-14T06:30:00+01:00",
       "to": "2026-12-16T06:30:00+01:00",
       "observed": "2026-12-08T12:30:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC FAITH|QX646E",
+      "name": "MSC FAITH",
+      "at": "2026-12-08T22:30:00+01:00",
+      "observed": "2026-12-08T22:00:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-08T22:30:00+01:00",
+  "next_check_at": "2026-12-08T23:00:00+01:00",
   "stale_grace_minutes": 100
 }

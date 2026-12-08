@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-26T19:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CMA CGM ANTIGONE",
-        "GANDA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-26T20:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5331,6 +5319,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-08T22:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6086,6 +6083,13 @@
       "from": "2026-12-14T06:30:00+01:00",
       "to": "2026-12-16T06:30:00+01:00",
       "observed": "2026-12-08T12:30:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC FAITH|QX646E",
+      "name": "MSC FAITH",
+      "at": "2026-12-08T22:30:00+01:00",
+      "observed": "2026-12-08T22:00:00+01:00"
     }
   ]
 }

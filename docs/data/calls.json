@@ -13,7 +13,7 @@
       "atd": "2026-11-29T04:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -138,7 +138,7 @@
       "atd": "2026-12-01T17:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T08:15:00+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "imo": "9997000",
       "ais": {
@@ -212,7 +212,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -334,7 +334,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -450,14 +450,14 @@
       "shipper": "MSC",
       "voyage_in": "QX646E",
       "voyage_out": "QX646E",
-      "status": "UNDER OPS",
+      "status": "COMPLETE",
       "eta": "2026-12-07T14:30:00+01:00",
       "etd": "2026-12-09T02:00:00+01:00",
       "ata": "2026-12-07T13:30:00+01:00",
-      "atd": null,
-      "phase": "at_berth",
+      "atd": "2026-12-08T22:30:00+01:00",
+      "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -565,31 +565,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T21:30:00+01:00",
+        "checked_at": "2026-12-08T22:00:00+01:00",
         "found": false
       },
       "imo": "9996991",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249920000-cma-cgm-eugenie",
-        "fetched_at": "2026-12-08T21:00:00+01:00",
+        "fetched_at": "2026-12-08T22:00:00+01:00",
         "mmsi": "249920000",
         "imo": "9996991",
         "name": "CMA CGM EUGENIE",
-        "last_heard": "2026-12-08T19:57:23.000Z",
+        "last_heard": "2026-12-08T20:17:48.341Z",
         "position": {
-          "lat": 44.97757,
-          "lon": 14.21339,
-          "at": "2026-12-08T19:57:23.000Z",
+          "lat": 45.06269,
+          "lon": 14.24454,
+          "at": "2026-12-08T20:17:48.341Z",
           "status": "Under way under engine power",
-          "speed_kn": 15.7
+          "speed_kn": 15.6
         },
-        "quay_distance_km": 42.51,
+        "quay_distance_km": 33,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -632,12 +632,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-08T21:30:00+01:00",
+        "checked_at": "2026-12-08T22:00:00+01:00",
         "found": false
       },
       "imo": "9304746",
@@ -737,7 +737,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -896,7 +896,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true
     },
     "SC MEDFORD|154W": {
@@ -912,7 +912,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -929,7 +929,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-08T21:30:00+01:00",
+      "last_seen": "2026-12-08T22:00:00+01:00",
       "listed": true
     },
     "MICHIGAN|AH646A": {
