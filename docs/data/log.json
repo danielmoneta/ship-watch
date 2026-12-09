@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-27T17:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "MICHIGAN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-27T18:00:01+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5299,6 +5288,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-09T15:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "CMA CGM EUGENIE"
+      ],
+      "events": 2,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6108,6 +6108,22 @@
       "from": "2026-12-12T06:30:00+01:00",
       "to": "2026-12-12T22:30:00+01:00",
       "observed": "2026-12-09T13:00:00+01:00"
+    },
+    {
+      "type": "etd_changed",
+      "call_id": "CMA CGM EUGENIE|PHX030E19",
+      "name": "CMA CGM EUGENIE",
+      "from": "2026-12-11T06:30:00+01:00",
+      "to": "2026-12-11T04:30:00+01:00",
+      "observed": "2026-12-09T15:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC SALERNO|QX648E",
+      "name": "MSC SALERNO",
+      "from": "2026-12-12T22:30:00+01:00",
+      "to": "2026-12-13T06:30:00+01:00",
+      "observed": "2026-12-09T15:30:00+01:00"
     }
   ]
 }
