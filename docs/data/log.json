@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-27T15:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "MICHIGAN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-11-27T16:00:01+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5305,6 +5292,17 @@
         "CMA CGM EUGENIE"
       ],
       "events": 3,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-09T13:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "CMA CGM EUGENIE"
+      ],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
