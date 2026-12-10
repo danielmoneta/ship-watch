@@ -13,7 +13,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -135,7 +135,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -258,7 +258,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -366,12 +366,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-10T05:00:00+01:00",
+        "checked_at": "2026-12-10T05:30:00+01:00",
         "found": false
       },
       "imo": "9996991",
@@ -433,27 +433,27 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-10T05:00:00+01:00",
+        "checked_at": "2026-12-10T05:30:00+01:00",
         "found": false
       },
       "imo": "9304746",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
-        "fetched_at": "2026-12-10T04:30:01+01:00",
+        "fetched_at": "2026-12-10T05:30:00+01:00",
         "mmsi": "636021517",
         "imo": "9304746",
         "name": "MSC ANTWERP III",
-        "last_heard": "2026-12-10T03:28:21.000Z",
+        "last_heard": "2026-12-10T04:28:21.000Z",
         "position": {
           "lat": 45.62944,
-          "lon": 13.76311,
-          "at": "2026-12-10T03:28:21.000Z",
+          "lon": 13.76317,
+          "at": "2026-12-10T04:28:21.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -538,12 +538,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-10T05:00:00+01:00",
+        "checked_at": "2026-12-10T05:30:00+01:00",
         "found": false
       },
       "imo": "9220861",
@@ -701,7 +701,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -718,7 +718,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true
     },
     "CMA CGM ARGON|PHX050E19": {
@@ -734,7 +734,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T05:00:00+01:00",
+      "last_seen": "2026-12-10T05:30:00+01:00",
       "listed": true
     },
     "CMA CGM CARMEN|PHX010E19": {
