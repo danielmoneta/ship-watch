@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-28T22:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "CMA CGM QUEST"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-28T23:00:00+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5249,6 +5238,17 @@
     },
     {
       "at": "2026-12-10T23:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "CMA CGM EUGENIE"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-11T00:00:00+01:00",
       "terminal_ok": true,
       "rows": 9,
       "berth": [
