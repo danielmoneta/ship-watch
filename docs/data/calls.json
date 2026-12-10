@@ -13,7 +13,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -135,7 +135,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -258,7 +258,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -366,12 +366,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-10T10:00:00+01:00",
+        "checked_at": "2026-12-10T10:30:00+01:00",
         "found": false
       },
       "imo": "9996991",
@@ -433,31 +433,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-10T10:00:00+01:00",
+        "checked_at": "2026-12-10T10:30:00+01:00",
         "found": false
       },
       "imo": "9304746",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636021517-msc-antwerp-iii",
-        "fetched_at": "2026-12-10T09:30:00+01:00",
+        "fetched_at": "2026-12-10T10:30:00+01:00",
         "mmsi": "636021517",
         "imo": "9304746",
         "name": "MSC ANTWERP III",
-        "last_heard": "2026-12-10T08:28:23.000Z",
+        "last_heard": "2026-12-10T09:29:35.000Z",
         "position": {
-          "lat": 45.62946,
-          "lon": 13.76313,
-          "at": "2026-12-10T08:28:23.000Z",
-          "status": "Moored",
-          "speed_kn": 0
+          "lat": 45.63791,
+          "lon": 13.72526,
+          "at": "2026-12-10T09:29:35.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 10.8
         },
-        "quay_distance_km": 63.95,
+        "quay_distance_km": 66.95,
         "at_quay": false,
         "destination_raw": "RIJEKA",
         "bound_for": {
@@ -465,15 +465,22 @@
           "name": "Rijeka",
           "country": "Croatia"
         },
-        "destination_eta": "2026-12-11T15:00:00.000Z",
-        "previous_port": null,
+        "destination_eta": "2026-12-11T20:00:00.000Z",
+        "previous_port": {
+          "locode": "ITTRS",
+          "name": "Trieste",
+          "country": "Italy",
+          "arrived_at": "2026-12-09T15:22:26.969Z",
+          "departed_at": "2026-12-10T09:17:34.000Z",
+          "url": "https://shiptrail.io/port/ittrs-trieste"
+        },
         "recent_calls": [
           {
             "locode": "ITTRS",
             "name": "Trieste",
             "country": "Italy",
             "arrived_at": "2026-12-09T15:22:26.969Z",
-            "departed_at": null
+            "departed_at": "2026-12-10T09:17:34.000Z"
           },
           {
             "locode": "ITTRS",
@@ -519,10 +526,7 @@
           "portOfRegistry": "Valletta",
           "yardNumber": "380"
         },
-        "still_in_port": {
-          "locode": "ITTRS",
-          "name": "Trieste"
-        }
+        "still_in_port": null
       }
     },
     "CMA CGM SAHARA|BMS0P0E19": {
@@ -538,12 +542,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-10T10:00:00+01:00",
+        "checked_at": "2026-12-10T10:30:00+01:00",
         "found": false
       },
       "imo": "9220861",
@@ -701,7 +705,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -718,7 +722,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true
     },
     "CMA CGM ARGON|PHX050E19": {
@@ -734,7 +738,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-10T10:00:00+01:00",
+      "last_seen": "2026-12-10T10:30:00+01:00",
       "listed": true
     },
     "CMA CGM CARMEN|PHX010E19": {
