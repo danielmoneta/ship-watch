@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T23:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM CARMEN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-30T00:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5262,6 +5251,15 @@
       "events": 1,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-11T16:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6148,6 +6146,14 @@
       "name": "MSC ANTWERP III",
       "at": "2026-12-11T16:30:00+01:00",
       "observed": "2026-12-11T16:00:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-11T16:15:01+01:00"
     }
   ]
 }
