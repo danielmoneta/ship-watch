@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T18:15:00+01:00",
+  "generated_at": "2026-12-11T18:30:01+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=01.12.2026&to=01.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-11T18:15:00+01:00",
-    "last_attempt_at": "2026-12-11T18:15:00+01:00",
+    "fetched_at": "2026-12-11T18:30:01+01:00",
+    "last_attempt_at": "2026-12-11T18:30:01+01:00",
     "rows": 9,
     "error": null
   },
@@ -29,7 +29,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-11T18:15:00+01:00",
+          "checked_at": "2026-12-11T18:30:01+01:00",
           "found": false
         },
         "imo": "9220861",
@@ -243,7 +243,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T18:15:00+01:00",
+        "checked_at": "2026-12-11T18:30:01+01:00",
         "found": false
       },
       "trail": {
@@ -448,10 +448,190 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T18:15:00+01:00",
+        "checked_at": "2026-12-11T18:30:01+01:00",
         "found": false
       },
-      "profile": null
+      "imo": "9968322",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
+        "fetched_at": "2026-12-11T18:30:01+01:00",
+        "mmsi": "636025635",
+        "imo": "9968322",
+        "name": "MSC SALERNO",
+        "last_heard": "2026-12-11T17:28:56.000Z",
+        "position": {
+          "lat": 45.49798,
+          "lon": 13.12924,
+          "at": "2026-12-11T17:28:56.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 10.7
+        },
+        "quay_distance_km": 105.33,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-12T06:00:00.000Z",
+        "previous_port": {
+          "locode": "SIKOP",
+          "name": "Koper",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-10T19:03:12.000Z",
+          "departed_at": "2026-12-11T14:25:21.000Z",
+          "url": "https://shiptrail.io/port/sikop-koper"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-10T19:03:12.000Z",
+            "departed_at": "2026-12-11T14:25:21.000Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-10T02:27:26.000Z",
+            "departed_at": "2026-12-10T17:39:17.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-12-07T13:23:24.712Z",
+            "departed_at": "2026-12-10T01:16:56.674Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-12-07T12:17:59.078Z",
+            "departed_at": "2026-12-07T12:42:07.485Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-07T11:03:38.543Z",
+            "departed_at": "2026-12-07T11:41:18.260Z"
+          },
+          {
+            "locode": "ILHFA",
+            "name": "Haifa",
+            "country": "Israel",
+            "arrived_at": "2026-12-01T04:08:36.000Z",
+            "departed_at": "2026-12-03T15:52:14.000Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Koper",
+          "locode": "SIKOP",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-10T20:03:12+01:00",
+          "departed_at": "2026-12-11T15:25:21+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
+          "retrieved_at": "2026-12-11T18:30:01+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": {
+        "imo": "9968322",
+        "name": "MSC SALERNO",
+        "aliases": [],
+        "mmsi": "636025635",
+        "fields": {
+          "flag": {
+            "value": "Liberia",
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "high",
+            "note": "Shiptrail and VesselFinder agree"
+          },
+          "type": {
+            "value": "Container ship",
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "medium"
+          },
+          "year_built": {
+            "value": 2025,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "medium"
+          },
+          "length_m": {
+            "value": 366,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "high",
+            "note": "Shiptrail AIS 366 m; VesselFinder LOA 365.97 m"
+          },
+          "beam_m": {
+            "value": 51,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "high",
+            "note": "Shiptrail AIS and VesselFinder agree"
+          },
+          "gross_tonnage": {
+            "value": 155955,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "medium"
+          },
+          "deadweight_t": {
+            "value": 202060,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "5LYK5",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "medium"
+          },
+          "teu": {
+            "value": 16196,
+            "source": "Flexport Atlas (via web search summary)",
+            "source_url": "https://atlas.flexport.com/vessel/imo:9968322/mmsi:636025635/name:msc-salerno",
+            "retrieved_at": "2026-12-11T19:20:00+01:00",
+            "confidence": "low",
+            "note": "Single source, from a search summary; trackers leave TEU blank"
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "partial",
+          "researched_at": "2026-12-11T19:20:00+01:00",
+          "missing": [
+            "photo",
+            "builder",
+            "operator"
+          ],
+          "notes": "IMO 9968322 confirmed by Shiptrail, VesselFinder, Flexport and MaritimeOptima (same MMSI 636025635). No Commons photo."
+        }
+      }
     },
     {
       "call_id": "CMA CGM ARGON|PHX050E19",
@@ -1036,8 +1216,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-11T18:15:00+01:00",
-      "last_attempt_at": "2026-12-11T18:15:00+01:00",
+      "fetched_at": "2026-12-11T18:30:01+01:00",
+      "last_attempt_at": "2026-12-11T18:30:01+01:00",
       "error": null,
       "summary": "43 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
@@ -1046,8 +1226,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-11T18:15:00+01:00",
-      "last_attempt_at": "2026-12-11T18:15:00+01:00",
+      "fetched_at": "2026-12-11T18:30:01+01:00",
+      "last_attempt_at": "2026-12-11T18:30:01+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1058,8 +1238,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-11T18:15:00+01:00",
-      "last_attempt_at": "2026-12-11T18:15:00+01:00",
+      "fetched_at": "2026-12-11T18:30:01+01:00",
+      "last_attempt_at": "2026-12-11T18:30:01+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1143,24 +1323,8 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [
-    {
-      "name": "MSC SALERNO",
-      "imo": null,
-      "priority": "next_arrival"
-    }
-  ],
-  "research_needed": [
-    {
-      "name": "MSC SALERNO",
-      "imo": null,
-      "call_id": "MSC SALERNO|QX648E",
-      "priority": "next_arrival",
-      "reasons": [
-        "unidentified: no IMO known for this name"
-      ]
-    }
-  ],
-  "next_check_at": "2026-12-11T19:15:00+01:00",
+  "research_pending": [],
+  "research_needed": [],
+  "next_check_at": "2026-12-11T19:30:01+01:00",
   "stale_grace_minutes": 100
 }
