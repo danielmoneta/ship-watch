@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T06:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM CARMEN"
-      ],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-29T07:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5262,6 +5251,17 @@
         "MSC ANTWERP III"
       ],
       "events": 1,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-11T07:45:01+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "MSC ANTWERP III"
+      ],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
