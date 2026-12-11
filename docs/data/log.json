@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T12:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM CARMEN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-29T13:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5264,6 +5253,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-11T11:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "MSC ANTWERP III"
+      ],
+      "events": 2,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6119,6 +6119,22 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-11T07:15:01+01:00"
+    },
+    {
+      "type": "etd_changed",
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "from": "2026-12-11T14:30:00+01:00",
+      "to": "2026-12-11T16:30:00+01:00",
+      "observed": "2026-12-11T11:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM SAHARA|BMS0P0E19",
+      "name": "CMA CGM SAHARA",
+      "from": "2026-12-11T14:30:00+01:00",
+      "to": "2026-12-11T18:30:00+01:00",
+      "observed": "2026-12-11T11:30:00+01:00"
     }
   ]
 }
