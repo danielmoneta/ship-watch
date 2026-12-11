@@ -1,0 +1,87 @@
+{
+  "imo": "9968322",
+  "name": "MSC SALERNO",
+  "aliases": [],
+  "mmsi": "636025635",
+  "fields": {
+    "flag": {
+      "value": "Liberia",
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail and VesselFinder agree"
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2025,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "medium"
+    },
+    "length_m": {
+      "value": 366,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail AIS 366 m; VesselFinder LOA 365.97 m"
+    },
+    "beam_m": {
+      "value": 51,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail AIS and VesselFinder agree"
+    },
+    "gross_tonnage": {
+      "value": 155955,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "medium"
+    },
+    "deadweight_t": {
+      "value": 202060,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9968322",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "5LYK5",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "medium"
+    },
+    "teu": {
+      "value": 16196,
+      "source": "Flexport Atlas (via web search summary)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9968322/mmsi:636025635/name:msc-salerno",
+      "retrieved_at": "2026-12-11T19:20:00+01:00",
+      "confidence": "low",
+      "note": "Single source, from a search summary; trackers leave TEU blank"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-11T19:20:00+01:00",
+    "missing": [
+      "photo",
+      "builder",
+      "operator"
+    ],
+    "notes": "IMO 9968322 confirmed by Shiptrail, VesselFinder, Flexport and MaritimeOptima (same MMSI 636025635). No Commons photo."
+  }
+}
