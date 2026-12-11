@@ -13,7 +13,7 @@
       "atd": "2026-12-02T21:15:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-23T06:45:00+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -135,7 +135,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -258,7 +258,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -366,7 +366,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -433,12 +433,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T12:45:00+01:00",
+        "checked_at": "2026-12-11T13:00:00+01:00",
         "found": false
       },
       "imo": "9304746",
@@ -542,31 +542,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T12:45:00+01:00",
+        "checked_at": "2026-12-11T13:00:00+01:00",
         "found": false
       },
       "imo": "9220861",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
-        "fetched_at": "2026-12-11T12:00:00+01:00",
+        "fetched_at": "2026-12-11T13:00:00+01:00",
         "mmsi": "242494400",
         "imo": "9220861",
         "name": "CMA CGM SAHARA",
-        "last_heard": "2026-12-11T10:59:18.000Z",
+        "last_heard": "2026-12-11T11:59:06.000Z",
         "position": {
-          "lat": 44.54642,
-          "lon": 13.83454,
-          "at": "2026-12-11T10:59:18.000Z",
+          "lat": 44.71488,
+          "lon": 14.05579,
+          "at": "2026-12-11T11:59:06.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 14.9
+          "speed_kn": 9.5
         },
-        "quay_distance_km": 98.9,
+        "quay_distance_km": 74.23,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -574,7 +574,7 @@
           "name": "Rijeka",
           "country": "Croatia"
         },
-        "destination_eta": "2026-12-11T15:00:00.000Z",
+        "destination_eta": "2026-12-11T16:00:00.000Z",
         "previous_port": {
           "locode": "MTMLA",
           "name": "Valletta",
@@ -705,13 +705,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T12:45:00+01:00",
+        "checked_at": "2026-12-11T13:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -814,7 +814,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true
     },
     "CMA CGM ARGON|PHX050E19": {
@@ -830,7 +830,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-11T12:45:00+01:00",
+      "last_seen": "2026-12-11T13:00:00+01:00",
       "listed": true
     },
     "CMA CGM CARMEN|PHX010E19": {
