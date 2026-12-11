@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T05:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-29T06:00:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5258,6 +5249,17 @@
         "shiptrail: HTTP 530 (MSC ANTWERP III)",
         "shiptrail: HTTP 530 (SC MEDFORD)"
       ]
+    },
+    {
+      "at": "2026-12-11T06:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "MSC ANTWERP III"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
