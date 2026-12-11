@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-30T09:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM CARMEN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-30T10:00:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5254,6 +5243,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-11T20:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "CMA CGM SAHARA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6155,6 +6155,14 @@
       "name": "CMA CGM SAHARA",
       "at": "2026-12-11T18:00:00+01:00",
       "observed": "2026-12-11T18:15:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM SAHARA|BMS0P0E19",
+      "name": "CMA CGM SAHARA",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-11T20:00:00+01:00"
     }
   ]
 }
