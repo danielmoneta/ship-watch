@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T04:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM QUEST"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-29T04:15:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5255,6 +5244,15 @@
       "events": 1,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-11T05:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6087,6 +6085,14 @@
       "name": "CMA CGM EUGENIE",
       "at": "2026-12-11T04:45:00+01:00",
       "observed": "2026-12-11T04:45:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM EUGENIE|PHX030E19",
+      "name": "CMA CGM EUGENIE",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-11T05:00:01+01:00"
     }
   ]
 }

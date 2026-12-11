@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T04:45:00+01:00",
+  "generated_at": "2026-12-11T05:00:01+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=01.12.2026&to=01.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-11T04:45:00+01:00",
-    "last_attempt_at": "2026-12-11T04:45:00+01:00",
+    "fetched_at": "2026-12-11T05:00:01+01:00",
+    "last_attempt_at": "2026-12-11T05:00:01+01:00",
     "rows": 9,
     "error": null
   },
@@ -31,7 +31,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T04:45:00+01:00",
+        "checked_at": "2026-12-11T05:00:01+01:00",
         "found": false
       },
       "imo": "9304746",
@@ -252,14 +252,14 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-11T04:45:00+01:00",
+        "checked_at": "2026-12-11T05:00:01+01:00",
         "found": false
       },
       "imo": "9220861",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
-        "fetched_at": "2026-12-11T04:00:01+01:00",
+        "fetched_at": "2026-12-11T05:00:01+01:00",
         "mmsi": "242494400",
         "imo": "9220861",
         "name": "CMA CGM SAHARA",
@@ -344,7 +344,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
-          "retrieved_at": "2026-12-11T04:00:01+01:00",
+          "retrieved_at": "2026-12-11T05:00:01+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -494,7 +494,7 @@
       "shipper": "CMA",
       "voyage_in": "PHX030E19",
       "voyage_out": "PHX030E19",
-      "status": "COMPLETE",
+      "status": "DEPARTED",
       "eta": "2026-12-08T22:30:00+01:00",
       "etd": "2026-12-11T04:30:00+01:00",
       "ata": "2026-12-09T01:00:00+01:00",
@@ -1027,8 +1027,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-11T04:45:00+01:00",
-      "last_attempt_at": "2026-12-11T04:45:00+01:00",
+      "fetched_at": "2026-12-11T05:00:01+01:00",
+      "last_attempt_at": "2026-12-11T05:00:01+01:00",
       "error": null,
       "summary": "41 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
@@ -1037,8 +1037,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-11T04:45:00+01:00",
-      "last_attempt_at": "2026-12-11T04:45:00+01:00",
+      "fetched_at": "2026-12-11T05:00:01+01:00",
+      "last_attempt_at": "2026-12-11T05:00:01+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1049,20 +1049,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-11T04:45:00+01:00",
-      "last_attempt_at": "2026-12-11T04:45:00+01:00",
+      "fetched_at": "2026-12-11T05:00:01+01:00",
+      "last_attempt_at": "2026-12-11T05:00:01+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "departed",
-      "call_id": "MSC FAITH|QX646E",
-      "name": "MSC FAITH",
-      "at": "2026-12-08T22:30:00+01:00",
-      "observed": "2026-12-08T22:00:00+01:00"
-    },
     {
       "type": "status_changed",
       "call_id": "MSC FAITH|QX646E",
@@ -1132,11 +1125,19 @@
       "name": "CMA CGM EUGENIE",
       "at": "2026-12-11T04:45:00+01:00",
       "observed": "2026-12-11T04:45:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM EUGENIE|PHX030E19",
+      "name": "CMA CGM EUGENIE",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-11T05:00:01+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-11T05:45:00+01:00",
+  "next_check_at": "2026-12-11T06:00:01+01:00",
   "stale_grace_minutes": 100
 }
