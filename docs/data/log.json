@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T05:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-29T05:45:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5253,6 +5244,20 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-11T06:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [
+        "MSC ANTWERP III"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": [
+        "shiptrail: HTTP 530 (MSC ANTWERP III)",
+        "shiptrail: HTTP 530 (SC MEDFORD)"
+      ]
     }
   ],
   "events": [
@@ -6093,6 +6098,13 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-11T05:00:01+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC ANTWERP III|AH648A",
+      "name": "MSC ANTWERP III",
+      "at": "2026-12-11T06:20:00+01:00",
+      "observed": "2026-12-11T06:30:00+01:00"
     }
   ]
 }
