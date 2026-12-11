@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-11-29T04:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-11-29T04:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5251,6 +5242,15 @@
       "rows": 9,
       "berth": [],
       "events": 1,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-11T05:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
