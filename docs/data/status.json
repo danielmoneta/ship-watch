@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T10:00:01+01:00",
+  "generated_at": "2026-12-12T10:30:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=02.12.2026&to=02.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-12T10:00:01+01:00",
-    "last_attempt_at": "2026-12-12T10:00:01+01:00",
+    "fetched_at": "2026-12-12T10:30:00+01:00",
+    "last_attempt_at": "2026-12-12T10:30:00+01:00",
     "rows": 8,
     "error": null
   },
@@ -30,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-12T10:00:01+01:00",
+          "checked_at": "2026-12-12T10:30:00+01:00",
           "found": false
         },
         "trail": {
@@ -242,26 +242,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T10:00:01+01:00",
+        "checked_at": "2026-12-12T10:30:00+01:00",
         "found": false
       },
       "imo": "9968322",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
-        "fetched_at": "2026-12-12T09:30:00+01:00",
+        "fetched_at": "2026-12-12T10:30:00+01:00",
         "mmsi": "636025635",
         "imo": "9968322",
         "name": "MSC SALERNO",
-        "last_heard": "2026-12-12T08:29:21.000Z",
+        "last_heard": "2026-12-12T09:29:19.000Z",
         "position": {
-          "lat": 45.26908,
-          "lon": 14.43242,
-          "at": "2026-12-12T08:29:21.000Z",
+          "lat": 45.269,
+          "lon": 14.43225,
+          "at": "2026-12-12T09:29:19.000Z",
           "status": "At anchor",
           "speed_kn": 0
         },
-        "quay_distance_km": 5.92,
+        "quay_distance_km": 5.93,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -334,7 +334,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
-          "retrieved_at": "2026-12-12T09:30:00+01:00",
+          "retrieved_at": "2026-12-12T10:30:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -442,7 +442,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T10:00:01+01:00",
+        "checked_at": "2026-12-12T10:30:00+01:00",
         "found": false
       },
       "imo": "9996692",
@@ -1164,8 +1164,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-12T10:00:01+01:00",
-      "last_attempt_at": "2026-12-12T10:00:01+01:00",
+      "fetched_at": "2026-12-12T10:30:00+01:00",
+      "last_attempt_at": "2026-12-12T10:30:00+01:00",
       "error": null,
       "summary": "48 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
@@ -1174,8 +1174,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-12T10:00:01+01:00",
-      "last_attempt_at": "2026-12-12T10:00:01+01:00",
+      "fetched_at": "2026-12-12T10:30:00+01:00",
+      "last_attempt_at": "2026-12-12T10:30:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1186,8 +1186,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-12T10:00:01+01:00",
-      "last_attempt_at": "2026-12-12T10:00:01+01:00",
+      "fetched_at": "2026-12-12T10:30:00+01:00",
+      "last_attempt_at": "2026-12-12T10:30:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1273,6 +1273,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-12T11:00:01+01:00",
+  "next_check_at": "2026-12-12T11:30:00+01:00",
   "stale_grace_minutes": 100
 }
