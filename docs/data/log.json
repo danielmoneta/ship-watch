@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-01T19:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-01T19:45:00+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5273,6 +5264,17 @@
     },
     {
       "at": "2026-12-12T20:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 8,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-12T20:30:00+01:00",
       "terminal_ok": true,
       "rows": 8,
       "berth": [
