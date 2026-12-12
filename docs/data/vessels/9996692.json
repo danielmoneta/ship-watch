@@ -1,0 +1,103 @@
+{
+  "imo": "9996692",
+  "name": "CMA CGM ARGON",
+  "aliases": [],
+  "mmsi": "249533000",
+  "fields": {
+    "flag": {
+      "value": "Malta",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium"
+    },
+    "type": {
+      "value": "Container ship (methanol dual-fuel)",
+      "source": "Ship & Bunker / WebSearch summary",
+      "source_url": "https://shipandbunker.com/news/world/718666-cma-cgm-adds-methanol-fuelled-boxship-to-its-fleet",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2025,
+      "source": "CMA CGM fleet page (delivery 2025-05-15); Gard",
+      "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 335.23,
+      "source": "CMA CGM fleet page (LOA, via search summary); Shiptrail AIS 335 m",
+      "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "high"
+    },
+    "beam_m": {
+      "value": 51,
+      "source": "CMA CGM fleet page; Shiptrail AIS",
+      "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "high"
+    },
+    "teu": {
+      "value": 13128,
+      "source": "CMA CGM fleet page (nominal TEU, via search summary)",
+      "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 128060,
+      "source": "CMA CGM fleet page; Gard",
+      "source_url": "https://gard.no/vessels/518367/",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "high"
+    },
+    "deadweight_t": {
+      "value": 147196,
+      "source": "CMA CGM fleet page",
+      "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium",
+      "note": "Gard lists 146,200 t"
+    },
+    "builder": {
+      "value": "Hyundai Samho Heavy Industries",
+      "source": "Shipspotting / search summaries",
+      "source_url": "https://www.shipspotting.com/photos/3808871",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium"
+    },
+    "operator": {
+      "value": "CMA CGM",
+      "source": "CMA CGM fleet page",
+      "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "high"
+    },
+    "callsign": {
+      "value": "9HA6287",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium"
+    },
+    "class": {
+      "value": "DNV",
+      "source": "Gard",
+      "source_url": "https://gard.no/vessels/518367/",
+      "retrieved_at": "2026-12-12T06:00:00+01:00",
+      "confidence": "medium"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-12T06:00:00+01:00",
+    "missing": [
+      "photo"
+    ],
+    "notes": "IMO 9996692 confirmed by Shiptrail, CMA CGM fleet page, Gard and Shipspotting. Some values from search summaries. No Commons photo."
+  }
+}
