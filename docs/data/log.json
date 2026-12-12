@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-01T11:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "CMA CGM CARMEN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-01T12:00:01+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5266,6 +5255,19 @@
       ],
       "events": 0,
       "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-12T15:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 8,
+      "berth": [
+        "SC MEDFORD"
+      ],
+      "events": 0,
+      "research_needed": [
+        "SC MEDFORD"
+      ],
       "errors": []
     }
   ],
