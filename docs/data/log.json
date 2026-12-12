@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-01T01:00:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "CMA CGM CARMEN"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-01T01:30:01+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5261,6 +5250,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-12T07:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 8,
+      "berth": [
+        "SC MEDFORD",
+        "CMA CGM SAHARA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6177,6 +6178,14 @@
       "name": "SC MEDFORD",
       "at": "2026-12-12T06:00:00+01:00",
       "observed": "2026-12-12T05:45:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "SC MEDFORD|154W",
+      "name": "SC MEDFORD",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-12T07:30:00+01:00"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T07:00:00+01:00",
+  "generated_at": "2026-12-12T07:30:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=02.12.2026&to=02.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-12T07:00:00+01:00",
-    "last_attempt_at": "2026-12-12T07:00:00+01:00",
+    "fetched_at": "2026-12-12T07:30:00+01:00",
+    "last_attempt_at": "2026-12-12T07:30:00+01:00",
     "rows": 8,
     "error": null
   },
@@ -20,7 +20,7 @@
         "shipper": "COS",
         "voyage_in": "154W",
         "voyage_out": "154E",
-        "status": "ARRIVED",
+        "status": "UNDER OPS",
         "eta": "2026-12-12T06:30:00+01:00",
         "etd": "2026-12-13T06:30:00+01:00",
         "ata": "2026-12-12T06:00:00+01:00",
@@ -30,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-12T07:00:00+01:00",
+          "checked_at": "2026-12-12T07:30:00+01:00",
           "found": false
         },
         "trail": {
@@ -239,7 +239,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-12T07:00:00+01:00",
+          "checked_at": "2026-12-12T07:30:00+01:00",
           "found": false
         },
         "imo": "9220861",
@@ -452,26 +452,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T07:00:00+01:00",
+        "checked_at": "2026-12-12T07:30:00+01:00",
         "found": false
       },
       "imo": "9968322",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
-        "fetched_at": "2026-12-12T06:30:00+01:00",
+        "fetched_at": "2026-12-12T07:30:00+01:00",
         "mmsi": "636025635",
         "imo": "9968322",
         "name": "MSC SALERNO",
-        "last_heard": "2026-12-12T05:29:17.000Z",
+        "last_heard": "2026-12-12T06:29:16.000Z",
         "position": {
-          "lat": 45.21896,
-          "lon": 14.36701,
-          "at": "2026-12-12T05:29:17.000Z",
+          "lat": 45.21342,
+          "lon": 14.3837,
+          "at": "2026-12-12T06:29:16.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 2.8
+          "speed_kn": 7
         },
-        "quay_distance_km": 13.16,
+        "quay_distance_km": 13.08,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -544,7 +544,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
-          "retrieved_at": "2026-12-12T06:30:00+01:00",
+          "retrieved_at": "2026-12-12T07:30:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -652,7 +652,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T07:00:00+01:00",
+        "checked_at": "2026-12-12T07:30:00+01:00",
         "found": false
       },
       "imo": "9996692",
@@ -1387,8 +1387,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-12T07:00:00+01:00",
-      "last_attempt_at": "2026-12-12T07:00:00+01:00",
+      "fetched_at": "2026-12-12T07:30:00+01:00",
+      "last_attempt_at": "2026-12-12T07:30:00+01:00",
       "error": null,
       "summary": "47 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
@@ -1397,8 +1397,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-12T07:00:00+01:00",
-      "last_attempt_at": "2026-12-12T07:00:00+01:00",
+      "fetched_at": "2026-12-12T07:30:00+01:00",
+      "last_attempt_at": "2026-12-12T07:30:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1409,20 +1409,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-12T07:00:00+01:00",
-      "last_attempt_at": "2026-12-12T07:00:00+01:00",
+      "fetched_at": "2026-12-12T07:30:00+01:00",
+      "last_attempt_at": "2026-12-12T07:30:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "arrived",
-      "call_id": "MSC ANTWERP III|AH648A",
-      "name": "MSC ANTWERP III",
-      "at": "2026-12-11T06:20:00+01:00",
-      "observed": "2026-12-11T06:30:00+01:00"
-    },
     {
       "type": "status_changed",
       "call_id": "MSC ANTWERP III|AH648A",
@@ -1491,11 +1484,19 @@
       "name": "SC MEDFORD",
       "at": "2026-12-12T06:00:00+01:00",
       "observed": "2026-12-12T05:45:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "SC MEDFORD|154W",
+      "name": "SC MEDFORD",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-12T07:30:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-12T08:00:00+01:00",
+  "next_check_at": "2026-12-12T08:30:00+01:00",
   "stale_grace_minutes": 100
 }
