@@ -13,7 +13,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -136,7 +136,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -244,7 +244,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -311,7 +311,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -420,27 +420,27 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T07:45:00+01:00",
+        "checked_at": "2026-12-12T08:00:00+01:00",
         "found": false
       },
       "imo": "9220861",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
-        "fetched_at": "2026-12-12T07:00:00+01:00",
+        "fetched_at": "2026-12-12T08:00:00+01:00",
         "mmsi": "242494400",
         "imo": "9220861",
         "name": "CMA CGM SAHARA",
-        "last_heard": "2026-12-12T05:56:47.000Z",
+        "last_heard": "2026-12-12T06:56:47.000Z",
         "position": {
           "lat": 45.31932,
-          "lon": 14.4554,
-          "at": "2026-12-12T05:56:47.000Z",
+          "lon": 14.45541,
+          "at": "2026-12-12T06:56:47.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -583,13 +583,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T07:45:00+01:00",
+        "checked_at": "2026-12-12T08:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -692,12 +692,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T07:45:00+01:00",
+        "checked_at": "2026-12-12T08:00:00+01:00",
         "found": false
       },
       "imo": "9968322",
@@ -794,31 +794,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T07:45:00+01:00",
+      "last_seen": "2026-12-12T08:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T07:45:00+01:00",
+        "checked_at": "2026-12-12T08:00:00+01:00",
         "found": false
       },
       "imo": "9996692",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
-        "fetched_at": "2026-12-12T07:00:00+01:00",
+        "fetched_at": "2026-12-12T08:00:00+01:00",
         "mmsi": "249533000",
         "imo": "9996692",
         "name": "CMA CGM ARGON",
-        "last_heard": "2026-12-12T05:58:30.000Z",
+        "last_heard": "2026-12-12T06:58:25.000Z",
         "position": {
-          "lat": 34.46603,
-          "lon": 32.19474,
-          "at": "2026-12-12T05:58:30.000Z",
+          "lat": 34.50423,
+          "lon": 31.86895,
+          "at": "2026-12-12T06:58:25.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 16.1
+          "speed_kn": 16.3
         },
-        "quay_distance_km": 1928.32,
+        "quay_distance_km": 1903.96,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
