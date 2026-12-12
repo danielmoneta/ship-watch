@@ -13,7 +13,7 @@
       "atd": "2026-12-03T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -136,7 +136,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -244,7 +244,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -311,7 +311,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -420,12 +420,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T08:00:00+01:00",
+        "checked_at": "2026-12-12T08:30:00+01:00",
         "found": false
       },
       "imo": "9220861",
@@ -583,13 +583,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T08:00:00+01:00",
+        "checked_at": "2026-12-12T08:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -692,31 +692,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T08:00:00+01:00",
+        "checked_at": "2026-12-12T08:30:00+01:00",
         "found": false
       },
       "imo": "9968322",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636025635-msc-salerno",
-        "fetched_at": "2026-12-12T07:30:00+01:00",
+        "fetched_at": "2026-12-12T08:30:00+01:00",
         "mmsi": "636025635",
         "imo": "9968322",
         "name": "MSC SALERNO",
-        "last_heard": "2026-12-12T06:29:16.000Z",
+        "last_heard": "2026-12-12T07:29:17.000Z",
         "position": {
-          "lat": 45.21342,
-          "lon": 14.3837,
-          "at": "2026-12-12T06:29:16.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 7
+          "lat": 45.26924,
+          "lon": 14.43143,
+          "at": "2026-12-12T07:29:17.000Z",
+          "status": "At anchor",
+          "speed_kn": 0.3
         },
-        "quay_distance_km": 13.08,
+        "quay_distance_km": 5.93,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -734,6 +734,13 @@
           "url": "https://shiptrail.io/port/sikop-koper"
         },
         "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-12T07:12:57.000Z",
+            "departed_at": null
+          },
           {
             "locode": "SIKOP",
             "name": "Koper",
@@ -768,13 +775,6 @@
             "country": "Slovenia",
             "arrived_at": "2026-12-07T11:03:38.543Z",
             "departed_at": "2026-12-07T11:41:18.260Z"
-          },
-          {
-            "locode": "ILHFA",
-            "name": "Haifa",
-            "country": "Israel",
-            "arrived_at": "2026-12-01T04:08:36.000Z",
-            "departed_at": "2026-12-03T15:52:14.000Z"
           }
         ],
         "particulars": null,
@@ -794,12 +794,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-12T08:00:00+01:00",
+      "last_seen": "2026-12-12T08:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T08:00:00+01:00",
+        "checked_at": "2026-12-12T08:30:00+01:00",
         "found": false
       },
       "imo": "9996692",
