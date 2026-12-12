@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T05:45:01+01:00",
+  "generated_at": "2026-12-12T06:00:01+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=02.12.2026&to=02.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-12T05:45:01+01:00",
-    "last_attempt_at": "2026-12-12T05:45:01+01:00",
+    "fetched_at": "2026-12-12T06:00:01+01:00",
+    "last_attempt_at": "2026-12-12T06:00:01+01:00",
     "rows": 8,
     "error": null
   },
@@ -30,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-12T05:45:01+01:00",
+          "checked_at": "2026-12-12T06:00:01+01:00",
           "found": false
         },
         "trail": {
@@ -239,22 +239,22 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-12T05:45:01+01:00",
+          "checked_at": "2026-12-12T06:00:01+01:00",
           "found": false
         },
         "imo": "9220861",
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
-          "fetched_at": "2026-12-12T05:00:00+01:00",
+          "fetched_at": "2026-12-12T06:00:01+01:00",
           "mmsi": "242494400",
           "imo": "9220861",
           "name": "CMA CGM SAHARA",
-          "last_heard": "2026-12-12T03:56:46.000Z",
+          "last_heard": "2026-12-12T04:53:46.000Z",
           "position": {
             "lat": 45.31933,
-            "lon": 14.4554,
-            "at": "2026-12-12T03:56:46.000Z",
+            "lon": 14.45539,
+            "at": "2026-12-12T04:53:46.000Z",
             "status": "Moored",
             "speed_kn": 0
           },
@@ -331,7 +331,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/242494400-cma-cgm-sahara",
-            "retrieved_at": "2026-12-12T05:00:00+01:00",
+            "retrieved_at": "2026-12-12T06:00:01+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -452,7 +452,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T05:45:01+01:00",
+        "checked_at": "2026-12-12T06:00:01+01:00",
         "found": false
       },
       "imo": "9968322",
@@ -652,10 +652,171 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-12T05:45:01+01:00",
+        "checked_at": "2026-12-12T06:00:01+01:00",
         "found": false
       },
-      "profile": null
+      "imo": "9996692",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
+        "fetched_at": "2026-12-12T06:00:01+01:00",
+        "mmsi": "249533000",
+        "imo": "9996692",
+        "name": "CMA CGM ARGON",
+        "last_heard": "2026-12-12T04:58:54.000Z",
+        "position": {
+          "lat": 34.45584,
+          "lon": 32.51452,
+          "at": "2026-12-12T04:58:54.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 15.8
+        },
+        "quay_distance_km": 1950.25,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-15T10:00:00.000Z",
+        "previous_port": {
+          "locode": "SGSIN",
+          "name": "Singapore",
+          "country": "Singapore",
+          "arrived_at": "2026-11-16T06:36:57.000Z",
+          "departed_at": "2026-11-17T10:38:28.647Z",
+          "url": "https://shiptrail.io/port/sgsin-singapore"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "SGSIN",
+            "name": "Singapore",
+            "country": "Singapore",
+            "arrived_at": "2026-11-16T06:36:57.000Z",
+            "departed_at": "2026-11-17T10:38:28.647Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Singapore",
+          "locode": "SGSIN",
+          "country": "Singapore",
+          "arrived_at": "2026-11-16T07:36:57+01:00",
+          "departed_at": "2026-11-17T11:38:28+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
+          "retrieved_at": "2026-12-12T06:00:01+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": {
+        "imo": "9996692",
+        "name": "CMA CGM ARGON",
+        "aliases": [],
+        "mmsi": "249533000",
+        "fields": {
+          "flag": {
+            "value": "Malta",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium"
+          },
+          "type": {
+            "value": "Container ship (methanol dual-fuel)",
+            "source": "Ship & Bunker / WebSearch summary",
+            "source_url": "https://shipandbunker.com/news/world/718666-cma-cgm-adds-methanol-fuelled-boxship-to-its-fleet",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium"
+          },
+          "year_built": {
+            "value": 2025,
+            "source": "CMA CGM fleet page (delivery 2025-05-15); Gard",
+            "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "high"
+          },
+          "length_m": {
+            "value": 335.23,
+            "source": "CMA CGM fleet page (LOA, via search summary); Shiptrail AIS 335 m",
+            "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "high"
+          },
+          "beam_m": {
+            "value": 51,
+            "source": "CMA CGM fleet page; Shiptrail AIS",
+            "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "high"
+          },
+          "teu": {
+            "value": 13128,
+            "source": "CMA CGM fleet page (nominal TEU, via search summary)",
+            "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium"
+          },
+          "gross_tonnage": {
+            "value": 128060,
+            "source": "CMA CGM fleet page; Gard",
+            "source_url": "https://gard.no/vessels/518367/",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "high"
+          },
+          "deadweight_t": {
+            "value": 147196,
+            "source": "CMA CGM fleet page",
+            "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium",
+            "note": "Gard lists 146,200 t"
+          },
+          "builder": {
+            "value": "Hyundai Samho Heavy Industries",
+            "source": "Shipspotting / search summaries",
+            "source_url": "https://www.shipspotting.com/photos/3808871",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium"
+          },
+          "operator": {
+            "value": "CMA CGM",
+            "source": "CMA CGM fleet page",
+            "source_url": "https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "high"
+          },
+          "callsign": {
+            "value": "9HA6287",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium"
+          },
+          "class": {
+            "value": "DNV",
+            "source": "Gard",
+            "source_url": "https://gard.no/vessels/518367/",
+            "retrieved_at": "2026-12-12T06:00:00+01:00",
+            "confidence": "medium"
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "partial",
+          "researched_at": "2026-12-12T06:00:00+01:00",
+          "missing": [
+            "photo"
+          ],
+          "notes": "IMO 9996692 confirmed by Shiptrail, CMA CGM fleet page, Gard and Shipspotting. Some values from search summaries. No Commons photo."
+        }
+      }
     }
   ],
   "recent_departures": [
@@ -1226,18 +1387,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-12T05:45:01+01:00",
-      "last_attempt_at": "2026-12-12T05:45:01+01:00",
+      "fetched_at": "2026-12-12T06:00:01+01:00",
+      "last_attempt_at": "2026-12-12T06:00:01+01:00",
       "error": null,
-      "summary": "45 vessels reported within 15 km in the last 24 hours",
+      "summary": "46 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 0
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-12T05:45:01+01:00",
-      "last_attempt_at": "2026-12-12T05:45:01+01:00",
+      "fetched_at": "2026-12-12T06:00:01+01:00",
+      "last_attempt_at": "2026-12-12T06:00:01+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1248,8 +1409,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-12T05:45:01+01:00",
-      "last_attempt_at": "2026-12-12T05:45:01+01:00",
+      "fetched_at": "2026-12-12T06:00:01+01:00",
+      "last_attempt_at": "2026-12-12T06:00:01+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1333,24 +1494,8 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [
-    {
-      "name": "CMA CGM ARGON",
-      "imo": null,
-      "priority": "next_arrival"
-    }
-  ],
-  "research_needed": [
-    {
-      "name": "CMA CGM ARGON",
-      "imo": null,
-      "call_id": "CMA CGM ARGON|PHX050E19",
-      "priority": "next_arrival",
-      "reasons": [
-        "unidentified: no IMO known for this name"
-      ]
-    }
-  ],
-  "next_check_at": "2026-12-12T06:45:01+01:00",
+  "research_pending": [],
+  "research_needed": [],
+  "next_check_at": "2026-12-12T07:00:01+01:00",
   "stale_grace_minutes": 100
 }
