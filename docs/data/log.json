@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-02T05:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "SC MEDFORD"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-02T05:30:00+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5271,6 +5260,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-13T04:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 8,
+      "berth": [
+        "MSC SALERNO"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6225,6 +6225,13 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-13T02:30:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC SALERNO|QX648E",
+      "name": "MSC SALERNO",
+      "at": "2026-12-13T04:30:00+01:00",
+      "observed": "2026-12-13T04:30:00+01:00"
     }
   ]
 }
