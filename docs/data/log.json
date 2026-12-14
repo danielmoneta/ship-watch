@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-03T13:00:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "MSC CAITLIN II"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-03T13:30:01+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5303,6 +5292,15 @@
       "rows": 9,
       "berth": [],
       "events": 1,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-14T11:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
