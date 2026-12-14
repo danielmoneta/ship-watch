@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-03T21:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-03T22:00:00+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5275,6 +5266,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-14T19:45:01+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [],
+      "events": 3,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6294,6 +6294,29 @@
       "name": "MSC VICTORIA",
       "at": "2026-12-21T22:30:00+01:00",
       "observed": "2026-12-14T16:00:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM OSIRIS|PHX070E19",
+      "name": "CMA CGM OSIRIS",
+      "from": "2026-12-20T06:30:00+01:00",
+      "to": "2026-12-19T06:30:00+01:00",
+      "observed": "2026-12-14T19:45:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "SC MEDFORD|155W",
+      "name": "SC MEDFORD",
+      "at": "2026-12-21T06:30:00+01:00",
+      "observed": "2026-12-14T19:45:01+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "from": "2026-12-21T22:30:00+01:00",
+      "to": "2026-12-22T06:30:00+01:00",
+      "observed": "2026-12-14T19:45:01+01:00"
     }
   ]
 }
