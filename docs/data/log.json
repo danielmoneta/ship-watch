@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-03T11:00:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "MSC CAITLIN II"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-03T11:30:00+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5313,6 +5302,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-14T09:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 9,
+      "berth": [],
+      "events": 2,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6289,6 +6287,20 @@
       "name": "MSC SALERNO",
       "at": "2026-12-14T09:00:00+01:00",
       "observed": "2026-12-14T08:15:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "MSC CAITLIN II|AH649A",
+      "name": "MSC CAITLIN II",
+      "at": "2026-12-17T06:30:00+01:00",
+      "observed": "2026-12-14T09:15:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "CINZIA A|BMS0R0E19",
+      "name": "CINZIA A",
+      "at": "2026-12-18T06:30:00+01:00",
+      "observed": "2026-12-14T09:15:01+01:00"
     }
   ]
 }
