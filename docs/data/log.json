@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-04T08:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [],
-      "events": 5,
-      "research_needed": [
-        "MSC ANTWERP III"
-      ],
-      "errors": []
-    },
-    {
       "at": "2026-12-04T08:41:03+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5269,6 +5258,15 @@
     },
     {
       "at": "2026-12-15T06:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-15T06:15:00+01:00",
       "terminal_ok": true,
       "rows": 13,
       "berth": [],
