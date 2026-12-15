@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-04T22:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-04T23:00:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5276,6 +5267,17 @@
       "research_needed": [
         "CINZIA A"
       ],
+      "errors": []
+    },
+    {
+      "at": "2026-12-15T13:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "CMA CGM ARGON"
+      ],
+      "events": 0,
+      "research_needed": [],
       "errors": []
     }
   ],
