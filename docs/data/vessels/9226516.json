@@ -1,0 +1,105 @@
+{
+  "imo": "9226516",
+  "name": "CINZIA A",
+  "aliases": [
+    "JANUS"
+  ],
+  "mmsi": "215421000",
+  "fields": {
+    "type": {
+      "value": "Container ship",
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "high"
+    },
+    "flag": {
+      "value": "Malta",
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "high"
+    },
+    "year_built": {
+      "value": 2001,
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 199.99,
+      "source": "VesselFinder (LOA)",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 29.8,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 25535,
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "high"
+    },
+    "builder": {
+      "value": "Nordseewerke",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "medium"
+    },
+    "operator": {
+      "value": "ARKAS Line",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "9HA5106",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "medium"
+    },
+    "former_names": {
+      "value": [
+        "Janus"
+      ],
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+      "retrieved_at": "2026-12-15T13:35:00+01:00",
+      "confidence": "medium",
+      "note": "Search summaries also list Cap Stewart, CSCL Yantai, Jasmin; only Janus confirmed by Shiptrail."
+    }
+  },
+  "photo": {
+    "file": "data/photos/9226516.jpg",
+    "title": "Navire conteneur CINZIA A à quai.jpg",
+    "author": "Farid mernissi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_name": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_CINZIA_A_%C3%A0_quai.jpg",
+    "taken": "2018-10-10",
+    "width": 5312,
+    "height": 2988,
+    "retrieved_at": "2026-12-15T13:31:06+01:00"
+  },
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-15T13:35:00+01:00",
+    "missing": [
+      "teu"
+    ],
+    "notes": "IMO confirmed by Shiptrail and VesselFinder (same IMO/MMSI 215421000, 2001-built container ship, Mediterranean, Arkas Line). TEU (~2,452) seen only in a search summary, not added. Deadweight not sourced. Shiptrail registry shows Turkey, AIS/VesselFinder show Malta flag; Malta used."
+  }
+}
