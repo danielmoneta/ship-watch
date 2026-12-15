@@ -13,7 +13,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -121,7 +121,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -188,7 +188,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -297,7 +297,7 @@
       "atd": "2026-12-12T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -460,7 +460,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -569,7 +569,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -671,12 +671,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-argon-249533000",
-        "checked_at": "2026-12-15T08:00:00+01:00",
+        "checked_at": "2026-12-15T08:15:01+01:00",
         "found": true,
         "mmsi": "249533000",
         "distance_km": null,
@@ -749,31 +749,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-15T08:00:00+01:00",
+        "checked_at": "2026-12-15T08:15:01+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-15T07:15:00+01:00",
+        "fetched_at": "2026-12-15T08:15:01+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-15T06:14:03.778Z",
+        "last_heard": "2026-12-15T07:13:05.000Z",
         "position": {
-          "lat": 45.53938,
-          "lon": 13.4436,
-          "at": "2026-12-15T06:14:03.778Z",
+          "lat": 45.57279,
+          "lon": 13.63993,
+          "at": "2026-12-15T07:13:05.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 9.1
+          "speed_kn": 6.6
         },
-        "quay_distance_km": 82.57,
+        "quay_distance_km": 69.48,
         "at_quay": false,
         "destination_raw": "MTMAR > SIKOP",
         "bound_for": {
@@ -859,7 +859,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true
     },
     "CMA CGM OSIRIS|PHX070E19": {
@@ -875,7 +875,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true
     },
     "SC MEDFORD|155W": {
@@ -891,7 +891,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -908,7 +908,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -924,7 +924,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-15T08:00:00+01:00",
+      "last_seen": "2026-12-15T08:15:01+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH647A": {
