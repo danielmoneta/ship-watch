@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T22:00:01+01:00",
+  "generated_at": "2026-12-16T22:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=06.12.2026&to=06.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-16T22:00:01+01:00",
-    "last_attempt_at": "2026-12-16T22:00:01+01:00",
+    "fetched_at": "2026-12-16T22:15:00+01:00",
+    "last_attempt_at": "2026-12-16T22:15:00+01:00",
     "rows": 14,
     "error": null
   },
@@ -29,7 +29,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/ship/cma-cgm-argon-249533000",
-          "checked_at": "2026-12-16T22:00:01+01:00",
+          "checked_at": "2026-12-16T22:15:00+01:00",
           "found": true,
           "mmsi": "249533000",
           "distance_km": 4.3,
@@ -41,7 +41,7 @@
           },
           "destination_kind": "ais_destination",
           "berth_consistent": true,
-          "last_report": "2026-12-16T20:57:00.000Z",
+          "last_report": "2026-12-16T21:11:00.000Z",
           "nearest_port_label": "Kostrena",
           "imo": "9996692"
         },
@@ -238,25 +238,25 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-16T22:00:01+01:00",
+        "checked_at": "2026-12-16T22:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-16T21:15:00+01:00",
+        "fetched_at": "2026-12-16T22:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-16T20:13:03.000Z",
+        "last_heard": "2026-12-16T21:13:15.000Z",
         "position": {
-          "lat": 45.56395,
-          "lon": 13.71168,
-          "at": "2026-12-16T20:13:03.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 3.2
+          "lat": 45.55317,
+          "lon": 13.73515,
+          "at": "2026-12-16T21:13:15.000Z",
+          "status": "Moored",
+          "speed_kn": 0
         },
-        "quay_distance_km": 63.99,
+        "quay_distance_km": 61.83,
         "at_quay": false,
         "destination_raw": "MTMAR > SIKOP",
         "bound_for": {
@@ -265,16 +265,19 @@
           "country": "Slovenia"
         },
         "destination_eta": "2026-12-15T07:00:00.000Z",
-        "previous_port": {
+        "previous_port": null,
+        "still_in_port": {
           "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-15T07:47:15.000Z",
-          "departed_at": "2026-12-16T20:09:27.000Z",
-          "url": "https://shiptrail.io/port/sikop-koper"
+          "name": "Koper"
         },
-        "still_in_port": null,
         "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-16T20:45:27.000Z",
+            "departed_at": null
+          },
           {
             "locode": "SIKOP",
             "name": "Koper",
@@ -309,30 +312,8 @@
             "country": "Italy",
             "arrived_at": "2026-12-07T09:33:52.000Z",
             "departed_at": "2026-12-08T17:10:53.000Z"
-          },
-          {
-            "locode": "HRPLE",
-            "name": "Ploce",
-            "country": "Croatia",
-            "arrived_at": "2026-12-04T13:05:38.000Z",
-            "departed_at": "2026-12-05T12:29:45.000Z"
           }
         ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Koper",
-          "locode": "SIKOP",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-15T08:47:15+01:00",
-          "departed_at": "2026-12-16T21:09:27+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-          "retrieved_at": "2026-12-16T21:15:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
       },
       "profile": {
         "imo": "9169043",
@@ -438,10 +419,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-16T22:00:01+01:00",
+        "checked_at": "2026-12-16T22:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
-        "distance_km": 929,
+        "distance_km": 932,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1272,8 +1253,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-16T22:00:01+01:00",
-      "last_attempt_at": "2026-12-16T22:00:01+01:00",
+      "fetched_at": "2026-12-16T22:15:00+01:00",
+      "last_attempt_at": "2026-12-16T22:15:00+01:00",
       "error": null,
       "summary": "38 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 33
@@ -1282,8 +1263,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-16T22:00:01+01:00",
-      "last_attempt_at": "2026-12-16T22:00:01+01:00",
+      "fetched_at": "2026-12-16T22:15:00+01:00",
+      "last_attempt_at": "2026-12-16T22:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1294,8 +1275,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-16T22:00:01+01:00",
-      "last_attempt_at": "2026-12-16T22:00:01+01:00",
+      "fetched_at": "2026-12-16T22:15:00+01:00",
+      "last_attempt_at": "2026-12-16T22:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1381,6 +1362,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-16T23:00:01+01:00",
+  "next_check_at": "2026-12-16T23:15:00+01:00",
   "stale_grace_minutes": 100
 }

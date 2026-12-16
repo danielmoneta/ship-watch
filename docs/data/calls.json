@@ -13,7 +13,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -121,7 +121,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -188,7 +188,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -297,7 +297,7 @@
       "atd": "2026-12-12T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -460,7 +460,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -569,7 +569,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -671,12 +671,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-argon-249533000",
-        "checked_at": "2026-12-16T22:00:01+01:00",
+        "checked_at": "2026-12-16T22:15:00+01:00",
         "found": true,
         "mmsi": "249533000",
         "distance_km": 4.3,
@@ -688,7 +688,7 @@
         },
         "destination_kind": "ais_destination",
         "berth_consistent": true,
-        "last_report": "2026-12-16T20:57:00.000Z",
+        "last_report": "2026-12-16T21:11:00.000Z",
         "nearest_port_label": "Kostrena",
         "imo": "9996692"
       },
@@ -758,31 +758,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-16T22:00:01+01:00",
+        "checked_at": "2026-12-16T22:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-16T21:15:00+01:00",
+        "fetched_at": "2026-12-16T22:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-16T20:13:03.000Z",
+        "last_heard": "2026-12-16T21:13:15.000Z",
         "position": {
-          "lat": 45.56395,
-          "lon": 13.71168,
-          "at": "2026-12-16T20:13:03.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 3.2
+          "lat": 45.55317,
+          "lon": 13.73515,
+          "at": "2026-12-16T21:13:15.000Z",
+          "status": "Moored",
+          "speed_kn": 0
         },
-        "quay_distance_km": 63.99,
+        "quay_distance_km": 61.83,
         "at_quay": false,
         "destination_raw": "MTMAR > SIKOP",
         "bound_for": {
@@ -791,15 +791,15 @@
           "country": "Slovenia"
         },
         "destination_eta": "2026-12-15T07:00:00.000Z",
-        "previous_port": {
-          "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-15T07:47:15.000Z",
-          "departed_at": "2026-12-16T20:09:27.000Z",
-          "url": "https://shiptrail.io/port/sikop-koper"
-        },
+        "previous_port": null,
         "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-16T20:45:27.000Z",
+            "departed_at": null
+          },
           {
             "locode": "SIKOP",
             "name": "Koper",
@@ -834,13 +834,6 @@
             "country": "Italy",
             "arrived_at": "2026-12-07T09:33:52.000Z",
             "departed_at": "2026-12-08T17:10:53.000Z"
-          },
-          {
-            "locode": "HRPLE",
-            "name": "Ploce",
-            "country": "Croatia",
-            "arrived_at": "2026-12-04T13:05:38.000Z",
-            "departed_at": "2026-12-05T12:29:45.000Z"
           }
         ],
         "particulars": {
@@ -852,7 +845,10 @@
           "portOfRegistry": "Monrovia",
           "yardNumber": "338"
         },
-        "still_in_port": null
+        "still_in_port": {
+          "locode": "SIKOP",
+          "name": "Koper"
+        }
       }
     },
     "CINZIA A|BMS0R0E19": {
@@ -868,15 +864,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-16T22:00:01+01:00",
+        "checked_at": "2026-12-16T22:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
-        "distance_km": 929,
+        "distance_km": 932,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -992,7 +988,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -1014,7 +1010,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true
     },
     "SC MEDFORD|155W": {
@@ -1030,7 +1026,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -1047,7 +1043,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1063,7 +1059,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-16T22:00:01+01:00",
+      "last_seen": "2026-12-16T22:15:00+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH647A": {
