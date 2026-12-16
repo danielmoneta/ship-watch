@@ -6,23 +6,23 @@
   "fields": {
     "flag": {
       "value": "Antigua and Barbuda",
-      "source": "Wingo Marine (AIS)",
+      "source": "Wingo Marine (AIS); VesselFinder",
       "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
       "retrieved_at": "2026-12-16T07:45:01+01:00",
-      "confidence": "medium"
+      "confidence": "high"
     },
     "length_m": {
-      "value": 131,
-      "source": "Wingo Marine (AIS broadcast dimensions)",
-      "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
-      "retrieved_at": "2026-12-16T07:45:01+01:00",
+      "value": 130.18,
+      "source": "VesselFinder (length overall)",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9570668",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
       "confidence": "medium"
     },
     "beam_m": {
-      "value": 17,
-      "source": "Wingo Marine (AIS broadcast dimensions)",
-      "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
-      "retrieved_at": "2026-12-16T07:45:01+01:00",
+      "value": 16.5,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9570668",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
       "confidence": "medium"
     },
     "callsign": {
@@ -31,14 +31,73 @@
       "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
       "retrieved_at": "2026-12-16T07:45:01+01:00",
       "confidence": "medium"
+    },
+    "type": {
+      "value": "General cargo ship",
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9570668",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2012,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9570668",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
+      "confidence": "high",
+      "note": "Also 2012 on Commons photo description and other trackers; one outlier lists 2011."
+    },
+    "gross_tonnage": {
+      "value": 7138,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9570668",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
+      "confidence": "high",
+      "note": "Matches other tracking sites; one outlier lists 7,206."
+    },
+    "deadweight_t": {
+      "value": 7960,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9570668",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
+      "confidence": "high",
+      "note": "Matches other tracking sites; one outlier lists 8,000."
+    },
+    "former_names": {
+      "value": [
+        "BBC LAGOS"
+      ],
+      "source": "VesselFinder / Wikimedia Commons (IMO category)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BBC_Lagos_(ship,_2012)_in_Esbjerg_Harbour.jpg",
+      "retrieved_at": "2026-12-16T07:50:00+01:00",
+      "confidence": "high"
     }
   },
-  "photo": null,
+  "photo": {
+    "file": "data/photos/9570668.jpg",
+    "title": "BBC Lagos (ship, 2012) in Esbjerg Harbour.jpg",
+    "author": "Thomas Dahlstrøm Nielsen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_name": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BBC_Lagos_(ship,_2012)_in_Esbjerg_Harbour.jpg",
+    "taken": "2019-08-21 17:53:19",
+    "width": 6000,
+    "height": 4000,
+    "retrieved_at": "2026-12-16T07:50:00+01:00",
+    "caption": "Photographed as BBC LAGOS, 2019"
+  },
   "facts": [],
   "research": {
-    "status": "auto",
-    "researched_at": null,
-    "missing": [],
-    "notes": "Created automatically from AIS data; awaiting research."
+    "status": "partial",
+    "researched_at": "2026-12-16T07:50:00+01:00",
+    "missing": [
+      "teu",
+      "builder",
+      "operator",
+      "owner",
+      "class"
+    ],
+    "notes": "General cargo/heavy-lift ship, not a container ship (no TEU). Builder (Dongfang, Yueqing) and operator (Briese) each appear in only one source, so omitted. Shiptrail has no record of this IMO."
   }
 }
