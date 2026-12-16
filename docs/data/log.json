@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-07T07:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-07T08:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5369,6 +5360,21 @@
         "CMA CGM ARGON"
       ],
       "events": 1,
+      "research_needed": [
+        "OCEAN LEADER"
+      ],
+      "errors": [
+        "aiscatcher: HTTP 403"
+      ]
+    },
+    {
+      "at": "2026-12-16T09:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 15,
+      "berth": [
+        "CMA CGM ARGON"
+      ],
+      "events": 0,
       "research_needed": [
         "OCEAN LEADER"
       ],
