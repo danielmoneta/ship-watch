@@ -13,7 +13,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -121,7 +121,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -188,7 +188,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -297,7 +297,7 @@
       "atd": "2026-12-12T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -460,7 +460,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -569,7 +569,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -671,12 +671,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-16T07:15:00+01:00",
+        "checked_at": "2026-12-16T07:45:01+01:00",
         "found": false
       },
       "imo": "9996692",
@@ -745,13 +745,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-16T07:15:00+01:00",
+        "checked_at": "2026-12-16T07:45:01+01:00",
         "found": false
       },
       "trail": {
@@ -838,6 +838,128 @@
         }
       }
     },
+    "HAMMRICH|16": {
+      "call_id": "HAMMRICH|16",
+      "name": "HAMMRICH",
+      "shipper": "SOC",
+      "voyage_in": "16",
+      "voyage_out": "16",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-18T06:30:00+01:00",
+      "etd": "2026-12-18T14:00:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "first_seen": "2026-12-16T07:45:01+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
+      "listed": true,
+      "imo": "9570668",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
+        "checked_at": "2026-12-16T07:45:01+01:00",
+        "found": true,
+        "mmsi": "305774000",
+        "distance_km": null,
+        "nav": "Underway",
+        "destination_raw": "HRRJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": "2026-12-16T06:40:00.000Z",
+        "nearest_port_label": null,
+        "imo": "9570668"
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/305774000-hammrich",
+        "fetched_at": "2026-12-16T07:45:01+01:00",
+        "mmsi": "305774000",
+        "imo": "9570668",
+        "name": "HAMMRICH",
+        "last_heard": "2026-12-15T09:47:12.276Z",
+        "position": {
+          "lat": 38.1143,
+          "lon": 16.7463,
+          "at": "2026-12-15T12:57:57.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 823.41,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-17T14:00:00.000Z",
+        "previous_port": {
+          "locode": "ITAUG",
+          "name": "Augusta",
+          "country": "Italy",
+          "arrived_at": "2026-12-10T21:49:57.000Z",
+          "departed_at": "2026-12-15T02:53:07.000Z",
+          "url": "https://shiptrail.io/port/itaug-augusta"
+        },
+        "recent_calls": [
+          {
+            "locode": "ITAUG",
+            "name": "Augusta",
+            "country": "Italy",
+            "arrived_at": "2026-12-10T21:49:57.000Z",
+            "departed_at": "2026-12-15T02:53:07.000Z"
+          },
+          {
+            "locode": "GBTEE",
+            "name": "Teesport",
+            "country": "United Kingdom",
+            "arrived_at": "2026-11-24T22:12:41.000Z",
+            "departed_at": "2026-11-29T14:21:19.000Z"
+          },
+          {
+            "locode": "DEEME",
+            "name": "Emden",
+            "country": "Germany",
+            "arrived_at": "2026-11-22T10:12:35.000Z",
+            "departed_at": "2026-11-23T13:58:50.000Z"
+          },
+          {
+            "locode": "NLSMO",
+            "name": "Schiermonnikoog",
+            "country": "Netherlands",
+            "arrived_at": "2026-11-19T13:21:40.000Z",
+            "departed_at": "2026-11-22T05:24:46.000Z"
+          },
+          {
+            "locode": "ESLPA",
+            "name": "Las Palmas de Gran Canaria",
+            "country": "Spain",
+            "arrived_at": "2026-11-11T10:57:29.012Z",
+            "departed_at": "2026-11-11T17:26:47.410Z"
+          }
+        ],
+        "particulars": {
+          "built": "2012",
+          "grossTonnage": 7138,
+          "netTonnage": 2266,
+          "deadweight": 7960,
+          "service": "Freight Ship",
+          "operator": "BBC Chartering",
+          "registry": "Antigua and Barbuda",
+          "portOfRegistry": "St. John's",
+          "description": "cargo ship",
+          "yardNumber": "DF8011",
+          "formerNames": [
+            "BBC Lagos"
+          ]
+        },
+        "still_in_port": null
+      }
+    },
     "CINZIA A|BMS0R0E19": {
       "call_id": "CINZIA A|BMS0R0E19",
       "name": "CINZIA A",
@@ -851,7 +973,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -960,7 +1082,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true
     },
     "SC MEDFORD|155W": {
@@ -976,7 +1098,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -993,7 +1115,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1009,7 +1131,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-16T07:15:00+01:00",
+      "last_seen": "2026-12-16T07:45:01+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH647A": {

@@ -1,0 +1,44 @@
+{
+  "imo": "9570668",
+  "name": "HAMMRICH",
+  "aliases": [],
+  "mmsi": "305774000",
+  "fields": {
+    "flag": {
+      "value": "Antigua and Barbuda",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
+      "retrieved_at": "2026-12-16T07:45:01+01:00",
+      "confidence": "medium"
+    },
+    "length_m": {
+      "value": 131,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
+      "retrieved_at": "2026-12-16T07:45:01+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 17,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
+      "retrieved_at": "2026-12-16T07:45:01+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "V2QI9",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/hammrich-305774000",
+      "retrieved_at": "2026-12-16T07:45:01+01:00",
+      "confidence": "medium"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "auto",
+    "researched_at": null,
+    "missing": [],
+    "notes": "Created automatically from AIS data; awaiting research."
+  }
+}
