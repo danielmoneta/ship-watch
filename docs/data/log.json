@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-07T13:43:29+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "MSC FAITH"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-07T14:00:01+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5405,6 +5394,17 @@
       "errors": [
         "aiscatcher: HTTP 403"
       ]
+    },
+    {
+      "at": "2026-12-16T13:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [
+        "CMA CGM ARGON"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
