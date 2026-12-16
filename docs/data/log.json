@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-07T06:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-07T07:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5369,6 +5360,21 @@
       "errors": [
         "aiscatcher: HTTP 403"
       ]
+    },
+    {
+      "at": "2026-12-16T08:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 15,
+      "berth": [
+        "CMA CGM ARGON"
+      ],
+      "events": 1,
+      "research_needed": [
+        "OCEAN LEADER"
+      ],
+      "errors": [
+        "aiscatcher: HTTP 403"
+      ]
     }
   ],
   "events": [
@@ -6465,6 +6471,13 @@
       "name": "HAMMRICH",
       "at": "2026-12-18T06:30:00+01:00",
       "observed": "2026-12-16T07:45:01+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "OCEAN LEADER|17",
+      "name": "OCEAN LEADER",
+      "at": "2026-12-18T06:30:00+01:00",
+      "observed": "2026-12-16T08:30:01+01:00"
     }
   ]
 }
