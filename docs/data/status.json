@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T15:00:01+01:00",
+  "generated_at": "2026-12-16T15:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=06.12.2026&to=06.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-16T15:00:01+01:00",
-    "last_attempt_at": "2026-12-16T15:00:01+01:00",
+    "fetched_at": "2026-12-16T15:15:00+01:00",
+    "last_attempt_at": "2026-12-16T15:15:00+01:00",
     "rows": 14,
     "error": null
   },
@@ -29,7 +29,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-16T15:00:01+01:00",
+          "checked_at": "2026-12-16T15:15:00+01:00",
           "found": false
         },
         "imo": "9996692",
@@ -216,8 +216,8 @@
       "voyage_in": "AH649A",
       "voyage_out": "AH649A",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-17T14:30:00+01:00",
-      "etd": "2026-12-18T14:00:00+01:00",
+      "eta": "2026-12-18T06:30:00+01:00",
+      "etd": "2026-12-19T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
@@ -225,13 +225,13 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-16T15:00:01+01:00",
+        "checked_at": "2026-12-16T15:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-16T14:15:00+01:00",
+        "fetched_at": "2026-12-16T15:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
@@ -392,15 +392,15 @@
       "voyage_in": "BMS0R0E19",
       "voyage_out": "BMS0R0E19",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-18T14:30:00+01:00",
-      "etd": "2026-12-19T06:30:00+01:00",
+      "eta": "2026-12-19T06:30:00+01:00",
+      "etd": "2026-12-19T14:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-16T15:00:01+01:00",
+        "checked_at": "2026-12-16T15:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
         "distance_km": 1056,
@@ -418,19 +418,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-        "fetched_at": "2026-12-16T14:15:00+01:00",
+        "fetched_at": "2026-12-16T15:15:00+01:00",
         "mmsi": "215421000",
         "imo": "9226516",
         "name": "CINZIA A",
-        "last_heard": "2026-12-16T13:13:04.000Z",
+        "last_heard": "2026-12-16T14:12:44.000Z",
         "position": {
-          "lat": 35.80947,
-          "lon": 14.56036,
-          "at": "2026-12-16T13:13:04.000Z",
+          "lat": 35.85112,
+          "lon": 14.76666,
+          "at": "2026-12-16T14:12:44.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 10.1
+          "speed_kn": 11.6
         },
-        "quay_distance_km": 1057.56,
+        "quay_distance_km": 1053.22,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -503,7 +503,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-          "retrieved_at": "2026-12-16T14:15:00+01:00",
+          "retrieved_at": "2026-12-16T15:15:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -621,8 +621,8 @@
       "voyage_in": "PHX070E19",
       "voyage_out": "PHX070E19",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-19T06:30:00+01:00",
-      "etd": "2026-12-20T22:30:00+01:00",
+      "eta": "2026-12-19T14:30:00+01:00",
+      "etd": "2026-12-21T06:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
@@ -1234,18 +1234,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:01+01:00",
-      "last_attempt_at": "2026-12-16T15:00:01+01:00",
+      "fetched_at": "2026-12-16T15:15:00+01:00",
+      "last_attempt_at": "2026-12-16T15:15:00+01:00",
       "error": null,
-      "summary": "45 vessels reported within 15 km in the last 24 hours",
-      "vessels_listed": 31
+      "summary": "44 vessels reported within 15 km in the last 24 hours",
+      "vessels_listed": 32
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:01+01:00",
-      "last_attempt_at": "2026-12-16T15:00:01+01:00",
+      "fetched_at": "2026-12-16T15:15:00+01:00",
+      "last_attempt_at": "2026-12-16T15:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1256,37 +1256,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:01+01:00",
-      "last_attempt_at": "2026-12-16T15:00:01+01:00",
+      "fetched_at": "2026-12-16T15:15:00+01:00",
+      "last_attempt_at": "2026-12-16T15:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "status_changed",
-      "call_id": "CMA CGM ARGON|PHX050E19",
-      "name": "CMA CGM ARGON",
-      "from": "ARRIVED",
-      "to": "UNDER OPS",
-      "observed": "2026-12-15T15:30:00+01:00"
-    },
-    {
-      "type": "etd_changed",
-      "call_id": "CMA CGM ARGON|PHX050E19",
-      "name": "CMA CGM ARGON",
-      "from": "2026-12-17T06:30:00+01:00",
-      "to": "2026-12-17T04:30:00+01:00",
-      "observed": "2026-12-15T18:45:00+01:00"
-    },
-    {
-      "type": "eta_changed",
-      "call_id": "CINZIA A|BMS0R0E19",
-      "name": "CINZIA A",
-      "from": "2026-12-18T06:30:00+01:00",
-      "to": "2026-12-18T14:30:00+01:00",
-      "observed": "2026-12-15T19:00:00+01:00"
-    },
     {
       "type": "eta_changed",
       "call_id": "SC MEDFORD|155W",
@@ -1338,11 +1314,35 @@
       "call_id": "HAMMRICH|16",
       "name": "HAMMRICH",
       "observed": "2026-12-16T09:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC CAITLIN II|AH649A",
+      "name": "MSC CAITLIN II",
+      "from": "2026-12-17T14:30:00+01:00",
+      "to": "2026-12-18T06:30:00+01:00",
+      "observed": "2026-12-16T15:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CINZIA A|BMS0R0E19",
+      "name": "CINZIA A",
+      "from": "2026-12-18T14:30:00+01:00",
+      "to": "2026-12-19T06:30:00+01:00",
+      "observed": "2026-12-16T15:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM OSIRIS|PHX070E19",
+      "name": "CMA CGM OSIRIS",
+      "from": "2026-12-19T06:30:00+01:00",
+      "to": "2026-12-19T14:30:00+01:00",
+      "observed": "2026-12-16T15:15:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-16T16:00:01+01:00",
+  "next_check_at": "2026-12-16T16:15:00+01:00",
   "stale_grace_minutes": 100
 }

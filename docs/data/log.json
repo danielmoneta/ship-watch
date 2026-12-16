@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-07T16:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "MSC FAITH"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-07T16:45:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5405,6 +5394,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-16T15:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [
+        "CMA CGM ARGON"
+      ],
+      "events": 3,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6530,6 +6530,30 @@
       "call_id": "HAMMRICH|16",
       "name": "HAMMRICH",
       "observed": "2026-12-16T09:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC CAITLIN II|AH649A",
+      "name": "MSC CAITLIN II",
+      "from": "2026-12-17T14:30:00+01:00",
+      "to": "2026-12-18T06:30:00+01:00",
+      "observed": "2026-12-16T15:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CINZIA A|BMS0R0E19",
+      "name": "CINZIA A",
+      "from": "2026-12-18T14:30:00+01:00",
+      "to": "2026-12-19T06:30:00+01:00",
+      "observed": "2026-12-16T15:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM OSIRIS|PHX070E19",
+      "name": "CMA CGM OSIRIS",
+      "from": "2026-12-19T06:30:00+01:00",
+      "to": "2026-12-19T14:30:00+01:00",
+      "observed": "2026-12-16T15:15:00+01:00"
     }
   ]
 }
