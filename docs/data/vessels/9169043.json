@@ -66,17 +66,23 @@
       "source_url": "https://atlas.flexport.com/vessel/imo:9169043/mmsi:636018323/name:msc-caitlin-ii",
       "retrieved_at": "2026-11-18T17:00:37+01:00",
       "confidence": "medium"
+    },
+    "teu": {
+      "value": 1388,
+      "source": "Flexport Atlas; Shipspotting (agree)",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9169043/mmsi:636018323/name:msc-caitlin-ii",
+      "retrieved_at": "2026-12-16T17:40:00+01:00",
+      "confidence": "high"
     }
   },
   "photo": null,
   "facts": [],
   "research": {
     "status": "partial",
-    "researched_at": "2026-12-02T17:30:00+01:00",
+    "researched_at": "2026-12-16T17:40:00+01:00",
     "missing": [
-      "teu",
       "photo"
     ],
-    "notes": "TEU only from one source (Flexport Atlas, 1,388; MagicPort/Maritime Optima disagree on deadweight), omitted. No Commons photo under IMO or name (rechecked 2026-12-02)."
+    "notes": "TEU 1,388 now confirmed by two sources (via search summaries). Deadweight not added: sources disagree (25,645 t vs 18,779 t). No Commons photo under IMO or name (rechecked 2026-12-16)."
   }
 }
