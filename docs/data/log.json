@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-09T03:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "CMA CGM EUGENIE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-09T04:00:00+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5394,6 +5383,15 @@
     },
     {
       "at": "2026-12-17T14:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-17T14:30:00+01:00",
       "terminal_ok": true,
       "rows": 14,
       "berth": [],
