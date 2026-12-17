@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:15:00+01:00",
+  "generated_at": "2026-12-17T05:30:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=07.12.2026&to=07.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-17T05:15:00+01:00",
-    "last_attempt_at": "2026-12-17T05:15:00+01:00",
+    "fetched_at": "2026-12-17T05:30:00+01:00",
+    "last_attempt_at": "2026-12-17T05:30:00+01:00",
     "rows": 14,
     "error": null
   },
@@ -32,7 +32,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T05:15:00+01:00",
+        "checked_at": "2026-12-17T05:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -199,6 +199,157 @@
       }
     },
     {
+      "call_id": "OCEAN LEADER|17",
+      "name": "OCEAN LEADER",
+      "shipper": "SOC",
+      "voyage_in": "17",
+      "voyage_out": "17",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-19T06:30:00+01:00",
+      "etd": "2026-12-19T14:30:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
+        "checked_at": "2026-12-17T05:30:00+01:00",
+        "found": true,
+        "mmsi": "671591100",
+        "distance_km": null,
+        "nav": "Stopped",
+        "destination_raw": "HR RJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": "2026-12-17T04:24:00.000Z",
+        "nearest_port_label": null,
+        "imo": "9647344"
+      },
+      "imo": "9647344",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
+        "fetched_at": "2026-12-17T05:30:00+01:00",
+        "mmsi": "671591100",
+        "imo": "9647344",
+        "name": "OCEAN LEADER",
+        "last_heard": "2026-12-17T04:02:27.863Z",
+        "position": {
+          "lat": 42.11373,
+          "lon": 19.04714,
+          "at": "2026-12-17T04:02:27.863Z",
+          "status": "At anchor",
+          "speed_kn": 0.1
+        },
+        "quay_distance_km": 513,
+        "at_quay": false,
+        "destination_raw": "HR RJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-17T22:00:00.000Z",
+        "previous_port": null,
+        "still_in_port": {
+          "locode": "MEBAR",
+          "name": "Bar"
+        },
+        "recent_calls": [
+          {
+            "locode": "MEBAR",
+            "name": "Bar",
+            "country": "Montenegro",
+            "arrived_at": "2026-12-16T16:59:28.220Z",
+            "departed_at": null
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-14T03:33:36.844Z",
+            "departed_at": "2026-12-14T14:28:49.677Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-12T23:00:05.290Z",
+            "departed_at": "2026-12-14T02:39:05.611Z"
+          },
+          {
+            "locode": "TRAMR",
+            "name": "Ambarli",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-04T22:46:47.000Z",
+            "departed_at": "2026-12-06T12:59:54.000Z"
+          },
+          {
+            "locode": "BGBOJ",
+            "name": "Burgas",
+            "country": "Bulgaria",
+            "arrived_at": "2026-11-19T07:49:58.000Z",
+            "departed_at": "2026-11-19T21:45:27.000Z"
+          },
+          {
+            "locode": "BGBOJ",
+            "name": "Burgas",
+            "country": "Bulgaria",
+            "arrived_at": "2026-11-18T12:30:59.000Z",
+            "departed_at": "2026-11-19T06:38:11.073Z"
+          }
+        ]
+      },
+      "profile": {
+        "imo": "9647344",
+        "name": "OCEAN LEADER",
+        "aliases": [],
+        "mmsi": "671591100",
+        "fields": {
+          "flag": {
+            "value": "Togo",
+            "source": "Wingo Marine (AIS)",
+            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
+            "retrieved_at": "2026-12-17T05:30:00+01:00",
+            "confidence": "medium"
+          },
+          "length_m": {
+            "value": 99,
+            "source": "Wingo Marine (AIS broadcast dimensions)",
+            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
+            "retrieved_at": "2026-12-17T05:30:00+01:00",
+            "confidence": "medium"
+          },
+          "beam_m": {
+            "value": 16,
+            "source": "Wingo Marine (AIS broadcast dimensions)",
+            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
+            "retrieved_at": "2026-12-17T05:30:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "5VJP2",
+            "source": "Wingo Marine (AIS)",
+            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
+            "retrieved_at": "2026-12-17T05:30:00+01:00",
+            "confidence": "medium"
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "auto",
+          "researched_at": null,
+          "missing": [],
+          "notes": "Created automatically from AIS data; awaiting research."
+        }
+      }
+    },
+    {
       "call_id": "CINZIA A|BMS0R0E19",
       "name": "CINZIA A",
       "shipper": "CMA",
@@ -320,130 +471,6 @@
           "auto": true,
           "confidence": "medium"
         }
-      },
-      "profile": {
-        "imo": "9226516",
-        "name": "CINZIA A",
-        "aliases": [
-          "JANUS"
-        ],
-        "mmsi": "215421000",
-        "fields": {
-          "type": {
-            "value": "Container ship",
-            "source": "Shiptrail; VesselFinder",
-            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "high"
-          },
-          "flag": {
-            "value": "Malta",
-            "source": "Shiptrail; VesselFinder",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "high"
-          },
-          "year_built": {
-            "value": 2001,
-            "source": "Shiptrail; VesselFinder",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "high"
-          },
-          "length_m": {
-            "value": 199.99,
-            "source": "VesselFinder (LOA)",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "medium"
-          },
-          "beam_m": {
-            "value": 29.8,
-            "source": "VesselFinder",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "medium"
-          },
-          "gross_tonnage": {
-            "value": 25535,
-            "source": "Shiptrail; VesselFinder",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "high"
-          },
-          "builder": {
-            "value": "Nordseewerke",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "medium"
-          },
-          "operator": {
-            "value": "ARKAS Line",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "medium"
-          },
-          "callsign": {
-            "value": "9HA5106",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "medium"
-          },
-          "former_names": {
-            "value": [
-              "Janus"
-            ],
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-            "retrieved_at": "2026-12-15T13:35:00+01:00",
-            "confidence": "medium",
-            "note": "Search summaries also list Cap Stewart, CSCL Yantai, Jasmin; only Janus confirmed by Shiptrail."
-          }
-        },
-        "photo": {
-          "file": "data/photos/9226516.jpg",
-          "title": "Navire conteneur CINZIA A à quai.jpg",
-          "author": "Farid mernissi",
-          "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "source_name": "Wikimedia Commons",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_CINZIA_A_%C3%A0_quai.jpg",
-          "taken": "2018-10-10",
-          "width": 5312,
-          "height": 2988,
-          "retrieved_at": "2026-12-15T13:31:06+01:00"
-        },
-        "facts": [],
-        "research": {
-          "status": "partial",
-          "researched_at": "2026-12-15T13:35:00+01:00",
-          "missing": [
-            "teu"
-          ],
-          "notes": "IMO confirmed by Shiptrail and VesselFinder (same IMO/MMSI 215421000, 2001-built container ship, Mediterranean, Arkas Line). TEU (~2,452) seen only in a search summary, not added. Deadweight not sourced. Shiptrail registry shows Turkey, AIS/VesselFinder show Malta flag; Malta used."
-        }
-      }
-    },
-    {
-      "call_id": "OCEAN LEADER|17",
-      "name": "OCEAN LEADER",
-      "shipper": "SOC",
-      "voyage_in": "17",
-      "voyage_out": "17",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-19T06:30:00+01:00",
-      "etd": "2026-12-19T14:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T04:30:00+01:00",
-        "found": false
       },
       "profile": null
     },
@@ -1067,8 +1094,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-17T05:15:00+01:00",
-      "last_attempt_at": "2026-12-17T05:15:00+01:00",
+      "fetched_at": "2026-12-17T05:30:00+01:00",
+      "last_attempt_at": "2026-12-17T05:30:00+01:00",
       "error": null,
       "summary": "38 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 35
@@ -1077,8 +1104,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-17T05:15:00+01:00",
-      "last_attempt_at": "2026-12-17T05:15:00+01:00",
+      "fetched_at": "2026-12-17T05:30:00+01:00",
+      "last_attempt_at": "2026-12-17T05:30:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1089,8 +1116,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-17T05:15:00+01:00",
-      "last_attempt_at": "2026-12-17T05:15:00+01:00",
+      "fetched_at": "2026-12-17T05:30:00+01:00",
+      "last_attempt_at": "2026-12-17T05:30:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1175,8 +1202,24 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [],
-  "research_needed": [],
-  "next_check_at": "2026-12-17T06:15:00+01:00",
+  "research_pending": [
+    {
+      "name": "OCEAN LEADER",
+      "imo": "9647344",
+      "priority": "next_arrival"
+    }
+  ],
+  "research_needed": [
+    {
+      "name": "OCEAN LEADER",
+      "imo": "9647344",
+      "call_id": "OCEAN LEADER|17",
+      "priority": "next_arrival",
+      "reasons": [
+        "profile holds only automatic AIS data"
+      ]
+    }
+  ],
+  "next_check_at": "2026-12-17T06:30:00+01:00",
   "stale_grace_minutes": 100
 }
