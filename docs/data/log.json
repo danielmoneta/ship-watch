@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-09T08:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "CMA CGM EUGENIE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-09T08:30:01+01:00",
       "terminal_ok": true,
       "rows": 10,
@@ -5391,6 +5380,18 @@
     },
     {
       "at": "2026-12-17T18:15:00+01:00",
+      "terminal_ok": false,
+      "rows": null,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": [
+        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds",
+        "aiscatcher: HTTP 403"
+      ]
+    },
+    {
+      "at": "2026-12-17T18:45:00+01:00",
       "terminal_ok": false,
       "rows": null,
       "berth": [],
