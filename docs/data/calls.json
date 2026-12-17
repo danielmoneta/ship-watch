@@ -764,7 +764,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/msc-caitlin-ii-636018323",
-        "checked_at": "2026-12-17T18:45:00+01:00",
+        "checked_at": "2026-12-17T19:15:01+01:00",
         "found": true,
         "mmsi": "636018323",
         "distance_km": null,
@@ -781,19 +781,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-17T18:15:00+01:00",
+        "fetched_at": "2026-12-17T19:15:01+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-17T17:15:17.945Z",
+        "last_heard": "2026-12-17T18:15:26.000Z",
         "position": {
-          "lat": 45.36852,
-          "lon": 13.03758,
-          "at": "2026-12-17T17:15:17.945Z",
+          "lat": 45.19114,
+          "lon": 13.07161,
+          "at": "2026-12-17T18:15:26.000Z",
           "status": "Under way under engine power",
           "speed_kn": 10.7
         },
-        "quay_distance_km": 110.87,
+        "quay_distance_km": 109.19,
         "at_quay": false,
         "destination_raw": "SIKOP > HRRJK",
         "bound_for": {
@@ -884,10 +884,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-17T18:45:00+01:00",
+        "checked_at": "2026-12-17T19:15:01+01:00",
         "found": true,
         "mmsi": "215421000",
-        "distance_km": 675,
+        "distance_km": 672,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
