@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-08T14:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "MSC FAITH"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-08T15:00:00+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5434,6 +5423,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-17T04:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [],
+      "events": 1,
+      "research_needed": [
+        "OCEAN LEADER"
+      ],
+      "errors": []
     }
   ],
   "events": [
@@ -6606,6 +6606,14 @@
       "name": "CMA CGM ARGON",
       "at": "2026-12-17T04:30:00+01:00",
       "observed": "2026-12-17T04:00:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM ARGON|PHX050E19",
+      "name": "CMA CGM ARGON",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-17T04:30:00+01:00"
     }
   ]
 }
