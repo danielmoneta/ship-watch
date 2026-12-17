@@ -9,7 +9,8 @@
       "source": "Wingo Marine (AIS)",
       "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
       "retrieved_at": "2026-12-17T05:30:00+01:00",
-      "confidence": "medium"
+      "confidence": "low",
+      "note": "Shiptrail lists registry as Jamaica; AIS/MMSI (671 prefix) indicates Togo. Kept Togo (matches MMSI)."
     },
     "length_m": {
       "value": 99,
@@ -31,14 +32,41 @@
       "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
       "retrieved_at": "2026-12-17T05:30:00+01:00",
       "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2011,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
+      "retrieved_at": "2026-12-17T05:40:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 3745,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
+      "retrieved_at": "2026-12-17T05:40:00+01:00",
+      "confidence": "medium"
+    },
+    "type": {
+      "value": "General cargo ship",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
+      "retrieved_at": "2026-12-17T05:40:00+01:00",
+      "confidence": "medium"
     }
   },
   "photo": null,
   "facts": [],
   "research": {
-    "status": "auto",
-    "researched_at": null,
-    "missing": [],
-    "notes": "Created automatically from AIS data; awaiting research."
+    "status": "partial",
+    "researched_at": "2026-12-17T05:40:00+01:00",
+    "missing": [
+      "teu",
+      "photo",
+      "builder",
+      "operator",
+      "deadweight_t"
+    ],
+    "notes": "Small general cargo ship, not a container vessel. Registry conflict Jamaica (Shiptrail particulars) vs Togo (AIS). No Commons photo found."
   }
 }
