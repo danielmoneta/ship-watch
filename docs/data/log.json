@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-08T11:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "MSC FAITH"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-08T11:44:04+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5431,6 +5420,19 @@
       ],
       "events": 0,
       "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-17T02:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [
+        "CMA CGM ARGON"
+      ],
+      "events": 0,
+      "research_needed": [
+        "OCEAN LEADER"
+      ],
       "errors": []
     }
   ],
