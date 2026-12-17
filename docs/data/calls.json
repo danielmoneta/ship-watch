@@ -13,7 +13,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -121,7 +121,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -188,7 +188,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -297,7 +297,7 @@
       "atd": "2026-12-12T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -460,7 +460,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -569,7 +569,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -664,14 +664,14 @@
       "shipper": "CMA",
       "voyage_in": "PHX050E19",
       "voyage_out": "PHX050E19",
-      "status": "UNDER OPS",
+      "status": "COMPLETE",
       "eta": "2026-12-15T14:30:00+01:00",
       "etd": "2026-12-17T04:30:00+01:00",
       "ata": "2026-12-15T13:30:00+01:00",
-      "atd": null,
-      "phase": "at_berth",
+      "atd": "2026-12-17T04:30:00+01:00",
+      "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -758,13 +758,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T03:45:00+01:00",
+        "checked_at": "2026-12-17T04:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -851,28 +851,6 @@
         }
       }
     },
-    "OCEAN LEADER|17": {
-      "call_id": "OCEAN LEADER|17",
-      "name": "OCEAN LEADER",
-      "shipper": "SOC",
-      "voyage_in": "17",
-      "voyage_out": "17",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-19T06:30:00+01:00",
-      "etd": "2026-12-19T14:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
-      "listed": true,
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T03:45:00+01:00",
-        "found": false
-      }
-    },
     "CINZIA A|BMS0R0E19": {
       "call_id": "CINZIA A|BMS0R0E19",
       "name": "CINZIA A",
@@ -886,15 +864,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-17T03:30:00+01:00",
+        "checked_at": "2026-12-17T04:00:00+01:00",
         "found": true,
         "mmsi": "215421000",
-        "distance_km": 843,
+        "distance_km": 833,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -997,6 +975,28 @@
         "still_in_port": null
       }
     },
+    "OCEAN LEADER|17": {
+      "call_id": "OCEAN LEADER|17",
+      "name": "OCEAN LEADER",
+      "shipper": "SOC",
+      "voyage_in": "17",
+      "voyage_out": "17",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-19T06:30:00+01:00",
+      "etd": "2026-12-19T14:30:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "first_seen": "2026-12-16T08:30:01+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
+      "listed": true,
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-17T03:45:00+01:00",
+        "found": false
+      }
+    },
     "CMA CGM OSIRIS|PHX070E19": {
       "call_id": "CMA CGM OSIRIS|PHX070E19",
       "name": "CMA CGM OSIRIS",
@@ -1010,7 +1010,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true
     },
     "SC MEDFORD|155W": {
@@ -1026,7 +1026,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -1043,7 +1043,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1059,7 +1059,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-17T03:45:00+01:00",
+      "last_seen": "2026-12-17T04:00:00+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH647A": {
