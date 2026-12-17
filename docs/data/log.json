@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-08T21:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [
-        "MSC FAITH"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-08T22:00:00+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5406,6 +5395,15 @@
     },
     {
       "at": "2026-12-17T09:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-17T09:15:00+01:00",
       "terminal_ok": true,
       "rows": 14,
       "berth": [],
