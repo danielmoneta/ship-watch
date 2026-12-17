@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T00:00:00+01:00",
+  "generated_at": "2026-12-18T00:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=08.12.2026&to=08.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-18T00:00:00+01:00",
-    "last_attempt_at": "2026-12-18T00:00:00+01:00",
+    "fetched_at": "2026-12-18T00:15:00+01:00",
+    "last_attempt_at": "2026-12-18T00:15:00+01:00",
     "rows": 13,
     "error": null
   },
@@ -32,7 +32,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/msc-caitlin-ii-636018323",
-        "checked_at": "2026-12-18T00:00:00+01:00",
+        "checked_at": "2026-12-18T00:15:00+01:00",
         "found": true,
         "mmsi": "636018323",
         "distance_km": null,
@@ -49,19 +49,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-17T23:15:01+01:00",
+        "fetched_at": "2026-12-18T00:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-17T22:12:05.000Z",
+        "last_heard": "2026-12-17T23:13:06.000Z",
         "position": {
-          "lat": 44.60674,
-          "lon": 13.59137,
-          "at": "2026-12-17T22:12:05.000Z",
+          "lat": 44.62515,
+          "lon": 13.80262,
+          "at": "2026-12-17T23:13:06.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 10.4
+          "speed_kn": 11
         },
-        "quay_distance_km": 104.41,
+        "quay_distance_km": 92.73,
         "at_quay": false,
         "destination_raw": "SIKOP > HRRJK",
         "bound_for": {
@@ -134,7 +134,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-          "retrieved_at": "2026-12-17T23:15:01+01:00",
+          "retrieved_at": "2026-12-18T00:15:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -225,6 +225,235 @@
             "photo"
           ],
           "notes": "TEU 1,388 now confirmed by two sources (via search summaries). Deadweight not added: sources disagree (25,645 t vs 18,779 t). No Commons photo under IMO or name (rechecked 2026-12-16)."
+        }
+      }
+    },
+    {
+      "call_id": "CINZIA A|BMS0R0E19",
+      "name": "CINZIA A",
+      "shipper": "CMA",
+      "voyage_in": "BMS0R0E19",
+      "voyage_out": "BMS0R0E19",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-19T06:30:00+01:00",
+      "etd": "2026-12-19T17:30:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
+        "checked_at": "2026-12-18T00:15:00+01:00",
+        "found": true,
+        "mmsi": "215421000",
+        "distance_km": 572,
+        "nav": "Underway",
+        "destination_raw": "HRRJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": null
+      },
+      "imo": "9226516",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+        "fetched_at": "2026-12-18T00:15:00+01:00",
+        "mmsi": "215421000",
+        "imo": "9226516",
+        "name": "CINZIA A",
+        "last_heard": "2026-12-17T01:06:25.358Z",
+        "position": {
+          "lat": 37.6854,
+          "lon": 16.1622,
+          "at": "2026-12-17T01:06:22.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 860.7,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-19T04:00:00.000Z",
+        "previous_port": {
+          "locode": "MTMLA",
+          "name": "Valletta",
+          "country": "Malta",
+          "arrived_at": "2026-12-14T18:17:19.000Z",
+          "departed_at": "2026-12-16T12:57:13.000Z",
+          "url": "https://shiptrail.io/port/mtmla-valletta"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-14T18:17:19.000Z",
+            "departed_at": "2026-12-16T12:57:13.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-14T16:31:09.000Z",
+            "departed_at": "2026-12-14T17:09:09.000Z"
+          },
+          {
+            "locode": "TRMER",
+            "name": "Mersin",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-03T03:48:06.000Z",
+            "departed_at": "2026-12-05T23:04:54.000Z"
+          },
+          {
+            "locode": "TRMER",
+            "name": "Mersin",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-02T04:26:34.000Z",
+            "departed_at": "2026-12-03T02:15:56.498Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-11-24T13:52:49.000Z",
+            "departed_at": "2026-11-26T19:43:20.000Z"
+          },
+          {
+            "locode": "GRPIR",
+            "name": "Piraeus",
+            "country": "Greece",
+            "arrived_at": "2026-11-16T17:41:48.000Z",
+            "departed_at": "2026-11-17T05:30:18.037Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Valletta",
+          "locode": "MTMLA",
+          "country": "Malta",
+          "arrived_at": "2026-12-14T19:17:19+01:00",
+          "departed_at": "2026-12-16T13:57:13+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+          "retrieved_at": "2026-12-18T00:15:00+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": {
+        "imo": "9226516",
+        "name": "CINZIA A",
+        "aliases": [
+          "JANUS"
+        ],
+        "mmsi": "215421000",
+        "fields": {
+          "type": {
+            "value": "Container ship",
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "high"
+          },
+          "flag": {
+            "value": "Malta",
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "high"
+          },
+          "year_built": {
+            "value": 2001,
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "high"
+          },
+          "length_m": {
+            "value": 199.99,
+            "source": "VesselFinder (LOA)",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "medium"
+          },
+          "beam_m": {
+            "value": 29.8,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "medium"
+          },
+          "gross_tonnage": {
+            "value": 25535,
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9226516",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "high"
+          },
+          "builder": {
+            "value": "Nordseewerke",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "medium"
+          },
+          "operator": {
+            "value": "ARKAS Line",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "9HA5106",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "medium"
+          },
+          "former_names": {
+            "value": [
+              "Janus"
+            ],
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
+            "retrieved_at": "2026-12-15T13:35:00+01:00",
+            "confidence": "medium",
+            "note": "Search summaries also list Cap Stewart, CSCL Yantai, Jasmin; only Janus confirmed by Shiptrail."
+          }
+        },
+        "photo": {
+          "file": "data/photos/9226516.jpg",
+          "title": "Navire conteneur CINZIA A à quai.jpg",
+          "author": "Farid mernissi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_name": "Wikimedia Commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_CINZIA_A_%C3%A0_quai.jpg",
+          "taken": "2018-10-10",
+          "width": 5312,
+          "height": 2988,
+          "retrieved_at": "2026-12-15T13:31:06+01:00"
+        },
+        "facts": [],
+        "research": {
+          "status": "partial",
+          "researched_at": "2026-12-15T13:35:00+01:00",
+          "missing": [
+            "teu"
+          ],
+          "notes": "IMO confirmed by Shiptrail and VesselFinder (same IMO/MMSI 215421000, 2001-built container ship, Mediterranean, Arkas Line). TEU (~2,452) seen only in a search summary, not added. Deadweight not sourced. Shiptrail registry shows Turkey, AIS/VesselFinder show Malta flag; Malta used."
         }
       }
     },
@@ -336,202 +565,6 @@
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
           "retrieved_at": "2026-12-18T00:00:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": {
-        "imo": "9647344",
-        "name": "OCEAN LEADER",
-        "aliases": [],
-        "mmsi": "671591100",
-        "fields": {
-          "flag": {
-            "value": "Togo",
-            "source": "Wingo Marine (AIS)",
-            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
-            "retrieved_at": "2026-12-17T05:30:00+01:00",
-            "confidence": "low",
-            "note": "Shiptrail lists registry as Jamaica; AIS/MMSI (671 prefix) indicates Togo. Kept Togo (matches MMSI)."
-          },
-          "length_m": {
-            "value": 99,
-            "source": "Wingo Marine (AIS broadcast dimensions)",
-            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
-            "retrieved_at": "2026-12-17T05:30:00+01:00",
-            "confidence": "medium"
-          },
-          "beam_m": {
-            "value": 16,
-            "source": "Wingo Marine (AIS broadcast dimensions)",
-            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
-            "retrieved_at": "2026-12-17T05:30:00+01:00",
-            "confidence": "medium"
-          },
-          "callsign": {
-            "value": "5VJP2",
-            "source": "Wingo Marine (AIS)",
-            "source_url": "https://wingo-marine.com/ship/ocean-leader-671591100",
-            "retrieved_at": "2026-12-17T05:30:00+01:00",
-            "confidence": "medium"
-          },
-          "year_built": {
-            "value": 2011,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-            "retrieved_at": "2026-12-17T05:40:00+01:00",
-            "confidence": "medium"
-          },
-          "gross_tonnage": {
-            "value": 3745,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-            "retrieved_at": "2026-12-17T05:40:00+01:00",
-            "confidence": "medium"
-          },
-          "type": {
-            "value": "General cargo ship",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-            "retrieved_at": "2026-12-17T05:40:00+01:00",
-            "confidence": "medium"
-          }
-        },
-        "photo": null,
-        "facts": [],
-        "research": {
-          "status": "partial",
-          "researched_at": "2026-12-17T05:40:00+01:00",
-          "missing": [
-            "teu",
-            "photo",
-            "builder",
-            "operator",
-            "deadweight_t"
-          ],
-          "notes": "Small general cargo ship, not a container vessel. Registry conflict Jamaica (Shiptrail particulars) vs Togo (AIS). No Commons photo found."
-        }
-      }
-    },
-    {
-      "call_id": "CINZIA A|BMS0R0E19",
-      "name": "CINZIA A",
-      "shipper": "CMA",
-      "voyage_in": "BMS0R0E19",
-      "voyage_out": "BMS0R0E19",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-19T06:30:00+01:00",
-      "etd": "2026-12-19T17:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-17T23:15:01+01:00",
-        "found": true,
-        "mmsi": "215421000",
-        "distance_km": 592,
-        "nav": "Underway",
-        "destination_raw": "HRRJK",
-        "destination": {
-          "locode": "HRRJK",
-          "name": "Rijeka, Croatia"
-        },
-        "destination_kind": "ais_destination",
-        "berth_consistent": false,
-        "last_report": null
-      },
-      "imo": "9226516",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-        "fetched_at": "2026-12-17T23:15:01+01:00",
-        "mmsi": "215421000",
-        "imo": "9226516",
-        "name": "CINZIA A",
-        "last_heard": "2026-12-17T01:06:25.358Z",
-        "position": {
-          "lat": 37.6854,
-          "lon": 16.1622,
-          "at": "2026-12-17T01:06:22.000Z",
-          "status": null,
-          "speed_kn": null
-        },
-        "quay_distance_km": 860.7,
-        "at_quay": false,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-19T04:00:00.000Z",
-        "previous_port": {
-          "locode": "MTMLA",
-          "name": "Valletta",
-          "country": "Malta",
-          "arrived_at": "2026-12-14T18:17:19.000Z",
-          "departed_at": "2026-12-16T12:57:13.000Z",
-          "url": "https://shiptrail.io/port/mtmla-valletta"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-14T18:17:19.000Z",
-            "departed_at": "2026-12-16T12:57:13.000Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-14T16:31:09.000Z",
-            "departed_at": "2026-12-14T17:09:09.000Z"
-          },
-          {
-            "locode": "TRMER",
-            "name": "Mersin",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-03T03:48:06.000Z",
-            "departed_at": "2026-12-05T23:04:54.000Z"
-          },
-          {
-            "locode": "TRMER",
-            "name": "Mersin",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-02T04:26:34.000Z",
-            "departed_at": "2026-12-03T02:15:56.498Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-11-24T13:52:49.000Z",
-            "departed_at": "2026-11-26T19:43:20.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-11-16T17:41:48.000Z",
-            "departed_at": "2026-11-17T05:30:18.037Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Valletta",
-          "locode": "MTMLA",
-          "country": "Malta",
-          "arrived_at": "2026-12-14T19:17:19+01:00",
-          "departed_at": "2026-12-16T13:57:13+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-          "retrieved_at": "2026-12-17T23:15:01+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -1158,8 +1191,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-18T00:00:00+01:00",
-      "last_attempt_at": "2026-12-18T00:00:00+01:00",
+      "fetched_at": "2026-12-18T00:15:00+01:00",
+      "last_attempt_at": "2026-12-18T00:15:00+01:00",
       "error": null,
       "summary": "38 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 32
@@ -1168,8 +1201,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-18T00:00:00+01:00",
-      "last_attempt_at": "2026-12-18T00:00:00+01:00",
+      "fetched_at": "2026-12-18T00:15:00+01:00",
+      "last_attempt_at": "2026-12-18T00:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1180,8 +1213,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-18T00:00:00+01:00",
-      "last_attempt_at": "2026-12-18T00:00:00+01:00",
+      "fetched_at": "2026-12-18T00:15:00+01:00",
+      "last_attempt_at": "2026-12-18T00:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1270,6 +1303,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-18T01:00:00+01:00",
+  "next_check_at": "2026-12-18T01:15:00+01:00",
   "stale_grace_minutes": 100
 }
