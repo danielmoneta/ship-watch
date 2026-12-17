@@ -13,7 +13,7 @@
       "atd": "2026-12-08T22:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -121,7 +121,7 @@
       "atd": "2026-12-11T04:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-11-30T10:15:00+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -188,7 +188,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -297,7 +297,7 @@
       "atd": "2026-12-12T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -460,7 +460,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -569,7 +569,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -671,12 +671,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-argon-249533000",
-        "checked_at": "2026-12-17T00:45:00+01:00",
+        "checked_at": "2026-12-17T01:00:00+01:00",
         "found": true,
         "mmsi": "249533000",
         "distance_km": 4.3,
@@ -688,7 +688,7 @@
         },
         "destination_kind": "ais_destination",
         "berth_consistent": true,
-        "last_report": "2026-12-16T23:34:00.000Z",
+        "last_report": "2026-12-16T23:55:00.000Z",
         "nearest_port_label": "Kostrena",
         "imo": "9996692"
       },
@@ -696,15 +696,15 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249533000-cma-cgm-argon",
-        "fetched_at": "2026-12-17T00:00:00+01:00",
+        "fetched_at": "2026-12-17T01:00:00+01:00",
         "mmsi": "249533000",
         "imo": "9996692",
         "name": "CMA CGM ARGON",
-        "last_heard": "2026-12-16T22:58:09.000Z",
+        "last_heard": "2026-12-16T23:58:04.000Z",
         "position": {
           "lat": 45.31938,
           "lon": 14.45506,
-          "at": "2026-12-16T22:58:09.000Z",
+          "at": "2026-12-16T23:58:04.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -758,13 +758,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T00:45:00+01:00",
+        "checked_at": "2026-12-17T01:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -864,12 +864,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T00:45:00+01:00",
+        "checked_at": "2026-12-17T01:00:00+01:00",
         "found": false
       }
     },
@@ -886,7 +886,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -1010,7 +1010,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true
     },
     "SC MEDFORD|155W": {
@@ -1026,7 +1026,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true,
       "imo": "9275103"
     },
@@ -1043,7 +1043,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1059,7 +1059,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-17T00:45:00+01:00",
+      "last_seen": "2026-12-17T01:00:00+01:00",
       "listed": true
     },
     "MSC CAITLIN II|AH647A": {
