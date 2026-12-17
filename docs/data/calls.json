@@ -764,10 +764,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/msc-caitlin-ii-636018323",
-        "checked_at": "2026-12-17T15:50:25+01:00",
+        "checked_at": "2026-12-17T16:15:00+01:00",
         "found": true,
         "mmsi": "636018323",
-        "distance_km": 76,
+        "distance_km": null,
         "nav": "Underway",
         "destination_raw": "SIKOP → HRRJK",
         "destination": {
@@ -781,27 +781,27 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-17T15:15:00+01:00",
+        "fetched_at": "2026-12-17T16:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-17T14:13:04.000Z",
+        "last_heard": "2026-12-17T15:15:16.000Z",
         "position": {
-          "lat": 45.57041,
-          "lon": 13.6594,
-          "at": "2026-12-17T14:13:04.000Z",
+          "lat": 45.59538,
+          "lon": 13.43042,
+          "at": "2026-12-17T15:15:16.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 8.8
+          "speed_kn": 10.9
         },
-        "quay_distance_km": 67.99,
+        "quay_distance_km": 85.54,
         "at_quay": false,
-        "destination_raw": "MTMAR > SIKOP",
+        "destination_raw": "SIKOP > HRRJK",
         "bound_for": {
-          "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia"
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
         },
-        "destination_eta": "2026-12-15T07:00:00.000Z",
+        "destination_eta": "2026-12-18T04:00:00.000Z",
         "previous_port": {
           "locode": "SIKOP",
           "name": "Koper",
@@ -884,7 +884,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-17T15:50:25+01:00",
+        "checked_at": "2026-12-17T16:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
         "distance_km": 742,
