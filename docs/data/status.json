@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T20:45:00+01:00",
+  "generated_at": "2026-12-17T21:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=07.12.2026&to=07.01.2027",
     "ok": false,
     "fetched_at": "2026-12-17T15:15:00+01:00",
-    "last_attempt_at": "2026-12-17T20:45:00+01:00",
+    "last_attempt_at": "2026-12-17T21:15:00+01:00",
     "rows": 14,
     "error": "fetch failed: curl: (28) Connection timed out after 40002 milliseconds"
   },
@@ -32,7 +32,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/msc-caitlin-ii-636018323",
-        "checked_at": "2026-12-17T20:45:00+01:00",
+        "checked_at": "2026-12-17T21:15:00+01:00",
         "found": true,
         "mmsi": "636018323",
         "distance_km": null,
@@ -49,19 +49,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-17T20:15:00+01:00",
+        "fetched_at": "2026-12-17T21:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-17T19:14:57.000Z",
+        "last_heard": "2026-12-17T20:15:16.000Z",
         "position": {
-          "lat": 45.04565,
-          "lon": 13.20545,
-          "at": "2026-12-17T19:14:57.000Z",
+          "lat": 44.88831,
+          "lon": 13.31583,
+          "at": "2026-12-17T20:15:16.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 10.7
+          "speed_kn": 10.6
         },
-        "quay_distance_km": 102.54,
+        "quay_distance_km": 101.44,
         "at_quay": false,
         "destination_raw": "SIKOP > HRRJK",
         "bound_for": {
@@ -134,7 +134,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-          "retrieved_at": "2026-12-17T20:15:00+01:00",
+          "retrieved_at": "2026-12-17T21:15:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -243,7 +243,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-17T20:45:00+01:00",
+        "checked_at": "2026-12-17T21:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
         "distance_km": 643,
@@ -1183,10 +1183,10 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-17T20:45:00+01:00",
-      "last_attempt_at": "2026-12-17T20:45:00+01:00",
+      "fetched_at": "2026-12-17T21:15:00+01:00",
+      "last_attempt_at": "2026-12-17T21:15:00+01:00",
       "error": null,
-      "summary": "36 vessels reported within 15 km in the last 24 hours",
+      "summary": "37 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 32
     },
     "aiscatcher": {
@@ -1194,15 +1194,15 @@
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": false,
       "fetched_at": "2026-12-17T15:15:00+01:00",
-      "last_attempt_at": "2026-12-17T20:45:00+01:00",
+      "last_attempt_at": "2026-12-17T21:15:00+01:00",
       "error": "HTTP 403"
     },
     "shiptrail": {
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-17T20:45:00+01:00",
-      "last_attempt_at": "2026-12-17T20:45:00+01:00",
+      "fetched_at": "2026-12-17T21:15:00+01:00",
+      "last_attempt_at": "2026-12-17T21:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1291,6 +1291,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-17T21:45:00+01:00",
+  "next_check_at": "2026-12-17T22:15:00+01:00",
   "stale_grace_minutes": 100
 }
