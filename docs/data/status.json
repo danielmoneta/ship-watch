@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T04:00:00+01:00",
+  "generated_at": "2026-12-17T04:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=07.12.2026&to=07.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-17T04:00:00+01:00",
-    "last_attempt_at": "2026-12-17T04:00:00+01:00",
+    "fetched_at": "2026-12-17T04:15:00+01:00",
+    "last_attempt_at": "2026-12-17T04:15:00+01:00",
     "rows": 14,
     "error": null
   },
@@ -32,21 +32,21 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-17T04:00:00+01:00",
+        "checked_at": "2026-12-17T04:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-17T03:15:01+01:00",
+        "fetched_at": "2026-12-17T04:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-17T02:09:41.000Z",
+        "last_heard": "2026-12-17T03:12:42.000Z",
         "position": {
-          "lat": 45.55318,
-          "lon": 13.7352,
-          "at": "2026-12-17T02:09:41.000Z",
+          "lat": 45.55315,
+          "lon": 13.73519,
+          "at": "2026-12-17T03:12:42.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -213,10 +213,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-17T04:00:00+01:00",
+        "checked_at": "2026-12-17T04:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
-        "distance_km": 833,
+        "distance_km": 835,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1067,8 +1067,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-17T04:00:00+01:00",
-      "last_attempt_at": "2026-12-17T04:00:00+01:00",
+      "fetched_at": "2026-12-17T04:15:00+01:00",
+      "last_attempt_at": "2026-12-17T04:15:00+01:00",
       "error": null,
       "summary": "37 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 34
@@ -1077,8 +1077,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-17T04:00:00+01:00",
-      "last_attempt_at": "2026-12-17T04:00:00+01:00",
+      "fetched_at": "2026-12-17T04:15:00+01:00",
+      "last_attempt_at": "2026-12-17T04:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1089,8 +1089,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-17T04:00:00+01:00",
-      "last_attempt_at": "2026-12-17T04:00:00+01:00",
+      "fetched_at": "2026-12-17T04:15:00+01:00",
+      "last_attempt_at": "2026-12-17T04:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1176,6 +1176,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-17T05:00:00+01:00",
+  "next_check_at": "2026-12-17T05:15:00+01:00",
   "stale_grace_minutes": 100
 }
