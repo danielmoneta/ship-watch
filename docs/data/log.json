@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-08T22:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 11,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-08T23:00:00+01:00",
       "terminal_ok": true,
       "rows": 11,
@@ -5410,6 +5401,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-17T10:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [],
+      "events": 3,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6590,6 +6590,30 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-17T04:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "SC MEDFORD|155W",
+      "name": "SC MEDFORD",
+      "from": "2026-12-21T06:30:00+01:00",
+      "to": "2026-12-21T14:30:00+01:00",
+      "observed": "2026-12-17T10:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "from": "2026-12-21T22:30:00+01:00",
+      "to": "2026-12-22T06:30:00+01:00",
+      "observed": "2026-12-17T10:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "from": "2026-12-27T04:00:00+01:00",
+      "to": "2026-12-29T14:30:00+01:00",
+      "observed": "2026-12-17T10:30:00+01:00"
     }
   ]
 }
