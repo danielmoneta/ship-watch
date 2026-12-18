@@ -656,7 +656,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-18T17:15:00+01:00",
+        "checked_at": "2026-12-18T17:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -765,7 +765,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-18T17:15:00+01:00",
+        "checked_at": "2026-12-18T17:30:00+01:00",
         "found": false
       },
       "imo": "9647344",
@@ -872,7 +872,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-18T17:15:00+01:00",
+        "checked_at": "2026-12-18T17:30:00+01:00",
         "found": true,
         "mmsi": "215421000",
         "distance_km": 230,
@@ -997,7 +997,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
-        "checked_at": "2026-12-18T17:15:00+01:00",
+        "checked_at": "2026-12-18T17:30:00+01:00",
         "found": true,
         "mmsi": "229592000",
         "distance_km": null,
@@ -1014,7 +1014,7 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/229592000-cma-cgm-osiris",
-        "fetched_at": "2026-12-18T16:30:01+01:00",
+        "fetched_at": "2026-12-18T17:30:00+01:00",
         "mmsi": "229592000",
         "imo": "9882504",
         "name": "CMA CGM OSIRIS",
