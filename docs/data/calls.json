@@ -656,25 +656,25 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-18T18:00:00+01:00",
+        "checked_at": "2026-12-18T18:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-18T17:15:00+01:00",
+        "fetched_at": "2026-12-18T18:15:00+01:00",
         "mmsi": "636018323",
         "imo": "9169043",
         "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-18T16:12:11.000Z",
+        "last_heard": "2026-12-18T16:24:13.000Z",
         "position": {
-          "lat": 45.31983,
-          "lon": 14.45357,
-          "at": "2026-12-18T16:12:11.000Z",
+          "lat": 45.31981,
+          "lon": 14.45359,
+          "at": "2026-12-18T16:24:13.000Z",
           "status": "Moored",
-          "speed_kn": 0.1
+          "speed_kn": 0
         },
-        "quay_distance_km": 0.08,
+        "quay_distance_km": 0.07,
         "at_quay": true,
         "destination_raw": "SIKOP > HRRJK",
         "bound_for": {
@@ -765,14 +765,14 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-18T18:00:00+01:00",
+        "checked_at": "2026-12-18T18:15:00+01:00",
         "found": false
       },
       "imo": "9647344",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-        "fetched_at": "2026-12-18T17:15:00+01:00",
+        "fetched_at": "2026-12-18T18:15:00+01:00",
         "mmsi": "671591100",
         "imo": "9647344",
         "name": "OCEAN LEADER",
@@ -872,7 +872,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-18T18:00:00+01:00",
+        "checked_at": "2026-12-18T18:15:00+01:00",
         "found": true,
         "mmsi": "215421000",
         "distance_km": 213,
@@ -997,7 +997,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
-        "checked_at": "2026-12-18T18:00:00+01:00",
+        "checked_at": "2026-12-18T18:15:00+01:00",
         "found": true,
         "mmsi": "229592000",
         "distance_km": null,
