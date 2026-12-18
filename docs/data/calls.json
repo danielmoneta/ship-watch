@@ -656,7 +656,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-18T14:30:00+01:00",
+        "checked_at": "2026-12-18T14:45:01+01:00",
         "found": false
       },
       "trail": {
@@ -765,7 +765,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-18T14:30:00+01:00",
+        "checked_at": "2026-12-18T14:45:01+01:00",
         "found": false
       },
       "imo": "9647344",
@@ -872,10 +872,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cinzia-a-215421000",
-        "checked_at": "2026-12-18T14:30:00+01:00",
+        "checked_at": "2026-12-18T14:45:01+01:00",
         "found": true,
         "mmsi": "215421000",
-        "distance_km": 307,
+        "distance_km": 289,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -890,7 +890,7 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-        "fetched_at": "2026-12-18T13:51:43+01:00",
+        "fetched_at": "2026-12-18T14:45:01+01:00",
         "mmsi": "215421000",
         "imo": "9226516",
         "name": "CINZIA A",
@@ -997,7 +997,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
-        "checked_at": "2026-12-18T14:30:00+01:00",
+        "checked_at": "2026-12-18T14:45:01+01:00",
         "found": true,
         "mmsi": "229592000",
         "distance_km": null,
