@@ -6,24 +6,24 @@
   "fields": {
     "flag": {
       "value": "Malta",
-      "source": "Wingo Marine (AIS)",
-      "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
-      "retrieved_at": "2026-12-18T12:30:00+01:00",
-      "confidence": "medium"
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "high"
     },
     "length_m": {
       "value": 366,
-      "source": "Wingo Marine (AIS broadcast dimensions)",
-      "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
-      "retrieved_at": "2026-12-18T12:30:00+01:00",
-      "confidence": "medium"
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "high"
     },
     "beam_m": {
       "value": 51,
-      "source": "Wingo Marine (AIS broadcast dimensions)",
-      "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
-      "retrieved_at": "2026-12-18T12:30:00+01:00",
-      "confidence": "medium"
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "high"
     },
     "callsign": {
       "value": "9HA5531",
@@ -31,14 +31,49 @@
       "source_url": "https://wingo-marine.com/ship/cma-cgm-osiris-229592000",
       "retrieved_at": "2026-12-18T12:30:00+01:00",
       "confidence": "medium"
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "VesselFinder (via web search)",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2021,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 154995,
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "high"
+    },
+    "deadweight_t": {
+      "value": 155979,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9882504",
+      "retrieved_at": "2026-12-18T12:45:00+01:00",
+      "confidence": "low",
+      "note": "Shiptrail gives 156199 t; sources disagree by 220 t."
     }
   },
   "photo": null,
   "facts": [],
   "research": {
-    "status": "auto",
-    "researched_at": null,
-    "missing": [],
-    "notes": "Created automatically from AIS data; awaiting research."
+    "status": "partial",
+    "researched_at": "2026-12-18T12:45:00+01:00",
+    "missing": [
+      "teu",
+      "photo",
+      "builder",
+      "operator",
+      "owner"
+    ],
+    "notes": "No Commons photo found by IMO or name. TEU quoted only as ~15,000 (news) / 15,363 (one database); not sourced firmly enough. Shiptrail has no ship record under the IMO but does under the MMSI."
   }
 }
