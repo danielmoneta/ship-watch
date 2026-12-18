@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-10T13:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM EUGENIE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-10T14:00:01+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5367,6 +5356,21 @@
       "events": 3,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-18T13:51:43+01:00",
+      "terminal_ok": false,
+      "rows": null,
+      "berth": [
+        "OCEAN LEADER",
+        "MSC CAITLIN II"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": [
+        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds",
+        "aiscatcher: HTTP 403"
+      ]
     }
   ],
   "events": [
