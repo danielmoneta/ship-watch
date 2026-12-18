@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-09T23:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 10,
-      "berth": [
-        "CMA CGM EUGENIE"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-10T00:00:01+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5359,6 +5348,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-18T06:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "MSC CAITLIN II"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6571,6 +6571,13 @@
       "from": "2026-12-19T14:30:00+01:00",
       "to": "2026-12-19T22:30:00+01:00",
       "observed": "2026-12-17T21:20:39+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC CAITLIN II|AH649A",
+      "name": "MSC CAITLIN II",
+      "at": "2026-12-18T05:30:00+01:00",
+      "observed": "2026-12-18T06:30:00+01:00"
     }
   ]
 }
