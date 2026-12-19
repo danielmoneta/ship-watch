@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-11T06:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-11T06:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5455,6 +5446,18 @@
     },
     {
       "at": "2026-12-19T01:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "OCEAN LEADER",
+        "MSC CAITLIN II"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-19T02:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
       "berth": [
