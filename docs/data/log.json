@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-11T20:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM SAHARA"
-      ],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-11T20:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5508,6 +5497,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-19T18:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "OCEAN LEADER"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6766,6 +6766,13 @@
       "from": "2026-12-19T06:30:00+01:00",
       "to": "2026-12-19T10:30:00+01:00",
       "observed": "2026-12-18T13:45:01+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC CAITLIN II|AH649A",
+      "name": "MSC CAITLIN II",
+      "at": "2026-12-19T18:30:00+01:00",
+      "observed": "2026-12-19T18:30:00+01:00"
     }
   ]
 }
