@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-11T21:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 9,
-      "berth": [
-        "CMA CGM SAHARA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-11T21:30:00+01:00",
       "terminal_ok": true,
       "rows": 9,
@@ -5508,6 +5497,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-19T19:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "CINZIA A",
+        "OCEAN LEADER"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6781,6 +6782,13 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-19T18:45:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "CINZIA A|BMS0R0E19",
+      "name": "CINZIA A",
+      "at": "2026-12-19T19:35:00+01:00",
+      "observed": "2026-12-19T19:45:00+01:00"
     }
   ]
 }
