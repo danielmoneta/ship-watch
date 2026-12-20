@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-12T03:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "CMA CGM SAHARA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-12T03:30:01+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5517,6 +5506,18 @@
     },
     {
       "at": "2026-12-20T09:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "CINZIA A",
+        "OCEAN LEADER"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-20T10:15:01+01:00",
       "terminal_ok": true,
       "rows": 12,
       "berth": [
