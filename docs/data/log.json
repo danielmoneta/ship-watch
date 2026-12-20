@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-12T09:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "SC MEDFORD"
-      ],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-12T09:30:00+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5526,6 +5515,21 @@
     },
     {
       "at": "2026-12-20T23:15:00+01:00",
+      "terminal_ok": false,
+      "rows": null,
+      "berth": [
+        "CINZIA A",
+        "OCEAN LEADER"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": [
+        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds",
+        "aiscatcher: HTTP 403"
+      ]
+    },
+    {
+      "at": "2026-12-21T00:15:00+01:00",
       "terminal_ok": false,
       "rows": null,
       "berth": [
