@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-12T08:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "SC MEDFORD",
-        "CMA CGM SAHARA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-12T09:00:00+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5532,6 +5520,21 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-20T22:48:48+01:00",
+      "terminal_ok": false,
+      "rows": null,
+      "berth": [
+        "CINZIA A",
+        "OCEAN LEADER"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": [
+        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds",
+        "aiscatcher: HTTP 403"
+      ]
     }
   ],
   "events": [
