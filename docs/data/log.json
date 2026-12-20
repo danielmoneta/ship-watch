@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-12T03:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "CMA CGM SAHARA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-12T03:45:00+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5527,6 +5516,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-20T10:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "CINZIA A",
+        "OCEAN LEADER"
+      ],
+      "events": 4,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -6815,6 +6816,38 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-19T20:45:00+01:00"
+    },
+    {
+      "type": "etd_changed",
+      "call_id": "CINZIA A|BMS0R0E19",
+      "name": "CINZIA A",
+      "from": "2026-12-19T22:30:00+01:00",
+      "to": "2026-12-21T01:00:00+01:00",
+      "observed": "2026-12-20T10:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM OSIRIS|PHX070E19",
+      "name": "CMA CGM OSIRIS",
+      "from": "2026-12-19T22:30:00+01:00",
+      "to": "2026-12-21T03:00:00+01:00",
+      "observed": "2026-12-20T10:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "SC MEDFORD|155W",
+      "name": "SC MEDFORD",
+      "from": "2026-12-21T14:30:00+01:00",
+      "to": "2026-12-22T14:30:00+01:00",
+      "observed": "2026-12-20T10:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "from": "2026-12-22T06:30:00+01:00",
+      "to": "2026-12-23T06:30:00+01:00",
+      "observed": "2026-12-20T10:30:00+01:00"
     }
   ]
 }
