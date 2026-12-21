@@ -13,7 +13,7 @@
       "atd": "2026-12-11T16:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -122,7 +122,7 @@
       "atd": "2026-12-12T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -285,7 +285,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -394,7 +394,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -496,7 +496,7 @@
       "atd": "2026-12-17T04:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -583,7 +583,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -693,31 +693,31 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T04:19:01+01:00",
+        "checked_at": "2026-12-21T05:15:00+01:00",
         "found": false
       },
       "imo": "9647344",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-        "fetched_at": "2026-12-21T04:15:00+01:00",
+        "fetched_at": "2026-12-21T05:15:00+01:00",
         "mmsi": "671591100",
         "imo": "9647344",
         "name": "OCEAN LEADER",
-        "last_heard": "2026-12-21T03:12:39.000Z",
+        "last_heard": "2026-12-21T04:12:39.000Z",
         "position": {
-          "lat": 45.26012,
-          "lon": 14.44186,
-          "at": "2026-12-21T03:12:39.000Z",
+          "lat": 45.26019,
+          "lon": 14.44234,
+          "at": "2026-12-21T04:12:39.000Z",
           "status": "At anchor",
           "speed_kn": 0
         },
-        "quay_distance_km": 6.73,
+        "quay_distance_km": 6.72,
         "at_quay": false,
         "destination_raw": "HR RJK",
         "bound_for": {
@@ -793,14 +793,14 @@
       "shipper": "CMA",
       "voyage_in": "BMS0R0E19",
       "voyage_out": "BMS0R0E19",
-      "status": "UNDER OPS",
+      "status": "COMPLETE",
       "eta": "2026-12-19T10:30:00+01:00",
       "etd": "2026-12-21T01:00:00+01:00",
       "ata": "2026-12-19T19:35:00+01:00",
-      "atd": null,
-      "phase": "at_berth",
+      "atd": "2026-12-21T05:30:00+01:00",
+      "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -913,31 +913,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T04:19:01+01:00",
+        "checked_at": "2026-12-21T05:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/229592000-cma-cgm-osiris",
-        "fetched_at": "2026-12-21T04:15:00+01:00",
+        "fetched_at": "2026-12-21T05:15:00+01:00",
         "mmsi": "229592000",
         "imo": "9882504",
         "name": "CMA CGM OSIRIS",
-        "last_heard": "2026-12-21T03:14:00.000Z",
+        "last_heard": "2026-12-21T04:10:56.000Z",
         "position": {
           "lat": 45.29472,
-          "lon": 14.34389,
-          "at": "2026-12-21T03:14:00.000Z",
+          "lon": 14.34395,
+          "at": "2026-12-21T04:10:56.000Z",
           "status": "At anchor",
-          "speed_kn": 0
+          "speed_kn": 0.1
         },
-        "quay_distance_km": 9.1,
+        "quay_distance_km": 9.09,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -999,31 +999,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T04:19:01+01:00",
+        "checked_at": "2026-12-21T05:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-21T04:15:00+01:00",
+        "fetched_at": "2026-12-21T05:15:00+01:00",
         "mmsi": "636020667",
         "imo": "9275103",
         "name": "SC MEDFORD",
-        "last_heard": "2026-12-21T03:11:10.000Z",
+        "last_heard": "2026-12-21T04:11:16.000Z",
         "position": {
-          "lat": 45.28086,
-          "lon": 14.40085,
-          "at": "2026-12-21T03:11:10.000Z",
+          "lat": 45.28114,
+          "lon": 14.40075,
+          "at": "2026-12-21T04:11:16.000Z",
           "status": "At anchor",
-          "speed_kn": 0.1
+          "speed_kn": 0
         },
-        "quay_distance_km": 6.05,
+        "quay_distance_km": 6.03,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -1108,7 +1108,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1124,7 +1124,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-21T04:19:01+01:00",
+      "last_seen": "2026-12-21T05:15:00+01:00",
       "listed": true
     },
     "CMA CGM EUGENIE|PHX030E19": {
