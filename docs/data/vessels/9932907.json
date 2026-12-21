@@ -1,0 +1,44 @@
+{
+  "imo": "9932907",
+  "name": "MSC VICTORIA",
+  "aliases": [],
+  "mmsi": "636021471",
+  "fields": {
+    "flag": {
+      "value": "Liberia",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
+      "retrieved_at": "2026-12-21T07:30:00+01:00",
+      "confidence": "medium"
+    },
+    "length_m": {
+      "value": 364,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
+      "retrieved_at": "2026-12-21T07:30:00+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 51,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
+      "retrieved_at": "2026-12-21T07:30:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "5LEB9",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
+      "retrieved_at": "2026-12-21T07:30:00+01:00",
+      "confidence": "medium"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "auto",
+    "researched_at": null,
+    "missing": [],
+    "notes": "Created automatically from AIS data; awaiting research."
+  }
+}
