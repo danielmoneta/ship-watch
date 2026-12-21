@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-12T13:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "SC MEDFORD"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-12T14:00:01+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5563,6 +5552,17 @@
     },
     {
       "at": "2026-12-21T07:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "OCEAN LEADER"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-21T07:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
       "berth": [
