@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T07:30:00+01:00",
+  "generated_at": "2026-12-21T07:45:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=11.12.2026&to=11.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-21T07:30:00+01:00",
-    "last_attempt_at": "2026-12-21T07:30:00+01:00",
+    "fetched_at": "2026-12-21T07:45:00+01:00",
+    "last_attempt_at": "2026-12-21T07:45:00+01:00",
     "rows": 12,
     "error": null
   },
@@ -30,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-21T07:30:00+01:00",
+          "checked_at": "2026-12-21T07:45:00+01:00",
           "found": false
         },
         "trail": {
@@ -211,7 +211,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-21T07:30:00+01:00",
+          "checked_at": "2026-12-21T07:45:00+01:00",
           "found": false
         },
         "imo": "9647344",
@@ -404,7 +404,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T07:30:00+01:00",
+        "checked_at": "2026-12-21T07:45:00+01:00",
         "found": false
       },
       "trail": {
@@ -610,7 +610,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
-        "checked_at": "2026-12-21T07:30:00+01:00",
+        "checked_at": "2026-12-21T07:45:00+01:00",
         "found": true,
         "mmsi": "636021471",
         "distance_km": null,
@@ -622,9 +622,7 @@
         },
         "destination_kind": "ais_destination",
         "berth_consistent": false,
-        "last_report": "2026-12-21T06:27:00.000Z",
-        "nearest_port_label": null,
-        "imo": "9932907"
+        "last_report": null
       },
       "trail": {
         "source": "Shiptrail",
@@ -752,15 +750,57 @@
             "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
             "retrieved_at": "2026-12-21T07:30:00+01:00",
             "confidence": "medium"
+          },
+          "type": {
+            "value": "Container ship",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+            "retrieved_at": "2026-12-21T07:45:00+01:00",
+            "confidence": "medium"
+          },
+          "year_built": {
+            "value": 2023,
+            "source": "Shiptrail (particulars); Flexport Atlas agrees",
+            "source_url": "https://atlas.flexport.com/vessel/imo:9932907/mmsi:636021471/name:msc-victoria",
+            "retrieved_at": "2026-12-21T07:45:00+01:00",
+            "confidence": "high"
+          },
+          "gross_tonnage": {
+            "value": 152165,
+            "source": "Shiptrail (particulars)",
+            "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+            "retrieved_at": "2026-12-21T07:45:00+01:00",
+            "confidence": "medium"
+          },
+          "deadweight_t": {
+            "value": 139137,
+            "source": "Shiptrail (particulars)",
+            "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+            "retrieved_at": "2026-12-21T07:45:00+01:00",
+            "confidence": "low",
+            "note": "Other sites quote 137,067 to 162,524 t; sources disagree."
+          },
+          "teu": {
+            "value": 15934,
+            "source": "Flexport Atlas",
+            "source_url": "https://atlas.flexport.com/vessel/imo:9932907/mmsi:636021471/name:msc-victoria",
+            "retrieved_at": "2026-12-21T07:45:00+01:00",
+            "confidence": "medium"
           }
         },
         "photo": null,
         "facts": [],
         "research": {
-          "status": "auto",
-          "researched_at": null,
-          "missing": [],
-          "notes": "Created automatically from AIS data; awaiting research."
+          "status": "partial",
+          "researched_at": "2026-12-21T07:45:00+01:00",
+          "missing": [
+            "photo",
+            "builder",
+            "operator",
+            "owner",
+            "class"
+          ],
+          "notes": "No Commons photo found by IMO or name. Builder not given by any reachable source."
         }
       }
     },
@@ -1341,8 +1381,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-21T07:30:00+01:00",
-      "last_attempt_at": "2026-12-21T07:30:00+01:00",
+      "fetched_at": "2026-12-21T07:45:00+01:00",
+      "last_attempt_at": "2026-12-21T07:45:00+01:00",
       "error": null,
       "summary": "44 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 30
@@ -1351,8 +1391,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-21T07:30:00+01:00",
-      "last_attempt_at": "2026-12-21T07:30:00+01:00",
+      "fetched_at": "2026-12-21T07:45:00+01:00",
+      "last_attempt_at": "2026-12-21T07:45:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1363,8 +1403,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-21T07:30:00+01:00",
-      "last_attempt_at": "2026-12-21T07:30:00+01:00",
+      "fetched_at": "2026-12-21T07:45:00+01:00",
+      "last_attempt_at": "2026-12-21T07:45:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1448,24 +1488,8 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [
-    {
-      "name": "MSC VICTORIA",
-      "imo": "9932907",
-      "priority": "next_arrival"
-    }
-  ],
-  "research_needed": [
-    {
-      "name": "MSC VICTORIA",
-      "imo": "9932907",
-      "call_id": "MSC VICTORIA|QX649E",
-      "priority": "next_arrival",
-      "reasons": [
-        "profile holds only automatic AIS data"
-      ]
-    }
-  ],
-  "next_check_at": "2026-12-21T08:30:00+01:00",
+  "research_pending": [],
+  "research_needed": [],
+  "next_check_at": "2026-12-21T08:45:00+01:00",
   "stale_grace_minutes": 100
 }
