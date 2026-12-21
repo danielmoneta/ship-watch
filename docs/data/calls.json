@@ -698,24 +698,24 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T02:00:01+01:00",
+        "checked_at": "2026-12-21T02:15:00+01:00",
         "found": false
       },
       "imo": "9647344",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-        "fetched_at": "2026-12-21T01:15:01+01:00",
+        "fetched_at": "2026-12-21T02:15:00+01:00",
         "mmsi": "671591100",
         "imo": "9647344",
         "name": "OCEAN LEADER",
-        "last_heard": "2026-12-21T00:12:38.000Z",
+        "last_heard": "2026-12-21T01:12:36.000Z",
         "position": {
-          "lat": 45.25982,
-          "lon": 14.44097,
-          "at": "2026-12-21T00:12:38.000Z",
+          "lat": 45.25988,
+          "lon": 14.44104,
+          "at": "2026-12-21T01:12:36.000Z",
           "status": "At anchor",
-          "speed_kn": 0
+          "speed_kn": 0.1
         },
         "quay_distance_km": 6.77,
         "at_quay": false,
@@ -805,26 +805,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T02:00:01+01:00",
+        "checked_at": "2026-12-21T02:15:00+01:00",
         "found": false
       },
       "imo": "9226516",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/215421000-cinzia-a",
-        "fetched_at": "2026-12-21T01:15:01+01:00",
+        "fetched_at": "2026-12-21T02:15:00+01:00",
         "mmsi": "215421000",
         "imo": "9226516",
         "name": "CINZIA A",
-        "last_heard": "2026-12-21T00:12:36.000Z",
+        "last_heard": "2026-12-21T01:06:34.000Z",
         "position": {
-          "lat": 45.31983,
-          "lon": 14.4531,
-          "at": "2026-12-21T00:12:36.000Z",
+          "lat": 45.31979,
+          "lon": 14.45331,
+          "at": "2026-12-21T01:06:34.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
-        "quay_distance_km": 0.11,
+        "quay_distance_km": 0.1,
         "at_quay": true,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -919,25 +919,25 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T02:00:01+01:00",
+        "checked_at": "2026-12-21T02:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/229592000-cma-cgm-osiris",
-        "fetched_at": "2026-12-21T01:15:01+01:00",
+        "fetched_at": "2026-12-21T02:15:00+01:00",
         "mmsi": "229592000",
         "imo": "9882504",
         "name": "CMA CGM OSIRIS",
-        "last_heard": "2026-12-21T00:13:57.000Z",
+        "last_heard": "2026-12-21T01:09:55.000Z",
         "position": {
-          "lat": 45.29484,
-          "lon": 14.3438,
-          "at": "2026-12-21T00:13:57.000Z",
+          "lat": 45.29495,
+          "lon": 14.34397,
+          "at": "2026-12-21T01:09:55.000Z",
           "status": "At anchor",
           "speed_kn": 0
         },
-        "quay_distance_km": 9.1,
+        "quay_distance_km": 9.08,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -1005,7 +1005,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/sc-medford-636020667",
-        "checked_at": "2026-12-21T02:00:01+01:00",
+        "checked_at": "2026-12-21T02:15:00+01:00",
         "found": true,
         "mmsi": "636020667",
         "distance_km": 3.9,
@@ -1022,19 +1022,19 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-21T01:15:01+01:00",
+        "fetched_at": "2026-12-21T02:15:00+01:00",
         "mmsi": "636020667",
         "imo": "9275103",
         "name": "SC MEDFORD",
-        "last_heard": "2026-12-21T00:14:13.000Z",
+        "last_heard": "2026-12-21T01:14:15.000Z",
         "position": {
-          "lat": 45.28183,
-          "lon": 14.40075,
-          "at": "2026-12-21T00:14:13.000Z",
+          "lat": 45.28153,
+          "lon": 14.40067,
+          "at": "2026-12-21T01:14:15.000Z",
           "status": "At anchor",
-          "speed_kn": 0.1
+          "speed_kn": 0
         },
-        "quay_distance_km": 5.97,
+        "quay_distance_km": 6,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
