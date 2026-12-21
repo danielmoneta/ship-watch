@@ -698,7 +698,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T01:15:01+01:00",
+        "checked_at": "2026-12-21T01:45:00+01:00",
         "found": false
       },
       "imo": "9647344",
@@ -805,7 +805,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T01:15:01+01:00",
+        "checked_at": "2026-12-21T01:45:00+01:00",
         "found": false
       },
       "imo": "9226516",
@@ -919,7 +919,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T01:15:01+01:00",
+        "checked_at": "2026-12-21T01:45:00+01:00",
         "found": false
       },
       "trail": {
@@ -1005,7 +1005,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/sc-medford-636020667",
-        "checked_at": "2026-12-21T01:15:01+01:00",
+        "checked_at": "2026-12-21T01:45:00+01:00",
         "found": true,
         "mmsi": "636020667",
         "distance_km": 3.9,
