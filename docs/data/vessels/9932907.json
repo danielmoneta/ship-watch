@@ -31,14 +31,56 @@
       "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
       "retrieved_at": "2026-12-21T07:30:00+01:00",
       "confidence": "medium"
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+      "retrieved_at": "2026-12-21T07:45:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2023,
+      "source": "Shiptrail (particulars); Flexport Atlas agrees",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9932907/mmsi:636021471/name:msc-victoria",
+      "retrieved_at": "2026-12-21T07:45:00+01:00",
+      "confidence": "high"
+    },
+    "gross_tonnage": {
+      "value": 152165,
+      "source": "Shiptrail (particulars)",
+      "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+      "retrieved_at": "2026-12-21T07:45:00+01:00",
+      "confidence": "medium"
+    },
+    "deadweight_t": {
+      "value": 139137,
+      "source": "Shiptrail (particulars)",
+      "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+      "retrieved_at": "2026-12-21T07:45:00+01:00",
+      "confidence": "low",
+      "note": "Other sites quote 137,067 to 162,524 t; sources disagree."
+    },
+    "teu": {
+      "value": 15934,
+      "source": "Flexport Atlas",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9932907/mmsi:636021471/name:msc-victoria",
+      "retrieved_at": "2026-12-21T07:45:00+01:00",
+      "confidence": "medium"
     }
   },
   "photo": null,
   "facts": [],
   "research": {
-    "status": "auto",
-    "researched_at": null,
-    "missing": [],
-    "notes": "Created automatically from AIS data; awaiting research."
+    "status": "partial",
+    "researched_at": "2026-12-21T07:45:00+01:00",
+    "missing": [
+      "photo",
+      "builder",
+      "operator",
+      "owner",
+      "class"
+    ],
+    "notes": "No Commons photo found by IMO or name. Builder not given by any reachable source."
   }
 }
