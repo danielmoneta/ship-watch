@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-13T16:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "MSC SALERNO"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-13T17:00:01+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5648,6 +5637,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-22T23:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [
+        "SC MEDFORD",
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7095,6 +7096,14 @@
       "name": "SC MEDFORD",
       "at": "2026-12-22T22:10:00+01:00",
       "observed": "2026-12-22T22:00:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "SC MEDFORD|155W",
+      "name": "SC MEDFORD",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-22T23:00:00+01:00"
     }
   ]
 }
