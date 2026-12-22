@@ -1,0 +1,82 @@
+{
+  "imo": "9932050",
+  "name": "MSC MONICA CRISTINA",
+  "aliases": [],
+  "mmsi": "636022448",
+  "fields": {
+    "flag": {
+      "value": "Liberia",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail and VesselFinder agree"
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9932050",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2023,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9932050",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "medium",
+      "note": "Shipfix also lists 2023"
+    },
+    "length_m": {
+      "value": 366,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "high",
+      "note": "AIS 366 m; VesselFinder agrees"
+    },
+    "beam_m": {
+      "value": 51,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 150783,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail and VesselFinder agree"
+    },
+    "callsign": {
+      "value": "5LIV7",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "high"
+    },
+    "teu": {
+      "value": 15264,
+      "source": "Mundo Marítimo",
+      "source_url": "https://www.mundomaritimo.cl/noticias/msc-recibe-el-claude-girardet-y-el-monica-cristina-dos-nuevos-buques-de-24116-y-15264-teus",
+      "retrieved_at": "2026-12-22T22:10:00+01:00",
+      "confidence": "low",
+      "note": "Single news report of delivery"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-22T22:10:00+01:00",
+    "missing": [
+      "photo",
+      "builder",
+      "operator",
+      "deadweight_t"
+    ],
+    "notes": "IMO 9932050 confirmed by Shiptrail (name, MMSI 636022448, call sign 5LIV7), VesselFinder, Tradlinx, Shipfix. No Commons photo. Deadweight sources disagree (135,574 vs 159,528 t), omitted."
+  }
+}
