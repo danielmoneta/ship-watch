@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-13T04:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-13T04:30:00+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5613,6 +5604,17 @@
     },
     {
       "at": "2026-12-22T01:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 10,
+      "berth": [
+        "CMA CGM OSIRIS"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-22T01:30:01+01:00",
       "terminal_ok": true,
       "rows": 10,
       "berth": [
