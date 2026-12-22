@@ -13,7 +13,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -122,7 +122,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -224,7 +224,7 @@
       "atd": "2026-12-17T04:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -311,7 +311,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -421,7 +421,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -534,27 +534,27 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T07:15:00+01:00",
+        "checked_at": "2026-12-22T08:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/229592000-cma-cgm-osiris",
-        "fetched_at": "2026-12-22T07:15:00+01:00",
+        "fetched_at": "2026-12-22T08:15:00+01:00",
         "mmsi": "229592000",
         "imo": "9882504",
         "name": "CMA CGM OSIRIS",
-        "last_heard": "2026-12-22T06:03:53.000Z",
+        "last_heard": "2026-12-22T07:09:50.000Z",
         "position": {
           "lat": 45.31925,
-          "lon": 14.45551,
-          "at": "2026-12-22T06:03:53.000Z",
+          "lon": 14.45548,
+          "at": "2026-12-22T07:09:50.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -627,7 +627,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -734,31 +734,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T07:15:00+01:00",
+        "checked_at": "2026-12-22T08:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-22T07:15:00+01:00",
+        "fetched_at": "2026-12-22T08:15:00+01:00",
         "mmsi": "636020667",
         "imo": "9275103",
         "name": "SC MEDFORD",
-        "last_heard": "2026-12-22T06:11:14.000Z",
+        "last_heard": "2026-12-22T07:11:20.000Z",
         "position": {
-          "lat": 45.28002,
-          "lon": 14.40155,
-          "at": "2026-12-22T06:11:14.000Z",
+          "lat": 45.28029,
+          "lon": 14.40126,
+          "at": "2026-12-22T07:11:20.000Z",
           "status": "At anchor",
-          "speed_kn": 0.1
+          "speed_kn": 0
         },
-        "quay_distance_km": 6.08,
+        "quay_distance_km": 6.07,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -843,31 +843,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T07:15:00+01:00",
+        "checked_at": "2026-12-22T08:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-        "fetched_at": "2026-12-22T07:15:00+01:00",
+        "fetched_at": "2026-12-22T08:15:00+01:00",
         "mmsi": "636021471",
         "imo": "9932907",
         "name": "MSC VICTORIA",
-        "last_heard": "2026-12-22T06:11:31.000Z",
+        "last_heard": "2026-12-22T07:11:26.000Z",
         "position": {
-          "lat": 45.28129,
-          "lon": 14.42182,
-          "at": "2026-12-22T06:11:31.000Z",
+          "lat": 45.28006,
+          "lon": 14.42222,
+          "at": "2026-12-22T07:11:26.000Z",
           "status": "At anchor",
           "speed_kn": 0
         },
-        "quay_distance_km": 5.01,
+        "quay_distance_km": 5.11,
         "at_quay": false,
         "destination_raw": "SIKOP>HRRJK",
         "bound_for": {
@@ -951,7 +951,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-22T07:15:00+01:00",
+      "last_seen": "2026-12-22T08:15:00+01:00",
       "listed": true
     },
     "MSC ANTWERP III|AH648A": {
