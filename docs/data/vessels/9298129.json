@@ -45,6 +45,29 @@
       "source_url": "https://shiptrail.io/vessel/256387000-ganda",
       "retrieved_at": "2026-11-20T05:32:00+01:00",
       "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 1850,
+      "source": "VesselFinder; Ship Spotter Steve (via web search summaries)",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9298129",
+      "retrieved_at": "2026-12-22T14:20:00+01:00",
+      "confidence": "high"
+    },
+    "builder": {
+      "value": "Aykin Shipyard, Tuzla (Türkiye)",
+      "source": "Ship Spotter Steve (via web search summary)",
+      "source_url": "https://www.shipspottersteve.com/blog/ganda",
+      "retrieved_at": "2026-12-22T14:20:00+01:00",
+      "confidence": "medium",
+      "note": "Single source; yard number 10 agrees with Shiptrail yard number 010."
+    },
+    "owner": {
+      "value": "GANDA BV",
+      "source": "MagicPort (via web search summary)",
+      "source_url": "https://magicport.ai/vessels/general-cargo/ganda-mmsi-256387000",
+      "retrieved_at": "2026-12-22T14:20:00+01:00",
+      "confidence": "low",
+      "note": "Single aggregator source; manager reported as Trim Ship Management BV."
     }
   },
   "photo": {
@@ -63,10 +86,10 @@
   "facts": [],
   "research": {
     "status": "partial",
-    "researched_at": "2026-11-20T05:32:00+01:00",
+    "researched_at": "2026-12-22T14:20:00+01:00",
     "missing": [
       "teu"
     ],
-    "notes": "GANDA is a general cargo ship (80 m), not a container ship, so TEU does not apply. Shiptrail particulars gave type and year built only; no builder, tonnage or operator found. Voyage researched 24 Nov 2026 (previous port Derince via VesselFinder)."
+    "notes": "GANDA is a general cargo ship (80 m), not a container ship, so TEU does not apply. Deadweight sources disagree (2,637 vs 2,750 t) so it is omitted. Gross tonnage, builder and owner added 22 Dec 2026."
   }
 }
