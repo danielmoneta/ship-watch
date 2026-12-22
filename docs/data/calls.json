@@ -13,7 +13,7 @@
       "atd": "2026-12-13T02:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -122,7 +122,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -224,7 +224,7 @@
       "atd": "2026-12-17T04:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -311,7 +311,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -421,7 +421,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -534,13 +534,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T14:15:00+01:00",
+        "checked_at": "2026-12-22T14:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -627,7 +627,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -734,13 +734,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-        "checked_at": "2026-12-22T14:15:00+01:00",
+        "checked_at": "2026-12-22T14:30:00+01:00",
         "found": true,
         "mmsi": "256387000",
         "distance_km": null,
@@ -841,13 +841,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T14:15:00+01:00",
+        "checked_at": "2026-12-22T14:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -950,13 +950,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T14:15:00+01:00",
+        "checked_at": "2026-12-22T14:30:00+01:00",
         "found": false
       },
       "trail": {
@@ -1058,7 +1058,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true
     },
     "MELCHIOR SCHULTE|BMS150E19": {
@@ -1074,7 +1074,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true
     },
     "MSC GRETA III|AH650A": {
@@ -1090,7 +1090,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1106,7 +1106,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-22T14:15:00+01:00",
+      "last_seen": "2026-12-22T14:30:00+01:00",
       "listed": true
     },
     "MSC ANTWERP III|AH648A": {
