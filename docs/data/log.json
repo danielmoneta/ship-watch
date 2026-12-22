@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-13T14:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "MSC SALERNO"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-13T14:30:00+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5644,6 +5633,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-22T19:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 14,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7069,6 +7069,13 @@
       "name": "GANDA",
       "at": "2026-12-22T06:30:00+01:00",
       "observed": "2026-12-22T14:15:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "CMA CGM OSIRIS|PHX070E19",
+      "name": "CMA CGM OSIRIS",
+      "at": "2026-12-22T20:30:00+01:00",
+      "observed": "2026-12-22T19:45:00+01:00"
     }
   ]
 }
