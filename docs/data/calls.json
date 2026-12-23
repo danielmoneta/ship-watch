@@ -13,7 +13,7 @@
       "atd": "2026-12-14T09:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -115,7 +115,7 @@
       "atd": "2026-12-17T04:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -202,7 +202,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -312,7 +312,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -425,7 +425,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -518,7 +518,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -625,13 +625,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-        "checked_at": "2026-12-23T14:15:01+01:00",
+        "checked_at": "2026-12-23T14:30:01+01:00",
         "found": true,
         "mmsi": "256387000",
         "distance_km": null,
@@ -643,7 +643,7 @@
         },
         "destination_kind": "ais_destination",
         "berth_consistent": false,
-        "last_report": "2026-12-23T13:06:00.000Z",
+        "last_report": "2026-12-23T13:28:00.000Z",
         "nearest_port_label": null,
         "imo": "9298129"
       },
@@ -732,7 +732,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -841,13 +841,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T14:15:01+01:00",
+        "checked_at": "2026-12-23T14:30:01+01:00",
         "found": false
       },
       "trail": {
@@ -949,12 +949,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T14:15:01+01:00",
+        "checked_at": "2026-12-23T14:30:01+01:00",
         "found": false
       },
       "imo": "9932050",
@@ -1038,13 +1038,97 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T14:15:01+01:00",
+        "checked_at": "2026-12-23T14:30:01+01:00",
         "found": false
+      },
+      "imo": "9676723",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+        "fetched_at": "2026-12-23T14:30:01+01:00",
+        "mmsi": "565382000",
+        "imo": "9676723",
+        "name": "MELCHIOR SCHULTE",
+        "last_heard": "2026-12-23T13:27:52.000Z",
+        "position": {
+          "lat": 35.81824,
+          "lon": 14.54196,
+          "at": "2026-12-23T13:27:52.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 1056.57,
+        "at_quay": false,
+        "destination_raw": "MALTA",
+        "bound_for": {
+          "locode": "MTDIS",
+          "name": "Malta Freeport Distripark",
+          "country": "Malta"
+        },
+        "destination_eta": "2026-12-22T13:00:00.000Z",
+        "previous_port": null,
+        "recent_calls": [
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-22T21:03:29.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-22T19:35:20.000Z",
+            "departed_at": "2026-12-22T20:17:31.000Z"
+          },
+          {
+            "locode": "MTDMP",
+            "name": "Delimara",
+            "country": "Malta",
+            "arrived_at": "2026-12-22T16:01:30.000Z",
+            "departed_at": "2026-12-22T18:09:31.000Z"
+          },
+          {
+            "locode": "TRYAL",
+            "name": "Yalova",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-18T16:01:57.273Z",
+            "departed_at": "2026-12-18T20:11:06.000Z"
+          },
+          {
+            "locode": "TRAMR",
+            "name": "Ambarli",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-16T13:04:00.364Z",
+            "departed_at": "2026-12-16T22:20:10.242Z"
+          },
+          {
+            "locode": "TRAMR",
+            "name": "Ambarli",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-16T07:44:47.000Z",
+            "departed_at": "2026-12-16T12:10:39.250Z"
+          }
+        ],
+        "particulars": {
+          "built": "2015",
+          "grossTonnage": 27279,
+          "netTonnage": 10006,
+          "deadweight": 30337,
+          "service": "Freight Ship",
+          "registry": "Singapore",
+          "description": "container ship"
+        },
+        "still_in_port": {
+          "locode": "MTMLA",
+          "name": "Valletta"
+        }
       }
     },
     "MSC GRETA III|AH650A": {
@@ -1060,7 +1144,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1076,7 +1160,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-23T14:15:01+01:00",
+      "last_seen": "2026-12-23T14:30:01+01:00",
       "listed": true
     },
     "SC MEDFORD|154W": {
