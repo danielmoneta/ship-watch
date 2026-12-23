@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-14T03:00:01+01:00",
-      "terminal_ok": true,
-      "rows": 7,
-      "berth": [
-        "MSC SALERNO"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-14T03:30:00+01:00",
       "terminal_ok": true,
       "rows": 7,
@@ -5642,6 +5631,20 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-23T14:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "MSC VICTORIA",
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [
+        "MELCHIOR SCHULTE"
+      ],
+      "errors": []
     }
   ],
   "events": [
@@ -7112,6 +7115,13 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-23T13:15:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "at": "2026-12-23T14:20:00+01:00",
+      "observed": "2026-12-23T14:15:01+01:00"
     }
   ]
 }
