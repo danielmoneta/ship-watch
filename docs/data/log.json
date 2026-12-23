@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-13T22:00:01+01:00",
-      "terminal_ok": true,
-      "rows": 8,
-      "berth": [
-        "MSC SALERNO"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-13T22:30:00+01:00",
       "terminal_ok": true,
       "rows": 8,
@@ -5636,6 +5623,18 @@
     },
     {
       "at": "2026-12-23T06:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "SC MEDFORD",
+        "GANDA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-23T07:15:00+01:00",
       "terminal_ok": true,
       "rows": 13,
       "berth": [
