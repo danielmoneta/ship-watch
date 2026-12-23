@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T22:22:07+01:00",
+  "generated_at": "2026-12-23T23:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=13.12.2026&to=13.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-23T22:22:07+01:00",
-    "last_attempt_at": "2026-12-23T22:22:07+01:00",
+    "fetched_at": "2026-12-23T23:15:00+01:00",
+    "last_attempt_at": "2026-12-23T23:15:00+01:00",
     "rows": 13,
     "error": null
   },
@@ -30,21 +30,21 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-23T22:22:07+01:00",
+          "checked_at": "2026-12-23T23:15:00+01:00",
           "found": false
         },
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-          "fetched_at": "2026-12-23T22:15:00+01:00",
+          "fetched_at": "2026-12-23T23:15:00+01:00",
           "mmsi": "636021471",
           "imo": "9932907",
           "name": "MSC VICTORIA",
-          "last_heard": "2026-12-23T21:12:28.000Z",
+          "last_heard": "2026-12-23T22:12:25.000Z",
           "position": {
             "lat": 45.31935,
-            "lon": 14.45583,
-            "at": "2026-12-23T21:12:28.000Z",
+            "lon": 14.45582,
+            "at": "2026-12-23T22:12:25.000Z",
             "status": "Moored",
             "speed_kn": 0
           },
@@ -121,7 +121,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-            "retrieved_at": "2026-12-23T22:15:00+01:00",
+            "retrieved_at": "2026-12-23T23:15:00+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -233,7 +233,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-          "checked_at": "2026-12-23T22:22:07+01:00",
+          "checked_at": "2026-12-23T23:15:00+01:00",
           "found": true,
           "mmsi": "256387000",
           "distance_km": null,
@@ -245,14 +245,14 @@
           },
           "destination_kind": "ais_destination",
           "berth_consistent": false,
-          "last_report": "2026-12-23T20:43:00.000Z",
+          "last_report": "2026-12-23T22:01:00.000Z",
           "nearest_port_label": null,
           "imo": "9298129"
         },
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-          "fetched_at": "2026-12-23T22:15:00+01:00",
+          "fetched_at": "2026-12-23T23:15:00+01:00",
           "mmsi": "256387000",
           "imo": "9298129",
           "name": "GANDA",
@@ -323,7 +323,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-            "retrieved_at": "2026-12-23T22:15:00+01:00",
+            "retrieved_at": "2026-12-23T23:15:00+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -446,26 +446,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T22:22:07+01:00",
+        "checked_at": "2026-12-23T23:15:00+01:00",
         "found": false
       },
       "imo": "9932050",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-23T22:15:00+01:00",
+        "fetched_at": "2026-12-23T23:15:00+01:00",
         "mmsi": "636022448",
         "imo": "9932050",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-23T21:13:19.000Z",
+        "last_heard": "2026-12-23T22:13:21.000Z",
         "position": {
-          "lat": 33.12998,
-          "lon": 33.28002,
-          "at": "2026-12-23T21:13:19.000Z",
+          "lat": 33.1809,
+          "lon": 32.94657,
+          "at": "2026-12-23T22:13:21.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 17.1
+          "speed_kn": 17.3
         },
-        "quay_distance_km": 2104.18,
+        "quay_distance_km": 2078.47,
         "at_quay": false,
         "destination_raw": "RIJEKA",
         "bound_for": {
@@ -524,7 +524,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-          "retrieved_at": "2026-12-23T22:15:00+01:00",
+          "retrieved_at": "2026-12-23T23:15:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -627,22 +627,22 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T22:22:07+01:00",
+        "checked_at": "2026-12-23T23:15:00+01:00",
         "found": false
       },
       "imo": "9676723",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-        "fetched_at": "2026-12-23T22:22:07+01:00",
+        "fetched_at": "2026-12-23T23:15:00+01:00",
         "mmsi": "565382000",
         "imo": "9676723",
         "name": "MELCHIOR SCHULTE",
-        "last_heard": "2026-12-23T21:19:53.000Z",
+        "last_heard": "2026-12-23T22:10:53.000Z",
         "position": {
           "lat": 35.8182,
-          "lon": 14.54195,
-          "at": "2026-12-23T21:19:53.000Z",
+          "lon": 14.54194,
+          "at": "2026-12-23T22:10:53.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -1383,8 +1383,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-23T22:22:07+01:00",
-      "last_attempt_at": "2026-12-23T22:22:07+01:00",
+      "fetched_at": "2026-12-23T23:15:00+01:00",
+      "last_attempt_at": "2026-12-23T23:15:00+01:00",
       "error": null,
       "summary": "42 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 32
@@ -1393,8 +1393,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-23T22:22:07+01:00",
-      "last_attempt_at": "2026-12-23T22:22:07+01:00",
+      "fetched_at": "2026-12-23T23:15:00+01:00",
+      "last_attempt_at": "2026-12-23T23:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1405,8 +1405,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-23T22:22:07+01:00",
-      "last_attempt_at": "2026-12-23T22:22:07+01:00",
+      "fetched_at": "2026-12-23T23:15:00+01:00",
+      "last_attempt_at": "2026-12-23T23:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1491,6 +1491,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-23T23:22:07+01:00",
+  "next_check_at": "2026-12-24T00:15:00+01:00",
   "stale_grace_minutes": 100
 }
