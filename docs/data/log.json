@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-14T02:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 7,
-      "berth": [
-        "MSC SALERNO"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-14T03:00:01+01:00",
       "terminal_ok": true,
       "rows": 7,
@@ -5634,6 +5623,17 @@
     },
     {
       "at": "2026-12-23T13:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-23T13:45:01+01:00",
       "terminal_ok": true,
       "rows": 13,
       "berth": [
