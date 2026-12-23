@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-14T05:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 7,
-      "berth": [
-        "MSC SALERNO"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-14T06:00:00+01:00",
       "terminal_ok": true,
       "rows": 7,
@@ -5649,6 +5638,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-23T16:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "MSC VICTORIA",
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7126,6 +7127,14 @@
       "name": "MSC VICTORIA",
       "at": "2026-12-23T14:20:00+01:00",
       "observed": "2026-12-23T14:15:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-23T16:30:00+01:00"
     }
   ]
 }
