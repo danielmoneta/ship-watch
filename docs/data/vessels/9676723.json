@@ -1,0 +1,85 @@
+{
+  "imo": "9676723",
+  "name": "MELCHIOR SCHULTE",
+  "aliases": [],
+  "mmsi": "565382000",
+  "fields": {
+    "type": {
+      "value": "Container ship",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "medium"
+    },
+    "flag": {
+      "value": "Singapore",
+      "source": "Shiptrail (AIS and registry)",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "high"
+    },
+    "year_built": {
+      "value": 2015,
+      "source": "Shiptrail; Flexport Atlas (via web search)",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 190,
+      "source": "Shiptrail (AIS dimensions)",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "medium"
+    },
+    "teu": {
+      "value": 2345,
+      "source": "Flexport Atlas (via web search); Schulte Marine Concept series notice",
+      "source_url": "https://atlas.flexport.com/vessel/imo:9676723/mmsi:565382000/name:melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "low",
+      "note": "Single listing; one other source estimates about 2,400 TEU. 2,345 TEU is the stated series size."
+    },
+    "gross_tonnage": {
+      "value": 27279,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "high"
+    },
+    "deadweight_t": {
+      "value": 30337,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "medium",
+      "note": "Web search summary gave about 30,231 t; Shiptrail value kept."
+    },
+    "callsign": {
+      "value": "9V3053",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "medium"
+    },
+    "builder": {
+      "value": "Zhoushan Shipyard",
+      "source": "ship-photos.de (via web search)",
+      "source_url": "https://ship-photos.de/ship-photos/content/show2.php?id=9095",
+      "retrieved_at": "2026-12-23T14:20:00+01:00",
+      "confidence": "low",
+      "note": "Single source seen only through a search summary."
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-23T14:20:00+01:00",
+    "missing": [
+      "beam_m",
+      "photo"
+    ],
+    "notes": "IMO identified via Shiptrail name search plus VesselFinder, Flexport and Maritime Optima listings. Shiptrail AIS beam (22 m) conflicts with ~30 m elsewhere, so beam omitted. Wikimedia Commons was rate-limited and returned no photo."
+  }
+}
