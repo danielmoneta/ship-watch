@@ -13,7 +13,7 @@
       "atd": "2026-12-17T04:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-04T08:30:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -100,7 +100,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -210,7 +210,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -323,7 +323,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -416,7 +416,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -523,13 +523,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-        "checked_at": "2026-12-24T02:15:00+01:00",
+        "checked_at": "2026-12-24T03:15:00+01:00",
         "found": true,
         "mmsi": "256387000",
         "distance_km": null,
@@ -541,26 +541,26 @@
         },
         "destination_kind": "ais_destination",
         "berth_consistent": false,
-        "last_report": "2026-12-24T01:10:00.000Z",
+        "last_report": "2026-12-24T02:01:00.000Z",
         "nearest_port_label": null,
         "imo": "9298129"
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-        "fetched_at": "2026-12-24T02:15:00+01:00",
+        "fetched_at": "2026-12-24T03:15:00+01:00",
         "mmsi": "256387000",
         "imo": "9298129",
         "name": "GANDA",
-        "last_heard": "2026-12-24T01:06:44.000Z",
+        "last_heard": "2026-12-24T01:38:59.000Z",
         "position": {
-          "lat": 38.03141,
-          "lon": 20.35928,
-          "at": "2026-12-24T01:06:44.000Z",
+          "lat": 38.09604,
+          "lon": 20.31129,
+          "at": "2026-12-24T01:38:59.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 8.3
+          "speed_kn": 8.1
         },
-        "quay_distance_km": 946.65,
+        "quay_distance_km": 938.33,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -630,7 +630,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -739,31 +739,31 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-24T02:15:00+01:00",
+        "checked_at": "2026-12-24T03:15:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-        "fetched_at": "2026-12-24T02:15:00+01:00",
+        "fetched_at": "2026-12-24T03:15:00+01:00",
         "mmsi": "636021471",
         "imo": "9932907",
         "name": "MSC VICTORIA",
-        "last_heard": "2026-12-24T01:09:26.000Z",
+        "last_heard": "2026-12-24T02:12:30.000Z",
         "position": {
-          "lat": 45.31931,
-          "lon": 14.45577,
-          "at": "2026-12-24T01:09:26.000Z",
+          "lat": 45.31935,
+          "lon": 14.45575,
+          "at": "2026-12-24T02:12:30.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
-        "quay_distance_km": 0.13,
+        "quay_distance_km": 0.12,
         "at_quay": true,
         "destination_raw": "SIKOP>HRRJK",
         "bound_for": {
@@ -847,31 +847,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-24T02:15:00+01:00",
+        "checked_at": "2026-12-24T03:15:00+01:00",
         "found": false
       },
       "imo": "9932050",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-24T02:15:00+01:00",
+        "fetched_at": "2026-12-24T03:15:00+01:00",
         "mmsi": "636022448",
         "imo": "9932050",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-24T01:13:31.000Z",
+        "last_heard": "2026-12-24T02:12:49.000Z",
         "position": {
-          "lat": 33.31055,
-          "lon": 31.93389,
-          "at": "2026-12-24T01:13:31.000Z",
+          "lat": 33.36859,
+          "lon": 31.60295,
+          "at": "2026-12-24T02:12:49.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 16.8
+          "speed_kn": 17.3
         },
-        "quay_distance_km": 2003.09,
+        "quay_distance_km": 1977.43,
         "at_quay": false,
         "destination_raw": "RIJEKA",
         "bound_for": {
@@ -940,27 +940,27 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-24T02:15:00+01:00",
+        "checked_at": "2026-12-24T03:15:00+01:00",
         "found": false
       },
       "imo": "9676723",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-        "fetched_at": "2026-12-24T02:15:00+01:00",
+        "fetched_at": "2026-12-24T03:15:00+01:00",
         "mmsi": "565382000",
         "imo": "9676723",
         "name": "MELCHIOR SCHULTE",
-        "last_heard": "2026-12-24T01:11:13.000Z",
+        "last_heard": "2026-12-24T02:13:20.000Z",
         "position": {
-          "lat": 35.81821,
-          "lon": 14.54192,
-          "at": "2026-12-24T01:11:13.000Z",
+          "lat": 35.81818,
+          "lon": 14.54195,
+          "at": "2026-12-24T02:13:20.000Z",
           "status": "Moored",
           "speed_kn": 0
         },
@@ -1046,7 +1046,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true
     },
     "CMA CGM MONTE CRISTO|PHX090E19": {
@@ -1062,7 +1062,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-24T02:15:00+01:00",
+      "last_seen": "2026-12-24T03:15:00+01:00",
       "listed": true
     },
     "MSC SALERNO|QX648E": {
