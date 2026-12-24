@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-14T18:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-14T19:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5721,6 +5712,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-24T11:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7246,6 +7248,13 @@
       "from": "2026-12-28T06:30:00+01:00",
       "to": "2026-12-30T06:30:00+01:00",
       "observed": "2026-12-24T09:45:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "at": "2026-12-24T12:00:00+01:00",
+      "observed": "2026-12-24T11:15:00+01:00"
     }
   ]
 }

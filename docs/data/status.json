@@ -1,222 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T10:15:00+01:00",
+  "generated_at": "2026-12-24T11:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=14.12.2026&to=14.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-24T10:15:00+01:00",
-    "last_attempt_at": "2026-12-24T10:15:00+01:00",
+    "fetched_at": "2026-12-24T11:15:00+01:00",
+    "last_attempt_at": "2026-12-24T11:15:00+01:00",
     "rows": 12,
     "error": null
   },
   "berth": {
     "state": "occupied",
     "vessels": [
-      {
-        "call_id": "MSC VICTORIA|QX649E",
-        "name": "MSC VICTORIA",
-        "shipper": "MSC",
-        "voyage_in": "QX649E",
-        "voyage_out": "QX649E",
-        "status": "UNDER OPS",
-        "eta": "2026-12-23T14:30:00+01:00",
-        "etd": "2026-12-24T11:30:00+01:00",
-        "ata": "2026-12-23T15:00:00+01:00",
-        "atd": null,
-        "phase": "at_berth",
-        "imo": "9932907",
-        "ais": {
-          "source": "Wingo Marine",
-          "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-24T10:15:00+01:00",
-          "found": false
-        },
-        "trail": {
-          "source": "Shiptrail",
-          "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-          "fetched_at": "2026-12-24T10:15:00+01:00",
-          "mmsi": "636021471",
-          "imo": "9932907",
-          "name": "MSC VICTORIA",
-          "last_heard": "2026-12-24T09:12:29.000Z",
-          "position": {
-            "lat": 45.31935,
-            "lon": 14.45577,
-            "at": "2026-12-24T09:12:29.000Z",
-            "status": "Moored",
-            "speed_kn": 0
-          },
-          "quay_distance_km": 0.12,
-          "at_quay": true,
-          "destination_raw": "SIKOP>HRRJK",
-          "bound_for": {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia"
-          },
-          "destination_eta": "2026-12-21T12:00:00.000Z",
-          "previous_port": {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-20T00:17:20.000Z",
-            "departed_at": "2026-12-21T03:03:30.360Z",
-            "url": "https://shiptrail.io/port/sikop-koper"
-          },
-          "still_in_port": null,
-          "recent_calls": [
-            {
-              "locode": "HRKOS",
-              "name": "Kostrena",
-              "country": "Croatia",
-              "arrived_at": "2026-12-23T12:57:23.000Z",
-              "departed_at": null
-            },
-            {
-              "locode": "HRRJK",
-              "name": "Rijeka",
-              "country": "Croatia",
-              "arrived_at": "2026-12-21T15:41:23.000Z",
-              "departed_at": "2026-12-23T12:01:22.000Z"
-            },
-            {
-              "locode": "SIKOP",
-              "name": "Koper",
-              "country": "Slovenia",
-              "arrived_at": "2026-12-20T00:17:20.000Z",
-              "departed_at": "2026-12-21T03:03:30.360Z"
-            },
-            {
-              "locode": "SIKOP",
-              "name": "Koper",
-              "country": "Slovenia",
-              "arrived_at": "2026-12-19T01:54:28.857Z",
-              "departed_at": "2026-12-19T23:40:56.000Z"
-            },
-            {
-              "locode": "ITTRS",
-              "name": "Trieste",
-              "country": "Italy",
-              "arrived_at": "2026-12-16T04:42:44.828Z",
-              "departed_at": "2026-12-18T23:57:36.191Z"
-            },
-            {
-              "locode": "ILHFA",
-              "name": "Haifa",
-              "country": "Israel",
-              "arrived_at": "2026-12-10T18:55:32.000Z",
-              "departed_at": "2026-12-12T20:37:08.000Z"
-            }
-          ]
-        },
-        "voyage": {
-          "previous_port": {
-            "name": "Koper",
-            "locode": "SIKOP",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-20T01:17:20+01:00",
-            "departed_at": "2026-12-21T04:03:30+01:00",
-            "kind": "actual",
-            "source": "Shiptrail (AIS port-call history)",
-            "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-            "retrieved_at": "2026-12-24T10:15:00+01:00",
-            "auto": true,
-            "confidence": "medium"
-          }
-        },
-        "profile": {
-          "imo": "9932907",
-          "name": "MSC VICTORIA",
-          "aliases": [],
-          "mmsi": "636021471",
-          "fields": {
-            "flag": {
-              "value": "Liberia",
-              "source": "Wingo Marine (AIS)",
-              "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
-              "retrieved_at": "2026-12-21T07:30:00+01:00",
-              "confidence": "medium"
-            },
-            "length_m": {
-              "value": 364,
-              "source": "Wingo Marine (AIS broadcast dimensions)",
-              "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
-              "retrieved_at": "2026-12-21T07:30:00+01:00",
-              "confidence": "medium"
-            },
-            "beam_m": {
-              "value": 51,
-              "source": "Wingo Marine (AIS broadcast dimensions)",
-              "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
-              "retrieved_at": "2026-12-21T07:30:00+01:00",
-              "confidence": "medium"
-            },
-            "callsign": {
-              "value": "5LEB9",
-              "source": "Wingo Marine (AIS)",
-              "source_url": "https://wingo-marine.com/ship/msc-victoria-636021471",
-              "retrieved_at": "2026-12-21T07:30:00+01:00",
-              "confidence": "medium"
-            },
-            "type": {
-              "value": "Container ship",
-              "source": "Shiptrail",
-              "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-              "retrieved_at": "2026-12-21T07:45:00+01:00",
-              "confidence": "medium"
-            },
-            "year_built": {
-              "value": 2023,
-              "source": "Shiptrail (particulars); Flexport Atlas agrees",
-              "source_url": "https://atlas.flexport.com/vessel/imo:9932907/mmsi:636021471/name:msc-victoria",
-              "retrieved_at": "2026-12-21T07:45:00+01:00",
-              "confidence": "high"
-            },
-            "gross_tonnage": {
-              "value": 152165,
-              "source": "Shiptrail (particulars)",
-              "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-              "retrieved_at": "2026-12-21T07:45:00+01:00",
-              "confidence": "medium"
-            },
-            "deadweight_t": {
-              "value": 139137,
-              "source": "Shiptrail (particulars)",
-              "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
-              "retrieved_at": "2026-12-21T07:45:00+01:00",
-              "confidence": "low",
-              "note": "Other sites quote 137,067 to 162,524 t; sources disagree."
-            },
-            "teu": {
-              "value": 15934,
-              "source": "Flexport Atlas",
-              "source_url": "https://atlas.flexport.com/vessel/imo:9932907/mmsi:636021471/name:msc-victoria",
-              "retrieved_at": "2026-12-21T07:45:00+01:00",
-              "confidence": "medium"
-            }
-          },
-          "photo": null,
-          "facts": [],
-          "research": {
-            "status": "partial",
-            "researched_at": "2026-12-21T07:45:00+01:00",
-            "missing": [
-              "photo",
-              "builder",
-              "operator",
-              "owner",
-              "class"
-            ],
-            "notes": "No Commons photo found by IMO or name. Builder not given by any reachable source."
-          }
-        },
-        "corroboration": {
-          "level": "ais_consistent",
-          "note": "AIS position 120 m from the Brajdica quay, Moored (Shiptrail)."
-        }
-      },
       {
         "call_id": "GANDA|18",
         "name": "GANDA",
@@ -233,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-          "checked_at": "2026-12-24T10:15:00+01:00",
+          "checked_at": "2026-12-24T11:15:00+01:00",
           "found": true,
           "mmsi": "256387000",
           "distance_km": null,
@@ -245,14 +42,14 @@
           },
           "destination_kind": "ais_destination",
           "berth_consistent": false,
-          "last_report": "2026-12-24T08:18:00.000Z",
+          "last_report": "2026-12-24T09:24:00.000Z",
           "nearest_port_label": null,
           "imo": "9298129"
         },
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-          "fetched_at": "2026-12-24T10:15:00+01:00",
+          "fetched_at": "2026-12-24T11:15:00+01:00",
           "mmsi": "256387000",
           "imo": "9298129",
           "name": "GANDA",
@@ -323,7 +120,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-            "retrieved_at": "2026-12-24T10:15:00+01:00",
+            "retrieved_at": "2026-12-24T11:15:00+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -446,26 +243,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-24T10:15:00+01:00",
+        "checked_at": "2026-12-24T11:15:00+01:00",
         "found": false
       },
       "imo": "9676723",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-        "fetched_at": "2026-12-24T10:15:00+01:00",
+        "fetched_at": "2026-12-24T11:15:00+01:00",
         "mmsi": "565382000",
         "imo": "9676723",
         "name": "MELCHIOR SCHULTE",
-        "last_heard": "2026-12-24T09:09:48.000Z",
+        "last_heard": "2026-12-24T10:08:24.000Z",
         "position": {
-          "lat": 35.81824,
-          "lon": 14.54191,
-          "at": "2026-12-24T09:09:48.000Z",
-          "status": "Moored",
-          "speed_kn": 0
+          "lat": 35.82184,
+          "lon": 14.54816,
+          "at": "2026-12-24T10:08:24.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 7.8
         },
-        "quay_distance_km": 1056.57,
+        "quay_distance_km": 1056.18,
         "at_quay": false,
         "destination_raw": "MALTA",
         "bound_for": {
@@ -474,18 +271,22 @@
           "country": "Malta"
         },
         "destination_eta": "2026-12-22T13:00:00.000Z",
-        "previous_port": null,
-        "still_in_port": {
+        "previous_port": {
           "locode": "MTMLA",
-          "name": "Valletta"
+          "name": "Valletta",
+          "country": "Malta",
+          "arrived_at": "2026-12-22T21:03:29.000Z",
+          "departed_at": "2026-12-24T09:53:34.000Z",
+          "url": "https://shiptrail.io/port/mtmla-valletta"
         },
+        "still_in_port": null,
         "recent_calls": [
           {
             "locode": "MTMLA",
             "name": "Valletta",
             "country": "Malta",
             "arrived_at": "2026-12-22T21:03:29.000Z",
-            "departed_at": null
+            "departed_at": "2026-12-24T09:53:34.000Z"
           },
           {
             "locode": "MTMLA",
@@ -523,6 +324,21 @@
             "departed_at": "2026-12-16T12:10:39.250Z"
           }
         ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Valletta",
+          "locode": "MTMLA",
+          "country": "Malta",
+          "arrived_at": "2026-12-22T22:03:29+01:00",
+          "departed_at": "2026-12-24T10:53:34+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+          "retrieved_at": "2026-12-24T11:15:00+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
       },
       "profile": {
         "imo": "9676723",
@@ -625,26 +441,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-24T10:15:00+01:00",
+        "checked_at": "2026-12-24T11:15:00+01:00",
         "found": false
       },
       "imo": "9932050",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-24T10:15:00+01:00",
+        "fetched_at": "2026-12-24T11:15:00+01:00",
         "mmsi": "636022448",
         "imo": "9932050",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-24T09:11:17.000Z",
+        "last_heard": "2026-12-24T10:12:56.000Z",
         "position": {
-          "lat": 33.70833,
-          "lon": 29.31421,
-          "at": "2026-12-24T09:11:17.000Z",
+          "lat": 33.75421,
+          "lon": 28.98071,
+          "at": "2026-12-24T10:12:56.000Z",
           "status": "Under way under engine power",
           "speed_kn": 16.4
         },
-        "quay_distance_km": 1808.68,
+        "quay_distance_km": 1785,
         "at_quay": false,
         "destination_raw": "RIJEKA",
         "bound_for": {
@@ -703,7 +519,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-          "retrieved_at": "2026-12-24T10:15:00+01:00",
+          "retrieved_at": "2026-12-24T11:15:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -821,6 +637,120 @@
     }
   ],
   "recent_departures": [
+    {
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "shipper": "MSC",
+      "voyage_in": "QX649E",
+      "voyage_out": "QX649E",
+      "status": "COMPLETE",
+      "eta": "2026-12-23T14:30:00+01:00",
+      "etd": "2026-12-24T11:30:00+01:00",
+      "ata": "2026-12-23T15:00:00+01:00",
+      "atd": "2026-12-24T12:00:00+01:00",
+      "phase": "departed",
+      "imo": "9932907",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-24T10:15:00+01:00",
+        "found": false
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+        "fetched_at": "2026-12-24T10:15:00+01:00",
+        "mmsi": "636021471",
+        "imo": "9932907",
+        "name": "MSC VICTORIA",
+        "last_heard": "2026-12-24T09:12:29.000Z",
+        "position": {
+          "lat": 45.31935,
+          "lon": 14.45577,
+          "at": "2026-12-24T09:12:29.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 0.12,
+        "at_quay": true,
+        "destination_raw": "SIKOP>HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-21T12:00:00.000Z",
+        "previous_port": {
+          "locode": "SIKOP",
+          "name": "Koper",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-20T00:17:20.000Z",
+          "departed_at": "2026-12-21T03:03:30.360Z",
+          "url": "https://shiptrail.io/port/sikop-koper"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-23T12:57:23.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia",
+            "arrived_at": "2026-12-21T15:41:23.000Z",
+            "departed_at": "2026-12-23T12:01:22.000Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-20T00:17:20.000Z",
+            "departed_at": "2026-12-21T03:03:30.360Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-19T01:54:28.857Z",
+            "departed_at": "2026-12-19T23:40:56.000Z"
+          },
+          {
+            "locode": "ITTRS",
+            "name": "Trieste",
+            "country": "Italy",
+            "arrived_at": "2026-12-16T04:42:44.828Z",
+            "departed_at": "2026-12-18T23:57:36.191Z"
+          },
+          {
+            "locode": "ILHFA",
+            "name": "Haifa",
+            "country": "Israel",
+            "arrived_at": "2026-12-10T18:55:32.000Z",
+            "departed_at": "2026-12-12T20:37:08.000Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Koper",
+          "locode": "SIKOP",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-20T01:17:20+01:00",
+          "departed_at": "2026-12-21T04:03:30+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/636021471-msc-victoria",
+          "retrieved_at": "2026-12-24T10:15:00+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": null
+    },
     {
       "call_id": "SC MEDFORD|155W",
       "name": "SC MEDFORD",
@@ -1262,120 +1192,6 @@
         }
       },
       "profile": null
-    },
-    {
-      "call_id": "MSC CAITLIN II|AH649A",
-      "name": "MSC CAITLIN II",
-      "shipper": "MSC",
-      "voyage_in": "AH649A",
-      "voyage_out": "AH649A",
-      "status": "DEPARTED",
-      "eta": "2026-12-18T06:30:00+01:00",
-      "etd": "2026-12-19T10:30:00+01:00",
-      "ata": "2026-12-18T05:30:00+01:00",
-      "atd": "2026-12-19T18:30:00+01:00",
-      "phase": "departed",
-      "imo": "9169043",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-19T18:15:00+01:00",
-        "found": false
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-19T18:15:00+01:00",
-        "mmsi": "636018323",
-        "imo": "9169043",
-        "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-19T17:09:17.000Z",
-        "position": {
-          "lat": 45.31973,
-          "lon": 14.45366,
-          "at": "2026-12-19T17:09:17.000Z",
-          "status": "Moored",
-          "speed_kn": 0
-        },
-        "quay_distance_km": 0.07,
-        "at_quay": true,
-        "destination_raw": "SIKOP > HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-18T04:00:00.000Z",
-        "previous_port": {
-          "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-16T20:45:27.000Z",
-          "departed_at": "2026-12-17T13:31:12.000Z",
-          "url": "https://shiptrail.io/port/sikop-koper"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-18T04:51:26.000Z",
-            "departed_at": null
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-16T20:45:27.000Z",
-            "departed_at": "2026-12-17T13:31:12.000Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-15T07:47:15.000Z",
-            "departed_at": "2026-12-16T20:09:27.000Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-11T21:44:58.000Z",
-            "departed_at": "2026-12-12T10:29:13.000Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-11T20:45:18.000Z",
-            "departed_at": "2026-12-11T21:01:18.000Z"
-          },
-          {
-            "locode": "MTDIS",
-            "name": "Malta Freeport Distripark",
-            "country": "Malta",
-            "arrived_at": "2026-12-11T13:43:07.000Z",
-            "departed_at": "2026-12-11T17:30:57.000Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Koper",
-          "locode": "SIKOP",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-16T21:45:27+01:00",
-          "departed_at": "2026-12-17T14:31:12+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-          "retrieved_at": "2026-12-19T18:15:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": null
     }
   ],
   "ais": {
@@ -1383,8 +1199,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-24T10:15:00+01:00",
-      "last_attempt_at": "2026-12-24T10:15:00+01:00",
+      "fetched_at": "2026-12-24T11:15:00+01:00",
+      "last_attempt_at": "2026-12-24T11:15:00+01:00",
       "error": null,
       "summary": "47 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 26
@@ -1393,8 +1209,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-24T10:15:00+01:00",
-      "last_attempt_at": "2026-12-24T10:15:00+01:00",
+      "fetched_at": "2026-12-24T11:15:00+01:00",
+      "last_attempt_at": "2026-12-24T11:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1405,21 +1221,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-24T10:15:00+01:00",
-      "last_attempt_at": "2026-12-24T10:15:00+01:00",
+      "fetched_at": "2026-12-24T11:15:00+01:00",
+      "last_attempt_at": "2026-12-24T11:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "status_changed",
-      "call_id": "SC MEDFORD|155W",
-      "name": "SC MEDFORD",
-      "from": "ARRIVED",
-      "to": "UNDER OPS",
-      "observed": "2026-12-22T23:00:00+01:00"
-    },
     {
       "type": "departed",
       "call_id": "SC MEDFORD|155W",
@@ -1489,11 +1297,18 @@
       "from": "2026-12-28T06:30:00+01:00",
       "to": "2026-12-30T06:30:00+01:00",
       "observed": "2026-12-24T09:45:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "at": "2026-12-24T12:00:00+01:00",
+      "observed": "2026-12-24T11:15:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-24T11:15:00+01:00",
+  "next_check_at": "2026-12-24T12:15:00+01:00",
   "stale_grace_minutes": 100
 }
