@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-14T17:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-14T18:00:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5715,6 +5706,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-24T09:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "MSC VICTORIA",
+        "GANDA"
+      ],
+      "events": 5,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7200,6 +7203,46 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-23T16:30:00+01:00"
+    },
+    {
+      "type": "etd_changed",
+      "call_id": "MSC VICTORIA|QX649E",
+      "name": "MSC VICTORIA",
+      "from": "2026-12-24T14:30:00+01:00",
+      "to": "2026-12-24T11:30:00+01:00",
+      "observed": "2026-12-24T09:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MELCHIOR SCHULTE|BMS150E19",
+      "name": "MELCHIOR SCHULTE",
+      "from": "2026-12-27T14:30:00+01:00",
+      "to": "2026-12-26T14:30:00+01:00",
+      "observed": "2026-12-24T09:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC MONICA CRISTINA|QX650E",
+      "name": "MSC MONICA CRISTINA",
+      "from": "2026-12-26T14:30:00+01:00",
+      "to": "2026-12-27T06:30:00+01:00",
+      "observed": "2026-12-24T09:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "from": "2026-12-29T06:30:00+01:00",
+      "to": "2026-12-29T14:30:00+01:00",
+      "observed": "2026-12-24T09:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "from": "2026-12-28T06:30:00+01:00",
+      "to": "2026-12-30T06:30:00+01:00",
+      "observed": "2026-12-24T09:45:00+01:00"
     }
   ]
 }
