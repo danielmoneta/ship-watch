@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-15T07:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-15T08:00:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5779,6 +5770,17 @@
     },
     {
       "at": "2026-12-25T12:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-25T13:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
       "berth": [
