@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-15T14:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-15T14:15:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5809,6 +5798,17 @@
     },
     {
       "at": "2026-12-26T05:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-26T06:15:00+01:00",
       "terminal_ok": true,
       "rows": 11,
       "berth": [
