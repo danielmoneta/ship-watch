@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-15T18:45:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-15T19:00:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5829,6 +5818,18 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-26T15:00:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MELCHIOR SCHULTE",
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7376,6 +7377,14 @@
       "name": "MELCHIOR SCHULTE",
       "at": "2026-12-26T14:00:00+01:00",
       "observed": "2026-12-26T10:45:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MELCHIOR SCHULTE|BMS150E19",
+      "name": "MELCHIOR SCHULTE",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-26T15:00:00+01:00"
     }
   ]
 }
