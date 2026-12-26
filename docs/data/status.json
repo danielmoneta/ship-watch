@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T21:45:00+01:00",
+  "generated_at": "2026-12-26T22:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=16.12.2026&to=16.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-26T21:45:00+01:00",
-    "last_attempt_at": "2026-12-26T21:45:00+01:00",
+    "fetched_at": "2026-12-26T22:15:00+01:00",
+    "last_attempt_at": "2026-12-26T22:15:00+01:00",
     "rows": 11,
     "error": null
   },
@@ -29,22 +29,22 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-26T21:45:00+01:00",
+          "checked_at": "2026-12-26T22:15:00+01:00",
           "found": false
         },
         "imo": "9676723",
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-          "fetched_at": "2026-12-26T21:15:01+01:00",
+          "fetched_at": "2026-12-26T22:15:00+01:00",
           "mmsi": "565382000",
           "imo": "9676723",
           "name": "MELCHIOR SCHULTE",
-          "last_heard": "2026-12-26T19:51:05.000Z",
+          "last_heard": "2026-12-26T20:45:05.000Z",
           "position": {
-            "lat": 45.3197,
-            "lon": 14.45323,
-            "at": "2026-12-26T19:51:05.000Z",
+            "lat": 45.31974,
+            "lon": 14.45329,
+            "at": "2026-12-26T20:45:05.000Z",
             "status": "Moored",
             "speed_kn": 0
           },
@@ -121,7 +121,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-26T21:15:01+01:00",
+            "retrieved_at": "2026-12-26T22:15:00+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -232,10 +232,10 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-          "checked_at": "2026-12-26T21:45:00+01:00",
+          "checked_at": "2026-12-26T22:15:00+01:00",
           "found": true,
           "mmsi": "256387000",
-          "distance_km": 80,
+          "distance_km": 66,
           "nav": "Underway",
           "destination_raw": "HRRJK",
           "destination": {
@@ -244,26 +244,26 @@
           },
           "destination_kind": "ais_destination",
           "berth_consistent": false,
-          "last_report": "2026-12-26T20:36:00.000Z",
+          "last_report": "2026-12-26T21:08:00.000Z",
           "nearest_port_label": null,
           "imo": "9298129"
         },
         "trail": {
           "source": "Shiptrail",
           "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-          "fetched_at": "2026-12-26T21:15:01+01:00",
+          "fetched_at": "2026-12-26T22:15:00+01:00",
           "mmsi": "256387000",
           "imo": "9298129",
           "name": "GANDA",
-          "last_heard": "2026-12-26T20:13:34.000Z",
+          "last_heard": "2026-12-26T20:56:43.000Z",
           "position": {
-            "lat": 44.64545,
-            "lon": 14.12297,
-            "at": "2026-12-26T20:13:34.000Z",
+            "lat": 44.73853,
+            "lon": 14.13753,
+            "at": "2026-12-26T20:56:43.000Z",
             "status": "Under way under engine power",
-            "speed_kn": 8.1
+            "speed_kn": 7.7
           },
-          "quay_distance_km": 79.41,
+          "quay_distance_km": 69.29,
           "at_quay": false,
           "destination_raw": "HRRJK",
           "bound_for": {
@@ -322,7 +322,7 @@
             "kind": "actual",
             "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-            "retrieved_at": "2026-12-26T21:15:01+01:00",
+            "retrieved_at": "2026-12-26T22:15:00+01:00",
             "auto": true,
             "confidence": "medium"
           }
@@ -424,7 +424,7 @@
         },
         "corroboration": {
           "level": "ais_conflict",
-          "note": "AIS position is 79.41 km from the Brajdica quay (Shiptrail). The terminal remains the authority."
+          "note": "AIS position is 69.29 km from the Brajdica quay (Shiptrail). The terminal remains the authority."
         }
       }
     ]
@@ -445,26 +445,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-26T21:45:00+01:00",
+        "checked_at": "2026-12-26T22:15:00+01:00",
         "found": false
       },
       "imo": "9932050",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-26T21:15:01+01:00",
+        "fetched_at": "2026-12-26T22:15:00+01:00",
         "mmsi": "636022448",
         "imo": "9932050",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-26T20:13:24.000Z",
+        "last_heard": "2026-12-26T21:11:12.000Z",
         "position": {
-          "lat": 40.58092,
-          "lon": 18.43744,
-          "at": "2026-12-26T20:13:24.000Z",
+          "lat": 40.76503,
+          "lon": 18.19819,
+          "at": "2026-12-26T21:11:12.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 16.3
+          "speed_kn": 16.4
         },
-        "quay_distance_km": 618.5,
+        "quay_distance_km": 590.68,
         "at_quay": false,
         "destination_raw": "RIJEKA",
         "bound_for": {
@@ -523,7 +523,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-          "retrieved_at": "2026-12-26T21:15:01+01:00",
+          "retrieved_at": "2026-12-26T22:15:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -627,10 +627,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-26T21:45:00+01:00",
+        "checked_at": "2026-12-26T22:15:00+01:00",
         "found": true,
         "mmsi": "249840000",
-        "distance_km": 1502,
+        "distance_km": 1483,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1404,8 +1404,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-26T21:45:00+01:00",
-      "last_attempt_at": "2026-12-26T21:45:00+01:00",
+      "fetched_at": "2026-12-26T22:15:00+01:00",
+      "last_attempt_at": "2026-12-26T22:15:00+01:00",
       "error": null,
       "summary": "39 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 32
@@ -1413,21 +1413,17 @@
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
-      "ok": true,
+      "ok": false,
       "fetched_at": "2026-12-26T21:45:00+01:00",
-      "last_attempt_at": "2026-12-26T21:45:00+01:00",
-      "error": null,
-      "receiving_stations": 0,
-      "vessels_inside": 0,
-      "usable": false,
-      "note": "No receiver coverage of the terminal: a zero count here is not evidence that the berth is empty."
+      "last_attempt_at": "2026-12-26T22:15:00+01:00",
+      "error": "HTTP 403"
     },
     "shiptrail": {
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-26T21:45:00+01:00",
-      "last_attempt_at": "2026-12-26T21:45:00+01:00",
+      "fetched_at": "2026-12-26T22:15:00+01:00",
+      "last_attempt_at": "2026-12-26T22:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1515,6 +1511,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-26T22:45:00+01:00",
+  "next_check_at": "2026-12-26T23:15:00+01:00",
   "stale_grace_minutes": 100
 }
