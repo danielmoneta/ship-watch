@@ -1,19 +1,221 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T10:15:00+01:00",
+  "generated_at": "2026-12-26T10:45:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=16.12.2026&to=16.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-26T10:15:00+01:00",
-    "last_attempt_at": "2026-12-26T10:15:00+01:00",
+    "fetched_at": "2026-12-26T10:45:00+01:00",
+    "last_attempt_at": "2026-12-26T10:45:00+01:00",
     "rows": 11,
     "error": null
   },
   "berth": {
     "state": "occupied",
     "vessels": [
+      {
+        "call_id": "MELCHIOR SCHULTE|BMS150E19",
+        "name": "MELCHIOR SCHULTE",
+        "shipper": "CMA",
+        "voyage_in": "BMS150E19",
+        "voyage_out": "BMS150E19",
+        "status": "ARRIVED",
+        "eta": "2026-12-26T14:30:00+01:00",
+        "etd": "2026-12-27T06:30:00+01:00",
+        "ata": "2026-12-26T14:00:00+01:00",
+        "atd": null,
+        "phase": "at_berth",
+        "ais": {
+          "source": "Wingo Marine",
+          "source_url": "https://wingo-marine.com/port/rijeka-2263",
+          "checked_at": "2026-12-26T10:45:00+01:00",
+          "found": false
+        },
+        "imo": "9676723",
+        "trail": {
+          "source": "Shiptrail",
+          "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+          "fetched_at": "2026-12-26T10:15:00+01:00",
+          "mmsi": "565382000",
+          "imo": "9676723",
+          "name": "MELCHIOR SCHULTE",
+          "last_heard": "2026-12-26T09:13:33.000Z",
+          "position": {
+            "lat": 44.83567,
+            "lon": 14.1479,
+            "at": "2026-12-26T09:13:33.000Z",
+            "status": "Under way under engine power",
+            "speed_kn": 12.7
+          },
+          "quay_distance_km": 58.99,
+          "at_quay": false,
+          "destination_raw": "RIJEKA",
+          "bound_for": {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia"
+          },
+          "destination_eta": "2026-12-26T12:00:00.000Z",
+          "previous_port": {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-22T21:03:29.000Z",
+            "departed_at": "2026-12-24T09:53:34.000Z",
+            "url": "https://shiptrail.io/port/mtmla-valletta"
+          },
+          "still_in_port": null,
+          "recent_calls": [
+            {
+              "locode": "MTMLA",
+              "name": "Valletta",
+              "country": "Malta",
+              "arrived_at": "2026-12-22T21:03:29.000Z",
+              "departed_at": "2026-12-24T09:53:34.000Z"
+            },
+            {
+              "locode": "MTMLA",
+              "name": "Valletta",
+              "country": "Malta",
+              "arrived_at": "2026-12-22T19:35:20.000Z",
+              "departed_at": "2026-12-22T20:17:31.000Z"
+            },
+            {
+              "locode": "MTDMP",
+              "name": "Delimara",
+              "country": "Malta",
+              "arrived_at": "2026-12-22T16:01:30.000Z",
+              "departed_at": "2026-12-22T18:09:31.000Z"
+            },
+            {
+              "locode": "TRYAL",
+              "name": "Yalova",
+              "country": "Türkiye",
+              "arrived_at": "2026-12-18T16:01:57.273Z",
+              "departed_at": "2026-12-18T20:11:06.000Z"
+            },
+            {
+              "locode": "TRAMR",
+              "name": "Ambarli",
+              "country": "Türkiye",
+              "arrived_at": "2026-12-16T13:04:00.364Z",
+              "departed_at": "2026-12-16T22:20:10.242Z"
+            },
+            {
+              "locode": "TRAMR",
+              "name": "Ambarli",
+              "country": "Türkiye",
+              "arrived_at": "2026-12-16T07:44:47.000Z",
+              "departed_at": "2026-12-16T12:10:39.250Z"
+            }
+          ]
+        },
+        "voyage": {
+          "previous_port": {
+            "name": "Valletta",
+            "locode": "MTMLA",
+            "country": "Malta",
+            "arrived_at": "2026-12-22T22:03:29+01:00",
+            "departed_at": "2026-12-24T10:53:34+01:00",
+            "kind": "actual",
+            "source": "Shiptrail (AIS port-call history)",
+            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+            "retrieved_at": "2026-12-26T10:15:00+01:00",
+            "auto": true,
+            "confidence": "medium"
+          }
+        },
+        "profile": {
+          "imo": "9676723",
+          "name": "MELCHIOR SCHULTE",
+          "aliases": [],
+          "mmsi": "565382000",
+          "fields": {
+            "type": {
+              "value": "Container ship",
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "medium"
+            },
+            "flag": {
+              "value": "Singapore",
+              "source": "Shiptrail (AIS and registry)",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "high"
+            },
+            "year_built": {
+              "value": 2015,
+              "source": "Shiptrail; Flexport Atlas (via web search)",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "high"
+            },
+            "length_m": {
+              "value": 190,
+              "source": "Shiptrail (AIS dimensions)",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "medium"
+            },
+            "teu": {
+              "value": 2345,
+              "source": "Flexport Atlas (via web search); Schulte Marine Concept series notice",
+              "source_url": "https://atlas.flexport.com/vessel/imo:9676723/mmsi:565382000/name:melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "low",
+              "note": "Single listing; one other source estimates about 2,400 TEU. 2,345 TEU is the stated series size."
+            },
+            "gross_tonnage": {
+              "value": 27279,
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "high"
+            },
+            "deadweight_t": {
+              "value": 30337,
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "medium",
+              "note": "Web search summary gave about 30,231 t; Shiptrail value kept."
+            },
+            "callsign": {
+              "value": "9V3053",
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "medium"
+            },
+            "builder": {
+              "value": "Zhoushan Shipyard",
+              "source": "ship-photos.de (via web search)",
+              "source_url": "https://ship-photos.de/ship-photos/content/show2.php?id=9095",
+              "retrieved_at": "2026-12-23T14:20:00+01:00",
+              "confidence": "low",
+              "note": "Single source seen only through a search summary."
+            }
+          },
+          "photo": null,
+          "facts": [],
+          "research": {
+            "status": "partial",
+            "researched_at": "2026-12-23T14:20:00+01:00",
+            "missing": [
+              "beam_m",
+              "photo"
+            ],
+            "notes": "IMO identified via Shiptrail name search plus VesselFinder, Flexport and Maritime Optima listings. Shiptrail AIS beam (22 m) conflicts with ~30 m elsewhere, so beam omitted. Wikimedia Commons was rate-limited and returned no photo."
+          }
+        },
+        "corroboration": {
+          "level": "ais_conflict",
+          "note": "AIS position is 58.99 km from the Brajdica quay (Shiptrail). The terminal remains the authority."
+        }
+      },
       {
         "call_id": "GANDA|18",
         "name": "GANDA",
@@ -30,7 +232,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-          "checked_at": "2026-12-26T10:15:00+01:00",
+          "checked_at": "2026-12-26T10:45:00+01:00",
           "found": true,
           "mmsi": "256387000",
           "distance_km": null,
@@ -229,204 +431,6 @@
   },
   "upcoming": [
     {
-      "call_id": "MELCHIOR SCHULTE|BMS150E19",
-      "name": "MELCHIOR SCHULTE",
-      "shipper": "CMA",
-      "voyage_in": "BMS150E19",
-      "voyage_out": "BMS150E19",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-26T14:30:00+01:00",
-      "etd": "2026-12-27T06:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-26T10:15:00+01:00",
-        "found": false
-      },
-      "imo": "9676723",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-        "fetched_at": "2026-12-26T10:15:00+01:00",
-        "mmsi": "565382000",
-        "imo": "9676723",
-        "name": "MELCHIOR SCHULTE",
-        "last_heard": "2026-12-26T09:13:33.000Z",
-        "position": {
-          "lat": 44.83567,
-          "lon": 14.1479,
-          "at": "2026-12-26T09:13:33.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 12.7
-        },
-        "quay_distance_km": 58.99,
-        "at_quay": false,
-        "destination_raw": "RIJEKA",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-26T12:00:00.000Z",
-        "previous_port": {
-          "locode": "MTMLA",
-          "name": "Valletta",
-          "country": "Malta",
-          "arrived_at": "2026-12-22T21:03:29.000Z",
-          "departed_at": "2026-12-24T09:53:34.000Z",
-          "url": "https://shiptrail.io/port/mtmla-valletta"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-22T21:03:29.000Z",
-            "departed_at": "2026-12-24T09:53:34.000Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-22T19:35:20.000Z",
-            "departed_at": "2026-12-22T20:17:31.000Z"
-          },
-          {
-            "locode": "MTDMP",
-            "name": "Delimara",
-            "country": "Malta",
-            "arrived_at": "2026-12-22T16:01:30.000Z",
-            "departed_at": "2026-12-22T18:09:31.000Z"
-          },
-          {
-            "locode": "TRYAL",
-            "name": "Yalova",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-18T16:01:57.273Z",
-            "departed_at": "2026-12-18T20:11:06.000Z"
-          },
-          {
-            "locode": "TRAMR",
-            "name": "Ambarli",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-16T13:04:00.364Z",
-            "departed_at": "2026-12-16T22:20:10.242Z"
-          },
-          {
-            "locode": "TRAMR",
-            "name": "Ambarli",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-16T07:44:47.000Z",
-            "departed_at": "2026-12-16T12:10:39.250Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Valletta",
-          "locode": "MTMLA",
-          "country": "Malta",
-          "arrived_at": "2026-12-22T22:03:29+01:00",
-          "departed_at": "2026-12-24T10:53:34+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-          "retrieved_at": "2026-12-26T10:15:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": {
-        "imo": "9676723",
-        "name": "MELCHIOR SCHULTE",
-        "aliases": [],
-        "mmsi": "565382000",
-        "fields": {
-          "type": {
-            "value": "Container ship",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "medium"
-          },
-          "flag": {
-            "value": "Singapore",
-            "source": "Shiptrail (AIS and registry)",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "high"
-          },
-          "year_built": {
-            "value": 2015,
-            "source": "Shiptrail; Flexport Atlas (via web search)",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "high"
-          },
-          "length_m": {
-            "value": 190,
-            "source": "Shiptrail (AIS dimensions)",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "medium"
-          },
-          "teu": {
-            "value": 2345,
-            "source": "Flexport Atlas (via web search); Schulte Marine Concept series notice",
-            "source_url": "https://atlas.flexport.com/vessel/imo:9676723/mmsi:565382000/name:melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "low",
-            "note": "Single listing; one other source estimates about 2,400 TEU. 2,345 TEU is the stated series size."
-          },
-          "gross_tonnage": {
-            "value": 27279,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "high"
-          },
-          "deadweight_t": {
-            "value": 30337,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "medium",
-            "note": "Web search summary gave about 30,231 t; Shiptrail value kept."
-          },
-          "callsign": {
-            "value": "9V3053",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/565382000-melchior-schulte",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "medium"
-          },
-          "builder": {
-            "value": "Zhoushan Shipyard",
-            "source": "ship-photos.de (via web search)",
-            "source_url": "https://ship-photos.de/ship-photos/content/show2.php?id=9095",
-            "retrieved_at": "2026-12-23T14:20:00+01:00",
-            "confidence": "low",
-            "note": "Single source seen only through a search summary."
-          }
-        },
-        "photo": null,
-        "facts": [],
-        "research": {
-          "status": "partial",
-          "researched_at": "2026-12-23T14:20:00+01:00",
-          "missing": [
-            "beam_m",
-            "photo"
-          ],
-          "notes": "IMO identified via Shiptrail name search plus VesselFinder, Flexport and Maritime Optima listings. Shiptrail AIS beam (22 m) conflicts with ~30 m elsewhere, so beam omitted. Wikimedia Commons was rate-limited and returned no photo."
-        }
-      }
-    },
-    {
       "call_id": "MSC MONICA CRISTINA|QX650E",
       "name": "MSC MONICA CRISTINA",
       "shipper": "MSC",
@@ -441,7 +445,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-26T10:15:00+01:00",
+        "checked_at": "2026-12-26T10:45:00+01:00",
         "found": false
       },
       "imo": "9932050",
@@ -619,7 +623,142 @@
       "ata": null,
       "atd": null,
       "phase": "expected",
-      "profile": null
+      "imo": "1021051",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+        "checked_at": "2026-12-26T10:45:00+01:00",
+        "found": true,
+        "mmsi": "249840000",
+        "distance_km": 1707,
+        "nav": "Underway",
+        "destination_raw": "HRRJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": "2026-12-26T09:33:00.000Z",
+        "nearest_port_label": null,
+        "imo": "1021051"
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+        "fetched_at": "2026-12-26T10:45:00+01:00",
+        "mmsi": "249840000",
+        "imo": "1021051",
+        "name": "CMA CGM MONTE CRISTO",
+        "last_heard": "2026-12-25T23:56:19.218Z",
+        "position": {
+          "lat": 34.3072,
+          "lon": 31.7376,
+          "at": "2026-12-25T23:58:55.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 1910.8,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-28T11:00:00.000Z",
+        "previous_port": {
+          "locode": "SGSIN",
+          "name": "Singapore",
+          "country": "Singapore",
+          "arrived_at": "2026-11-30T11:13:12.471Z",
+          "departed_at": "2026-12-01T09:24:16.279Z",
+          "url": "https://shiptrail.io/port/sgsin-singapore"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "SGSIN",
+            "name": "Singapore",
+            "country": "Singapore",
+            "arrived_at": "2026-11-30T11:13:12.471Z",
+            "departed_at": "2026-12-01T09:24:16.279Z"
+          },
+          {
+            "locode": "CNSHK",
+            "name": "Shekou Pt",
+            "country": "China",
+            "arrived_at": "2026-11-25T05:40:51.000Z",
+            "departed_at": "2026-11-26T04:32:39.000Z"
+          },
+          {
+            "locode": "HKLAM",
+            "name": "Lamma Island",
+            "country": "Hong Kong SAR China",
+            "arrived_at": "2026-11-24T02:06:23.000Z",
+            "departed_at": "2026-11-25T00:26:38.000Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Singapore",
+          "locode": "SGSIN",
+          "country": "Singapore",
+          "arrived_at": "2026-11-30T12:13:12+01:00",
+          "departed_at": "2026-12-01T10:24:16+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+          "retrieved_at": "2026-12-26T10:45:00+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": {
+        "imo": "1021051",
+        "name": "CMA CGM MONTE CRISTO",
+        "aliases": [],
+        "mmsi": "249840000",
+        "fields": {
+          "flag": {
+            "value": "Malta",
+            "source": "Wingo Marine (AIS)",
+            "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+            "retrieved_at": "2026-12-26T10:45:00+01:00",
+            "confidence": "medium"
+          },
+          "length_m": {
+            "value": 366,
+            "source": "Wingo Marine (AIS broadcast dimensions)",
+            "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+            "retrieved_at": "2026-12-26T10:45:00+01:00",
+            "confidence": "medium"
+          },
+          "beam_m": {
+            "value": 51,
+            "source": "Wingo Marine (AIS broadcast dimensions)",
+            "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+            "retrieved_at": "2026-12-26T10:45:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "9HA6402",
+            "source": "Wingo Marine (AIS)",
+            "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+            "retrieved_at": "2026-12-26T10:45:00+01:00",
+            "confidence": "medium"
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "auto",
+          "researched_at": null,
+          "missing": [],
+          "notes": "Created automatically from AIS data; awaiting research."
+        }
+      }
     },
     {
       "call_id": "MSC GRETA III|AH650A",
@@ -1199,8 +1338,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-26T10:15:00+01:00",
-      "last_attempt_at": "2026-12-26T10:15:00+01:00",
+      "fetched_at": "2026-12-26T10:45:00+01:00",
+      "last_attempt_at": "2026-12-26T10:45:00+01:00",
       "error": null,
       "summary": "41 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 29
@@ -1209,8 +1348,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-26T10:15:00+01:00",
-      "last_attempt_at": "2026-12-26T10:15:00+01:00",
+      "fetched_at": "2026-12-26T10:45:00+01:00",
+      "last_attempt_at": "2026-12-26T10:45:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1221,21 +1360,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-26T10:15:00+01:00",
-      "last_attempt_at": "2026-12-26T10:15:00+01:00",
+      "fetched_at": "2026-12-26T10:45:00+01:00",
+      "last_attempt_at": "2026-12-26T10:45:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "status_changed",
-      "call_id": "SC MEDFORD|155W",
-      "name": "SC MEDFORD",
-      "from": "COMPLETE",
-      "to": "DEPARTED",
-      "observed": "2026-12-23T13:15:00+01:00"
-    },
     {
       "type": "arrived",
       "call_id": "MSC VICTORIA|QX649E",
@@ -1305,11 +1436,34 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-24T12:45:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MELCHIOR SCHULTE|BMS150E19",
+      "name": "MELCHIOR SCHULTE",
+      "at": "2026-12-26T14:00:00+01:00",
+      "observed": "2026-12-26T10:45:00+01:00"
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [],
-  "research_needed": [],
-  "next_check_at": "2026-12-26T11:15:00+01:00",
+  "research_pending": [
+    {
+      "name": "CMA CGM MONTE CRISTO",
+      "imo": "1021051",
+      "priority": "next_arrival"
+    }
+  ],
+  "research_needed": [
+    {
+      "name": "CMA CGM MONTE CRISTO",
+      "imo": "1021051",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "priority": "next_arrival",
+      "reasons": [
+        "profile holds only automatic AIS data"
+      ]
+    }
+  ],
+  "next_check_at": "2026-12-26T11:45:00+01:00",
   "stale_grace_minutes": 100
 }

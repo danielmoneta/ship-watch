@@ -13,7 +13,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -123,7 +123,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -236,7 +236,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -329,7 +329,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -436,13 +436,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/ganda-256387000",
-        "checked_at": "2026-12-26T10:15:00+01:00",
+        "checked_at": "2026-12-26T10:45:00+01:00",
         "found": true,
         "mmsi": "256387000",
         "distance_km": null,
@@ -543,7 +543,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -652,7 +652,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -753,19 +753,19 @@
       "shipper": "CMA",
       "voyage_in": "BMS150E19",
       "voyage_out": "BMS150E19",
-      "status": "IN ARRIVAL",
+      "status": "ARRIVED",
       "eta": "2026-12-26T14:30:00+01:00",
       "etd": "2026-12-27T06:30:00+01:00",
-      "ata": null,
+      "ata": "2026-12-26T14:00:00+01:00",
       "atd": null,
-      "phase": "expected",
+      "phase": "at_berth",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-26T10:15:00+01:00",
+        "checked_at": "2026-12-26T10:45:00+01:00",
         "found": false
       },
       "imo": "9676723",
@@ -870,12 +870,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-26T10:15:00+01:00",
+        "checked_at": "2026-12-26T10:45:00+01:00",
         "found": false
       },
       "imo": "9932050",
@@ -963,8 +963,86 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
-      "listed": true
+      "last_seen": "2026-12-26T10:45:00+01:00",
+      "listed": true,
+      "imo": "1021051",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+        "checked_at": "2026-12-26T10:45:00+01:00",
+        "found": true,
+        "mmsi": "249840000",
+        "distance_km": 1707,
+        "nav": "Underway",
+        "destination_raw": "HRRJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": "2026-12-26T09:33:00.000Z",
+        "nearest_port_label": null,
+        "imo": "1021051"
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+        "fetched_at": "2026-12-26T10:45:00+01:00",
+        "mmsi": "249840000",
+        "imo": "1021051",
+        "name": "CMA CGM MONTE CRISTO",
+        "last_heard": "2026-12-25T23:56:19.218Z",
+        "position": {
+          "lat": 34.3072,
+          "lon": 31.7376,
+          "at": "2026-12-25T23:58:55.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 1910.8,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-28T11:00:00.000Z",
+        "previous_port": {
+          "locode": "SGSIN",
+          "name": "Singapore",
+          "country": "Singapore",
+          "arrived_at": "2026-11-30T11:13:12.471Z",
+          "departed_at": "2026-12-01T09:24:16.279Z",
+          "url": "https://shiptrail.io/port/sgsin-singapore"
+        },
+        "recent_calls": [
+          {
+            "locode": "SGSIN",
+            "name": "Singapore",
+            "country": "Singapore",
+            "arrived_at": "2026-11-30T11:13:12.471Z",
+            "departed_at": "2026-12-01T09:24:16.279Z"
+          },
+          {
+            "locode": "CNSHK",
+            "name": "Shekou Pt",
+            "country": "China",
+            "arrived_at": "2026-11-25T05:40:51.000Z",
+            "departed_at": "2026-11-26T04:32:39.000Z"
+          },
+          {
+            "locode": "HKLAM",
+            "name": "Lamma Island",
+            "country": "Hong Kong SAR China",
+            "arrived_at": "2026-11-24T02:06:23.000Z",
+            "departed_at": "2026-11-25T00:26:38.000Z"
+          }
+        ],
+        "particulars": null,
+        "still_in_port": null
+      }
     },
     "MSC GRETA III|AH650A": {
       "call_id": "MSC GRETA III|AH650A",
@@ -979,7 +1057,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-26T10:15:00+01:00",
+      "last_seen": "2026-12-26T10:45:00+01:00",
       "listed": true
     },
     "CMA CGM ARGON|PHX050E19": {

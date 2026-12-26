@@ -1,0 +1,44 @@
+{
+  "imo": "1021051",
+  "name": "CMA CGM MONTE CRISTO",
+  "aliases": [],
+  "mmsi": "249840000",
+  "fields": {
+    "flag": {
+      "value": "Malta",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+      "retrieved_at": "2026-12-26T10:45:00+01:00",
+      "confidence": "medium"
+    },
+    "length_m": {
+      "value": 366,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+      "retrieved_at": "2026-12-26T10:45:00+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 51,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+      "retrieved_at": "2026-12-26T10:45:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "9HA6402",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+      "retrieved_at": "2026-12-26T10:45:00+01:00",
+      "confidence": "medium"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "auto",
+    "researched_at": null,
+    "missing": [],
+    "notes": "Created automatically from AIS data; awaiting research."
+  }
+}
