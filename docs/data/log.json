@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T10:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-16T10:15:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5854,6 +5841,17 @@
         "MSC GRETA III"
       ],
       "errors": []
+    },
+    {
+      "at": "2026-12-27T10:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7454,6 +7452,14 @@
       "name": "MSC MONICA CRISTINA",
       "at": "2026-12-27T20:30:00+01:00",
       "observed": "2026-12-27T10:30:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "GANDA|18",
+      "name": "GANDA",
+      "from": "COMPLETE",
+      "to": "DEPARTED",
+      "observed": "2026-12-27T10:45:00+01:00"
     }
   ]
 }
