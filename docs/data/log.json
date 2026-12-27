@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T02:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-16T02:45:01+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5866,6 +5855,19 @@
       "errors": [
         "aiscatcher: HTTP 403"
       ]
+    },
+    {
+      "at": "2026-12-27T01:45:01+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": [
+        "aiscatcher: HTTP 403"
+      ]
     }
   ],
   "events": [
@@ -7421,6 +7423,13 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-26T15:00:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MELCHIOR SCHULTE|BMS150E19",
+      "name": "MELCHIOR SCHULTE",
+      "at": "2026-12-27T03:30:00+01:00",
+      "observed": "2026-12-27T01:45:01+01:00"
     }
   ]
 }
