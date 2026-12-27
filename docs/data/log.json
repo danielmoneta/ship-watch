@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T07:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-16T07:45:01+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5874,6 +5861,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-27T08:00:01+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "GANDA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7452,6 +7450,14 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-27T03:00:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "GANDA|18",
+      "name": "GANDA",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-27T08:00:01+01:00"
     }
   ]
 }
