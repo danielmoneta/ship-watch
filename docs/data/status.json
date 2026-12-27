@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T00:30:00+01:00",
+  "generated_at": "2026-12-28T00:45:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=18.12.2026&to=18.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-28T00:30:00+01:00",
-    "last_attempt_at": "2026-12-28T00:30:00+01:00",
+    "fetched_at": "2026-12-28T00:45:00+01:00",
+    "last_attempt_at": "2026-12-28T00:45:00+01:00",
     "rows": 11,
     "error": null
   },
@@ -29,7 +29,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-28T00:30:00+01:00",
+          "checked_at": "2026-12-28T00:45:00+01:00",
           "found": false
         },
         "imo": "9932050",
@@ -225,10 +225,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-28T00:30:00+01:00",
+        "checked_at": "2026-12-28T00:45:00+01:00",
         "found": true,
         "mmsi": "249840000",
-        "distance_km": 794,
+        "distance_km": 770,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -242,7 +242,7 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-        "fetched_at": "2026-12-27T23:45:00+01:00",
+        "fetched_at": "2026-12-28T00:45:00+01:00",
         "mmsi": "249840000",
         "imo": "1021051",
         "name": "CMA CGM MONTE CRISTO",
@@ -306,7 +306,7 @@
           "kind": "actual",
           "source": "Shiptrail (AIS port-call history)",
           "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-          "retrieved_at": "2026-12-27T23:45:00+01:00",
+          "retrieved_at": "2026-12-28T00:45:00+01:00",
           "auto": true,
           "confidence": "medium"
         }
@@ -440,10 +440,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
-        "checked_at": "2026-12-28T00:30:00+01:00",
+        "checked_at": "2026-12-28T00:45:00+01:00",
         "found": true,
         "mmsi": "636021356",
-        "distance_km": 100,
+        "distance_km": 102,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1198,8 +1198,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-28T00:30:00+01:00",
-      "last_attempt_at": "2026-12-28T00:30:00+01:00",
+      "fetched_at": "2026-12-28T00:45:00+01:00",
+      "last_attempt_at": "2026-12-28T00:45:00+01:00",
       "error": null,
       "summary": "40 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 30
@@ -1208,8 +1208,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-28T00:30:00+01:00",
-      "last_attempt_at": "2026-12-28T00:30:00+01:00",
+      "fetched_at": "2026-12-28T00:45:00+01:00",
+      "last_attempt_at": "2026-12-28T00:45:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1220,8 +1220,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-28T00:30:00+01:00",
-      "last_attempt_at": "2026-12-28T00:30:00+01:00",
+      "fetched_at": "2026-12-28T00:45:00+01:00",
+      "last_attempt_at": "2026-12-28T00:45:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1308,6 +1308,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-28T01:30:00+01:00",
+  "next_check_at": "2026-12-28T01:45:00+01:00",
   "stale_grace_minutes": 100
 }
