@@ -1,0 +1,44 @@
+{
+  "imo": "9415296",
+  "name": "MSC GRETA III",
+  "aliases": [],
+  "mmsi": "636021356",
+  "fields": {
+    "flag": {
+      "value": "Liberia",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+      "retrieved_at": "2026-12-27T10:30:00+01:00",
+      "confidence": "medium"
+    },
+    "length_m": {
+      "value": 211,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+      "retrieved_at": "2026-12-27T10:30:00+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 32,
+      "source": "Wingo Marine (AIS broadcast dimensions)",
+      "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+      "retrieved_at": "2026-12-27T10:30:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "D5PT8",
+      "source": "Wingo Marine (AIS)",
+      "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+      "retrieved_at": "2026-12-27T10:30:00+01:00",
+      "confidence": "medium"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "auto",
+    "researched_at": null,
+    "missing": [],
+    "notes": "Created automatically from AIS data; awaiting research."
+  }
+}

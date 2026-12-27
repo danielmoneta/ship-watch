@@ -1,202 +1,207 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T10:15:00+01:00",
+  "generated_at": "2026-12-27T10:30:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=17.12.2026&to=17.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-27T10:15:00+01:00",
-    "last_attempt_at": "2026-12-27T10:15:00+01:00",
+    "fetched_at": "2026-12-27T10:30:00+01:00",
+    "last_attempt_at": "2026-12-27T10:30:00+01:00",
     "rows": 11,
     "error": null
   },
   "berth": {
-    "state": "empty",
-    "vessels": []
-  },
-  "upcoming": [
-    {
-      "call_id": "MSC MONICA CRISTINA|QX650E",
-      "name": "MSC MONICA CRISTINA",
-      "shipper": "MSC",
-      "voyage_in": "QX650E",
-      "voyage_out": "QX650E",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-27T06:30:00+01:00",
-      "etd": "2026-12-28T06:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-27T10:15:00+01:00",
-        "found": false
-      },
-      "imo": "9932050",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-27T10:15:00+01:00",
-        "mmsi": "636022448",
-        "imo": "9932050",
+    "state": "occupied",
+    "vessels": [
+      {
+        "call_id": "MSC MONICA CRISTINA|QX650E",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-27T09:14:00.000Z",
-        "position": {
-          "lat": 43.40121,
-          "lon": 14.92966,
-          "at": "2026-12-27T09:14:00.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 18
+        "shipper": "MSC",
+        "voyage_in": "QX650E",
+        "voyage_out": "QX650E",
+        "status": "IN ARRIVAL",
+        "eta": "2026-12-27T06:30:00+01:00",
+        "etd": "2026-12-28T06:30:00+01:00",
+        "ata": "2026-12-27T20:30:00+01:00",
+        "atd": null,
+        "phase": "at_berth",
+        "ais": {
+          "source": "Wingo Marine",
+          "source_url": "https://wingo-marine.com/port/rijeka-2263",
+          "checked_at": "2026-12-27T10:30:00+01:00",
+          "found": false
         },
-        "quay_distance_km": 216.68,
-        "at_quay": false,
-        "destination_raw": "RIJEKA",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-27T18:00:00.000Z",
-        "previous_port": {
-          "locode": "ILHFA",
-          "name": "Haifa",
-          "country": "Israel",
-          "arrived_at": "2026-12-21T19:26:14.370Z",
-          "departed_at": "2026-12-23T15:29:09.000Z",
-          "url": "https://shiptrail.io/port/ilhfa-haifa"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
+        "imo": "9932050",
+        "trail": {
+          "source": "Shiptrail",
+          "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+          "fetched_at": "2026-12-27T10:15:00+01:00",
+          "mmsi": "636022448",
+          "imo": "9932050",
+          "name": "MSC MONICA CRISTINA",
+          "last_heard": "2026-12-27T09:14:00.000Z",
+          "position": {
+            "lat": 43.40121,
+            "lon": 14.92966,
+            "at": "2026-12-27T09:14:00.000Z",
+            "status": "Under way under engine power",
+            "speed_kn": 18
+          },
+          "quay_distance_km": 216.68,
+          "at_quay": false,
+          "destination_raw": "RIJEKA",
+          "bound_for": {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia"
+          },
+          "destination_eta": "2026-12-27T18:00:00.000Z",
+          "previous_port": {
             "locode": "ILHFA",
             "name": "Haifa",
             "country": "Israel",
             "arrived_at": "2026-12-21T19:26:14.370Z",
-            "departed_at": "2026-12-23T15:29:09.000Z"
+            "departed_at": "2026-12-23T15:29:09.000Z",
+            "url": "https://shiptrail.io/port/ilhfa-haifa"
           },
-          {
-            "locode": "ILASH",
-            "name": "Ashdod",
+          "still_in_port": null,
+          "recent_calls": [
+            {
+              "locode": "ILHFA",
+              "name": "Haifa",
+              "country": "Israel",
+              "arrived_at": "2026-12-21T19:26:14.370Z",
+              "departed_at": "2026-12-23T15:29:09.000Z"
+            },
+            {
+              "locode": "ILASH",
+              "name": "Ashdod",
+              "country": "Israel",
+              "arrived_at": "2026-12-17T03:50:09.579Z",
+              "departed_at": "2026-12-21T12:11:29.000Z"
+            },
+            {
+              "locode": "SGAYC",
+              "name": "Pulau Ayer Chawan",
+              "country": "Singapore",
+              "arrived_at": "2026-12-01T06:32:34.000Z",
+              "departed_at": "2026-12-02T22:24:34.000Z"
+            },
+            {
+              "locode": "CNSHK",
+              "name": "Shekou Pt",
+              "country": "China",
+              "arrived_at": "2026-11-23T02:32:37.000Z",
+              "departed_at": "2026-11-26T03:16:10.000Z"
+            }
+          ]
+        },
+        "voyage": {
+          "previous_port": {
+            "name": "Haifa",
+            "locode": "ILHFA",
             "country": "Israel",
-            "arrived_at": "2026-12-17T03:50:09.579Z",
-            "departed_at": "2026-12-21T12:11:29.000Z"
-          },
-          {
-            "locode": "SGAYC",
-            "name": "Pulau Ayer Chawan",
-            "country": "Singapore",
-            "arrived_at": "2026-12-01T06:32:34.000Z",
-            "departed_at": "2026-12-02T22:24:34.000Z"
-          },
-          {
-            "locode": "CNSHK",
-            "name": "Shekou Pt",
-            "country": "China",
-            "arrived_at": "2026-11-23T02:32:37.000Z",
-            "departed_at": "2026-11-26T03:16:10.000Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Haifa",
-          "locode": "ILHFA",
-          "country": "Israel",
-          "arrived_at": "2026-12-21T20:26:14+01:00",
-          "departed_at": "2026-12-23T16:29:09+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-          "retrieved_at": "2026-12-27T10:15:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": {
-        "imo": "9932050",
-        "name": "MSC MONICA CRISTINA",
-        "aliases": [],
-        "mmsi": "636022448",
-        "fields": {
-          "flag": {
-            "value": "Liberia",
-            "source": "Shiptrail",
+            "arrived_at": "2026-12-21T20:26:14+01:00",
+            "departed_at": "2026-12-23T16:29:09+01:00",
+            "kind": "actual",
+            "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "high",
-            "note": "Shiptrail and VesselFinder agree"
-          },
-          "type": {
-            "value": "Container ship",
-            "source": "VesselFinder",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9932050",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
+            "retrieved_at": "2026-12-27T10:15:00+01:00",
+            "auto": true,
             "confidence": "medium"
-          },
-          "year_built": {
-            "value": 2023,
-            "source": "VesselFinder",
-            "source_url": "https://www.vesselfinder.com/vessels/details/9932050",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "medium",
-            "note": "Shipfix also lists 2023"
-          },
-          "length_m": {
-            "value": 366,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "high",
-            "note": "AIS 366 m; VesselFinder agrees"
-          },
-          "beam_m": {
-            "value": 51,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "medium"
-          },
-          "gross_tonnage": {
-            "value": 150783,
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "high",
-            "note": "Shiptrail and VesselFinder agree"
-          },
-          "callsign": {
-            "value": "5LIV7",
-            "source": "Shiptrail",
-            "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "high"
-          },
-          "teu": {
-            "value": 15264,
-            "source": "Mundo Marítimo",
-            "source_url": "https://www.mundomaritimo.cl/noticias/msc-recibe-el-claude-girardet-y-el-monica-cristina-dos-nuevos-buques-de-24116-y-15264-teus",
-            "retrieved_at": "2026-12-22T22:10:00+01:00",
-            "confidence": "low",
-            "note": "Single news report of delivery"
           }
         },
-        "photo": null,
-        "facts": [],
-        "research": {
-          "status": "partial",
-          "researched_at": "2026-12-22T22:10:00+01:00",
-          "missing": [
-            "photo",
-            "builder",
-            "operator",
-            "deadweight_t"
-          ],
-          "notes": "IMO 9932050 confirmed by Shiptrail (name, MMSI 636022448, call sign 5LIV7), VesselFinder, Tradlinx, Shipfix. No Commons photo. Deadweight sources disagree (135,574 vs 159,528 t), omitted."
+        "profile": {
+          "imo": "9932050",
+          "name": "MSC MONICA CRISTINA",
+          "aliases": [],
+          "mmsi": "636022448",
+          "fields": {
+            "flag": {
+              "value": "Liberia",
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "high",
+              "note": "Shiptrail and VesselFinder agree"
+            },
+            "type": {
+              "value": "Container ship",
+              "source": "VesselFinder",
+              "source_url": "https://www.vesselfinder.com/vessels/details/9932050",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "medium"
+            },
+            "year_built": {
+              "value": 2023,
+              "source": "VesselFinder",
+              "source_url": "https://www.vesselfinder.com/vessels/details/9932050",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "medium",
+              "note": "Shipfix also lists 2023"
+            },
+            "length_m": {
+              "value": 366,
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "high",
+              "note": "AIS 366 m; VesselFinder agrees"
+            },
+            "beam_m": {
+              "value": 51,
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "medium"
+            },
+            "gross_tonnage": {
+              "value": 150783,
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "high",
+              "note": "Shiptrail and VesselFinder agree"
+            },
+            "callsign": {
+              "value": "5LIV7",
+              "source": "Shiptrail",
+              "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "high"
+            },
+            "teu": {
+              "value": 15264,
+              "source": "Mundo Marítimo",
+              "source_url": "https://www.mundomaritimo.cl/noticias/msc-recibe-el-claude-girardet-y-el-monica-cristina-dos-nuevos-buques-de-24116-y-15264-teus",
+              "retrieved_at": "2026-12-22T22:10:00+01:00",
+              "confidence": "low",
+              "note": "Single news report of delivery"
+            }
+          },
+          "photo": null,
+          "facts": [],
+          "research": {
+            "status": "partial",
+            "researched_at": "2026-12-22T22:10:00+01:00",
+            "missing": [
+              "photo",
+              "builder",
+              "operator",
+              "deadweight_t"
+            ],
+            "notes": "IMO 9932050 confirmed by Shiptrail (name, MMSI 636022448, call sign 5LIV7), VesselFinder, Tradlinx, Shipfix. No Commons photo. Deadweight sources disagree (135,574 vs 159,528 t), omitted."
+          }
+        },
+        "corroboration": {
+          "level": "ais_conflict",
+          "note": "AIS position is 216.68 km from the Brajdica quay (Shiptrail). The terminal remains the authority."
         }
       }
-    },
+    ]
+  },
+  "upcoming": [
     {
       "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
       "name": "CMA CGM MONTE CRISTO",
@@ -213,10 +218,10 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-27T10:15:00+01:00",
+        "checked_at": "2026-12-27T10:30:00+01:00",
         "found": true,
         "mmsi": "249840000",
-        "distance_km": 1178,
+        "distance_km": 1173,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -424,7 +429,144 @@
       "ata": null,
       "atd": null,
       "phase": "expected",
-      "profile": null
+      "imo": "9415296",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+        "checked_at": "2026-12-27T10:30:00+01:00",
+        "found": true,
+        "mmsi": "636021356",
+        "distance_km": 58,
+        "nav": "Stopped",
+        "destination_raw": "HRRJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": "2026-12-27T09:08:00.000Z",
+        "nearest_port_label": "Koper",
+        "imo": "9415296"
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
+        "fetched_at": "2026-12-27T10:30:00+01:00",
+        "mmsi": "636021356",
+        "imo": "9415296",
+        "name": "MSC GRETA III",
+        "last_heard": "2026-12-27T09:27:42.000Z",
+        "position": {
+          "lat": 45.55316,
+          "lon": 13.7347,
+          "at": "2026-12-27T09:27:42.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 61.86,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-28T03:30:00.000Z",
+        "previous_port": null,
+        "still_in_port": {
+          "locode": "SIKOP",
+          "name": "Koper"
+        },
+        "recent_calls": [
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-26T01:03:31.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-22T23:43:00.000Z",
+            "departed_at": "2026-12-26T00:21:25.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-19T16:01:08.000Z",
+            "departed_at": "2026-12-20T05:35:29.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-19T10:42:58.000Z",
+            "departed_at": "2026-12-19T14:33:18.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-18T18:43:08.000Z",
+            "departed_at": "2026-12-19T06:21:08.000Z"
+          },
+          {
+            "locode": "ITGIT",
+            "name": "Gioia Tauro",
+            "country": "Italy",
+            "arrived_at": "2026-12-16T06:59:12.000Z",
+            "departed_at": "2026-12-18T00:41:02.000Z"
+          }
+        ]
+      },
+      "profile": {
+        "imo": "9415296",
+        "name": "MSC GRETA III",
+        "aliases": [],
+        "mmsi": "636021356",
+        "fields": {
+          "flag": {
+            "value": "Liberia",
+            "source": "Wingo Marine (AIS)",
+            "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+            "retrieved_at": "2026-12-27T10:30:00+01:00",
+            "confidence": "medium"
+          },
+          "length_m": {
+            "value": 211,
+            "source": "Wingo Marine (AIS broadcast dimensions)",
+            "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+            "retrieved_at": "2026-12-27T10:30:00+01:00",
+            "confidence": "medium"
+          },
+          "beam_m": {
+            "value": 32,
+            "source": "Wingo Marine (AIS broadcast dimensions)",
+            "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+            "retrieved_at": "2026-12-27T10:30:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "D5PT8",
+            "source": "Wingo Marine (AIS)",
+            "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
+            "retrieved_at": "2026-12-27T10:30:00+01:00",
+            "confidence": "medium"
+          }
+        },
+        "photo": null,
+        "facts": [],
+        "research": {
+          "status": "auto",
+          "researched_at": null,
+          "missing": [],
+          "notes": "Created automatically from AIS data; awaiting research."
+        }
+      }
     }
   ],
   "recent_departures": [
@@ -990,8 +1132,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-27T10:15:00+01:00",
-      "last_attempt_at": "2026-12-27T10:15:00+01:00",
+      "fetched_at": "2026-12-27T10:30:00+01:00",
+      "last_attempt_at": "2026-12-27T10:30:00+01:00",
       "error": null,
       "summary": "42 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 31
@@ -1000,8 +1142,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-27T10:15:00+01:00",
-      "last_attempt_at": "2026-12-27T10:15:00+01:00",
+      "fetched_at": "2026-12-27T10:30:00+01:00",
+      "last_attempt_at": "2026-12-27T10:30:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1012,21 +1154,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-27T10:15:00+01:00",
-      "last_attempt_at": "2026-12-27T10:15:00+01:00",
+      "fetched_at": "2026-12-27T10:30:00+01:00",
+      "last_attempt_at": "2026-12-27T10:30:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "eta_changed",
-      "call_id": "MSC GRETA III|AH650A",
-      "name": "MSC GRETA III",
-      "from": "2026-12-28T06:30:00+01:00",
-      "to": "2026-12-30T06:30:00+01:00",
-      "observed": "2026-12-24T09:45:00+01:00"
-    },
     {
       "type": "departed",
       "call_id": "MSC VICTORIA|QX649E",
@@ -1094,11 +1228,34 @@
       "name": "GANDA",
       "at": "2026-12-27T11:30:00+01:00",
       "observed": "2026-12-27T10:15:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC MONICA CRISTINA|QX650E",
+      "name": "MSC MONICA CRISTINA",
+      "at": "2026-12-27T20:30:00+01:00",
+      "observed": "2026-12-27T10:30:00+01:00"
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [],
-  "research_needed": [],
-  "next_check_at": "2026-12-27T11:15:00+01:00",
+  "research_pending": [
+    {
+      "name": "MSC GRETA III",
+      "imo": "9415296",
+      "priority": "next_arrival"
+    }
+  ],
+  "research_needed": [
+    {
+      "name": "MSC GRETA III",
+      "imo": "9415296",
+      "call_id": "MSC GRETA III|AH650A",
+      "priority": "next_arrival",
+      "reasons": [
+        "profile holds only automatic AIS data"
+      ]
+    }
+  ],
+  "next_check_at": "2026-12-27T11:30:00+01:00",
   "stale_grace_minutes": 100
 }

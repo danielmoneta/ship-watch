@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T09:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 3,
-      "research_needed": [],
-      "errors": [
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-16T10:00:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5854,6 +5841,19 @@
       "events": 1,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-27T10:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 1,
+      "research_needed": [
+        "MSC GRETA III"
+      ],
+      "errors": []
     }
   ],
   "events": [
@@ -7447,6 +7447,13 @@
       "name": "GANDA",
       "at": "2026-12-27T11:30:00+01:00",
       "observed": "2026-12-27T10:15:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC MONICA CRISTINA|QX650E",
+      "name": "MSC MONICA CRISTINA",
+      "at": "2026-12-27T20:30:00+01:00",
+      "observed": "2026-12-27T10:30:00+01:00"
     }
   ]
 }
