@@ -1,20 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T17:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [
-        "MSC CAITLIN II",
-        "OCEAN LEADER"
-      ],
-      "errors": []
-    },
-    {
       "at": "2026-12-16T17:45:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5834,6 +5820,17 @@
     },
     {
       "at": "2026-12-27T16:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-27T17:15:00+01:00",
       "terminal_ok": true,
       "rows": 11,
       "berth": [
