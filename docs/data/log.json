@@ -1,19 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T23:00:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [
-        "OCEAN LEADER"
-      ],
-      "errors": []
-    },
-    {
       "at": "2026-12-16T23:15:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5827,6 +5814,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-27T23:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7443,6 +7441,14 @@
       "from": "IN ARRIVAL",
       "to": "ARRIVED",
       "observed": "2026-12-27T22:30:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MSC MONICA CRISTINA|QX650E",
+      "name": "MSC MONICA CRISTINA",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-27T23:45:00+01:00"
     }
   ]
 }
