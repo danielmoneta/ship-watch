@@ -13,7 +13,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -123,7 +123,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -236,7 +236,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -329,7 +329,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -436,31 +436,31 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-27T05:45:01+01:00",
+        "checked_at": "2026-12-27T06:15:01+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/256387000-ganda",
-        "fetched_at": "2026-12-27T05:15:01+01:00",
+        "fetched_at": "2026-12-27T06:15:01+01:00",
         "mmsi": "256387000",
         "imo": "9298129",
         "name": "GANDA",
-        "last_heard": "2026-12-27T04:11:52.000Z",
+        "last_heard": "2026-12-27T05:13:30.000Z",
         "position": {
-          "lat": 45.25967,
-          "lon": 14.43944,
-          "at": "2026-12-27T04:11:52.000Z",
+          "lat": 45.29142,
+          "lon": 14.43773,
+          "at": "2026-12-27T05:13:30.000Z",
           "status": "At anchor",
-          "speed_kn": 0
+          "speed_kn": 8.5
         },
-        "quay_distance_km": 6.81,
+        "quay_distance_km": 3.44,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -483,7 +483,7 @@
             "name": "Kostrena",
             "country": "Croatia",
             "arrived_at": "2026-12-27T01:56:52.000Z",
-            "departed_at": null
+            "departed_at": "2026-12-27T04:55:01.000Z"
           },
           {
             "locode": "TRTUZ",
@@ -537,7 +537,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -646,7 +646,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -754,7 +754,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -864,31 +864,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-27T05:45:01+01:00",
+        "checked_at": "2026-12-27T06:15:01+01:00",
         "found": false
       },
       "imo": "9932050",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-27T05:15:01+01:00",
+        "fetched_at": "2026-12-27T06:15:01+01:00",
         "mmsi": "636022448",
         "imo": "9932050",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-26T21:16:44.205Z",
+        "last_heard": "2026-12-27T05:14:12.000Z",
         "position": {
-          "lat": 40.8791,
-          "lon": 18.0488,
-          "at": "2026-12-26T21:45:54.000Z",
-          "status": null,
-          "speed_kn": null
+          "lat": 42.47466,
+          "lon": 15.97037,
+          "at": "2026-12-27T05:14:12.000Z",
+          "status": "Under way under engine power",
+          "speed_kn": 18.6
         },
-        "quay_distance_km": 573.44,
+        "quay_distance_km": 338.88,
         "at_quay": false,
         "destination_raw": "RIJEKA",
         "bound_for": {
@@ -957,16 +957,16 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-27T05:45:01+01:00",
+        "checked_at": "2026-12-27T06:15:01+01:00",
         "found": true,
         "mmsi": "249840000",
-        "distance_km": 1307,
+        "distance_km": 1288,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1058,7 +1058,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-27T05:45:01+01:00",
+      "last_seen": "2026-12-27T06:15:01+01:00",
       "listed": true
     },
     "CMA CGM ARGON|PHX050E19": {
