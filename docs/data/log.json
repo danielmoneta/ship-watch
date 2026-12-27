@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T16:15:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "CMA CGM ARGON"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-16T16:30:01+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5834,6 +5823,17 @@
     },
     {
       "at": "2026-12-27T15:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-27T15:30:01+01:00",
       "terminal_ok": true,
       "rows": 11,
       "berth": [
