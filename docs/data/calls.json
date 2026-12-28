@@ -13,7 +13,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -123,7 +123,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -236,7 +236,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -329,7 +329,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -436,7 +436,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -545,7 +545,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -653,7 +653,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -763,7 +763,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -871,12 +871,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T09:15:00+01:00",
+        "checked_at": "2026-12-28T09:30:00+01:00",
         "found": false
       },
       "imo": "9932050",
@@ -971,16 +971,16 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-28T09:15:00+01:00",
+        "checked_at": "2026-12-28T09:30:00+01:00",
         "found": true,
         "mmsi": "249840000",
-        "distance_km": 511,
+        "distance_km": 525,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1072,31 +1072,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T09:15:00+01:00",
+      "last_seen": "2026-12-28T09:30:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T09:15:00+01:00",
+        "checked_at": "2026-12-28T09:30:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-        "fetched_at": "2026-12-28T08:30:01+01:00",
+        "fetched_at": "2026-12-28T09:30:00+01:00",
         "mmsi": "636021356",
         "imo": "9415296",
         "name": "MSC GRETA III",
-        "last_heard": "2026-12-28T07:29:24.000Z",
+        "last_heard": "2026-12-28T08:29:24.000Z",
         "position": {
-          "lat": 45.20947,
-          "lon": 14.31109,
-          "at": "2026-12-28T07:29:24.000Z",
+          "lat": 45.25002,
+          "lon": 14.33116,
+          "at": "2026-12-28T08:29:24.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 7.9
+          "speed_kn": 0.2
         },
-        "quay_distance_km": 16.64,
+        "quay_distance_km": 12.4,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -1105,15 +1105,15 @@
           "country": "Croatia"
         },
         "destination_eta": "2026-12-28T09:30:00.000Z",
-        "previous_port": {
-          "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-26T01:03:31.000Z",
-          "departed_at": "2026-12-27T12:09:04.000Z",
-          "url": "https://shiptrail.io/port/sikop-koper"
-        },
+        "previous_port": null,
         "recent_calls": [
+          {
+            "locode": "HRMOD",
+            "name": "Moscenicka Draga",
+            "country": "Croatia",
+            "arrived_at": "2026-12-28T08:03:24.000Z",
+            "departed_at": null
+          },
           {
             "locode": "SIKOP",
             "name": "Koper",
@@ -1148,13 +1148,6 @@
             "country": "Malta",
             "arrived_at": "2026-12-18T18:43:08.000Z",
             "departed_at": "2026-12-19T06:21:08.000Z"
-          },
-          {
-            "locode": "ITGIT",
-            "name": "Gioia Tauro",
-            "country": "Italy",
-            "arrived_at": "2026-12-16T06:59:12.000Z",
-            "departed_at": "2026-12-18T00:41:02.000Z"
           }
         ],
         "particulars": {
@@ -1164,7 +1157,10 @@
           "registry": "Liberia",
           "portOfRegistry": "Monrovia"
         },
-        "still_in_port": null
+        "still_in_port": {
+          "locode": "HRMOD",
+          "name": "Moscenicka Draga"
+        }
       }
     },
     "CMA CGM ARGON|PHX050E19": {
