@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-17T21:20:39+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-17T21:30:01+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5838,6 +5829,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-28T19:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC GRETA III"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7500,6 +7502,14 @@
       "name": "MSC GRETA III",
       "at": "2026-12-28T17:15:00+01:00",
       "observed": "2026-12-28T17:15:00+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "from": "ARRIVED",
+      "to": "UNDER OPS",
+      "observed": "2026-12-28T19:30:00+01:00"
     }
   ]
 }
