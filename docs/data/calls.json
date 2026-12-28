@@ -13,7 +13,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -123,7 +123,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -236,7 +236,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -329,7 +329,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -436,7 +436,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -545,7 +545,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -653,7 +653,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -763,7 +763,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -871,12 +871,12 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T11:15:00+01:00",
+        "checked_at": "2026-12-28T11:30:00+01:00",
         "found": false
       },
       "imo": "9932050",
@@ -971,31 +971,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T11:15:00+01:00",
+        "checked_at": "2026-12-28T11:30:00+01:00",
         "found": false
       },
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-        "fetched_at": "2026-12-28T10:30:00+01:00",
+        "fetched_at": "2026-12-28T11:30:00+01:00",
         "mmsi": "636021356",
         "imo": "9415296",
         "name": "MSC GRETA III",
-        "last_heard": "2026-12-28T09:29:34.000Z",
+        "last_heard": "2026-12-28T10:29:24.000Z",
         "position": {
-          "lat": 45.2463,
-          "lon": 14.32363,
-          "at": "2026-12-28T09:29:34.000Z",
+          "lat": 45.2468,
+          "lon": 14.31551,
+          "at": "2026-12-28T10:29:24.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 0.4
+          "speed_kn": 2.9
         },
-        "quay_distance_km": 13.11,
+        "quay_distance_km": 13.58,
         "at_quay": false,
         "destination_raw": "HRRJK",
         "bound_for": {
@@ -1075,16 +1075,16 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-28T11:15:00+01:00",
+      "last_seen": "2026-12-28T11:30:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-28T11:15:00+01:00",
+        "checked_at": "2026-12-28T11:30:00+01:00",
         "found": true,
         "mmsi": "249840000",
-        "distance_km": 462,
+        "distance_km": 456,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
