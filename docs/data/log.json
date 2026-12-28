@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-17T19:45:00+01:00",
-      "terminal_ok": false,
-      "rows": null,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds",
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-17T20:15:00+01:00",
       "terminal_ok": false,
       "rows": null,
@@ -5843,6 +5831,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-28T17:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC GRETA III"
+      ],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7498,6 +7497,13 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-28T16:00:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "at": "2026-12-28T17:15:00+01:00",
+      "observed": "2026-12-28T17:15:00+01:00"
     }
   ]
 }
