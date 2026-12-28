@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-17T16:15:00+01:00",
-      "terminal_ok": false,
-      "rows": null,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "terminal: fetch failed: curl: (28) Connection timed out after 40002 milliseconds",
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-17T16:45:01+01:00",
       "terminal_ok": false,
       "rows": null,
@@ -5864,6 +5852,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-28T15:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7504,6 +7501,13 @@
       "from": "2026-12-29T14:30:00+01:00",
       "to": "2026-12-29T15:00:00+01:00",
       "observed": "2026-12-28T11:15:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC MONICA CRISTINA|QX650E",
+      "name": "MSC MONICA CRISTINA",
+      "at": "2026-12-28T15:30:00+01:00",
+      "observed": "2026-12-28T15:15:01+01:00"
     }
   ]
 }
