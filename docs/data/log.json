@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-17T06:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-17T06:45:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5813,6 +5804,17 @@
     },
     {
       "at": "2026-12-28T07:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-28T07:45:00+01:00",
       "terminal_ok": true,
       "rows": 11,
       "berth": [
