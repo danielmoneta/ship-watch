@@ -13,7 +13,7 @@
       "atd": "2026-12-19T18:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "imo": "9169043",
       "ais": {
@@ -123,7 +123,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -236,7 +236,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -329,7 +329,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -436,7 +436,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -545,7 +545,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -653,7 +653,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -763,7 +763,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -871,29 +871,29 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T10:45:00+01:00",
+        "checked_at": "2026-12-28T11:15:00+01:00",
         "found": false
       },
       "imo": "9932050",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/636022448-msc-monica-cristina",
-        "fetched_at": "2026-12-28T10:15:00+01:00",
+        "fetched_at": "2026-12-28T11:15:00+01:00",
         "mmsi": "636022448",
         "imo": "9932050",
         "name": "MSC MONICA CRISTINA",
-        "last_heard": "2026-12-28T09:11:54.000Z",
+        "last_heard": "2026-12-28T10:13:23.000Z",
         "position": {
-          "lat": 45.31921,
+          "lat": 45.31922,
           "lon": 14.45578,
-          "at": "2026-12-28T09:11:54.000Z",
+          "at": "2026-12-28T10:13:23.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 0
+          "speed_kn": 0.1
         },
         "quay_distance_km": 0.13,
         "at_quay": true,
@@ -958,107 +958,6 @@
         "still_in_port": null
       }
     },
-    "CMA CGM MONTE CRISTO|PHX090E19": {
-      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
-      "name": "CMA CGM MONTE CRISTO",
-      "shipper": "CMA",
-      "voyage_in": "PHX090E19",
-      "voyage_out": "PHX090E19",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-29T14:30:00+01:00",
-      "etd": "2026-12-30T06:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
-      "listed": true,
-      "imo": "1021051",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-28T10:45:00+01:00",
-        "found": true,
-        "mmsi": "249840000",
-        "distance_km": 483,
-        "nav": "Underway",
-        "destination_raw": "HRRJK",
-        "destination": {
-          "locode": "HRRJK",
-          "name": "Rijeka, Croatia"
-        },
-        "destination_kind": "ais_destination",
-        "berth_consistent": false,
-        "last_report": null
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-        "fetched_at": "2026-12-28T10:45:00+01:00",
-        "mmsi": "249840000",
-        "imo": "1021051",
-        "name": "CMA CGM MONTE CRISTO",
-        "last_heard": "2026-12-27T19:03:54.665Z",
-        "position": {
-          "lat": 38.2853,
-          "lon": 19.5826,
-          "at": "2026-12-27T19:14:15.000Z",
-          "status": null,
-          "speed_kn": null
-        },
-        "quay_distance_km": 889.79,
-        "at_quay": false,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-28T11:00:00.000Z",
-        "previous_port": {
-          "locode": "SGSIN",
-          "name": "Singapore",
-          "country": "Singapore",
-          "arrived_at": "2026-11-30T11:13:12.471Z",
-          "departed_at": "2026-12-01T09:24:16.279Z",
-          "url": "https://shiptrail.io/port/sgsin-singapore"
-        },
-        "recent_calls": [
-          {
-            "locode": "SGSIN",
-            "name": "Singapore",
-            "country": "Singapore",
-            "arrived_at": "2026-11-30T11:13:12.471Z",
-            "departed_at": "2026-12-01T09:24:16.279Z"
-          },
-          {
-            "locode": "CNSHK",
-            "name": "Shekou Pt",
-            "country": "China",
-            "arrived_at": "2026-11-25T05:40:51.000Z",
-            "departed_at": "2026-11-26T04:32:39.000Z"
-          },
-          {
-            "locode": "HKLAM",
-            "name": "Lamma Island",
-            "country": "Hong Kong SAR China",
-            "arrived_at": "2026-11-24T02:06:23.000Z",
-            "departed_at": "2026-11-25T00:26:38.000Z"
-          }
-        ],
-        "particulars": {
-          "built": "2026",
-          "grossTonnage": 155503,
-          "builder": "Dalian Shipbuilding Industry Company",
-          "operator": "CMA CGM",
-          "registry": "Malta",
-          "portOfRegistry": "Valletta",
-          "description": "container ship",
-          "yardNumber": "C16K-16"
-        },
-        "still_in_port": null
-      }
-    },
     "MSC GRETA III|AH650A": {
       "call_id": "MSC GRETA III|AH650A",
       "name": "MSC GRETA III",
@@ -1066,19 +965,19 @@
       "voyage_in": "AH650A",
       "voyage_out": "AH650A",
       "status": "IN ARRIVAL",
-      "eta": "2026-12-30T06:30:00+01:00",
-      "etd": "2026-12-31T06:30:00+01:00",
+      "eta": "2026-12-28T17:30:00+01:00",
+      "etd": "2026-12-29T14:30:00+01:00",
       "ata": null,
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T10:45:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T10:45:00+01:00",
+        "checked_at": "2026-12-28T11:15:00+01:00",
         "found": false
       },
       "trail": {
@@ -1161,6 +1060,107 @@
           "locode": "HRMOD",
           "name": "Moscenicka Draga"
         }
+      }
+    },
+    "CMA CGM MONTE CRISTO|PHX090E19": {
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "shipper": "CMA",
+      "voyage_in": "PHX090E19",
+      "voyage_out": "PHX090E19",
+      "status": "IN ARRIVAL",
+      "eta": "2026-12-29T15:00:00+01:00",
+      "etd": "2026-12-31T06:30:00+01:00",
+      "ata": null,
+      "atd": null,
+      "phase": "expected",
+      "first_seen": "2026-12-14T13:15:00+01:00",
+      "last_seen": "2026-12-28T11:15:00+01:00",
+      "listed": true,
+      "imo": "1021051",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+        "checked_at": "2026-12-28T11:15:00+01:00",
+        "found": true,
+        "mmsi": "249840000",
+        "distance_km": 462,
+        "nav": "Underway",
+        "destination_raw": "HRRJK",
+        "destination": {
+          "locode": "HRRJK",
+          "name": "Rijeka, Croatia"
+        },
+        "destination_kind": "ais_destination",
+        "berth_consistent": false,
+        "last_report": null
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+        "fetched_at": "2026-12-28T10:45:00+01:00",
+        "mmsi": "249840000",
+        "imo": "1021051",
+        "name": "CMA CGM MONTE CRISTO",
+        "last_heard": "2026-12-27T19:03:54.665Z",
+        "position": {
+          "lat": 38.2853,
+          "lon": 19.5826,
+          "at": "2026-12-27T19:14:15.000Z",
+          "status": null,
+          "speed_kn": null
+        },
+        "quay_distance_km": 889.79,
+        "at_quay": false,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-28T11:00:00.000Z",
+        "previous_port": {
+          "locode": "SGSIN",
+          "name": "Singapore",
+          "country": "Singapore",
+          "arrived_at": "2026-11-30T11:13:12.471Z",
+          "departed_at": "2026-12-01T09:24:16.279Z",
+          "url": "https://shiptrail.io/port/sgsin-singapore"
+        },
+        "recent_calls": [
+          {
+            "locode": "SGSIN",
+            "name": "Singapore",
+            "country": "Singapore",
+            "arrived_at": "2026-11-30T11:13:12.471Z",
+            "departed_at": "2026-12-01T09:24:16.279Z"
+          },
+          {
+            "locode": "CNSHK",
+            "name": "Shekou Pt",
+            "country": "China",
+            "arrived_at": "2026-11-25T05:40:51.000Z",
+            "departed_at": "2026-11-26T04:32:39.000Z"
+          },
+          {
+            "locode": "HKLAM",
+            "name": "Lamma Island",
+            "country": "Hong Kong SAR China",
+            "arrived_at": "2026-11-24T02:06:23.000Z",
+            "departed_at": "2026-11-25T00:26:38.000Z"
+          }
+        ],
+        "particulars": {
+          "built": "2026",
+          "grossTonnage": 155503,
+          "builder": "Dalian Shipbuilding Industry Company",
+          "operator": "CMA CGM",
+          "registry": "Malta",
+          "portOfRegistry": "Valletta",
+          "description": "container ship",
+          "yardNumber": "C16K-16"
+        },
+        "still_in_port": null
       }
     },
     "CMA CGM ARGON|PHX050E19": {

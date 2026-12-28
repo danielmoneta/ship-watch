@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-17T11:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-17T11:45:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5843,6 +5834,17 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-28T11:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC MONICA CRISTINA"
+      ],
+      "events": 2,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7467,6 +7469,22 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-27T23:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "from": "2026-12-30T06:30:00+01:00",
+      "to": "2026-12-28T17:30:00+01:00",
+      "observed": "2026-12-28T11:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "from": "2026-12-29T14:30:00+01:00",
+      "to": "2026-12-29T15:00:00+01:00",
+      "observed": "2026-12-28T11:15:00+01:00"
     }
   ]
 }
