@@ -1,115 +1,5 @@
 {
   "calls": {
-    "MSC CAITLIN II|AH649A": {
-      "call_id": "MSC CAITLIN II|AH649A",
-      "name": "MSC CAITLIN II",
-      "shipper": "MSC",
-      "voyage_in": "AH649A",
-      "voyage_out": "AH649A",
-      "status": "DEPARTED",
-      "eta": "2026-12-18T06:30:00+01:00",
-      "etd": "2026-12-19T10:30:00+01:00",
-      "ata": "2026-12-18T05:30:00+01:00",
-      "atd": "2026-12-19T18:30:00+01:00",
-      "phase": "departed",
-      "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
-      "listed": true,
-      "imo": "9169043",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-19T18:15:00+01:00",
-        "found": false
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
-        "fetched_at": "2026-12-19T18:15:00+01:00",
-        "mmsi": "636018323",
-        "imo": "9169043",
-        "name": "MSC CAITLIN II",
-        "last_heard": "2026-12-19T17:09:17.000Z",
-        "position": {
-          "lat": 45.31973,
-          "lon": 14.45366,
-          "at": "2026-12-19T17:09:17.000Z",
-          "status": "Moored",
-          "speed_kn": 0
-        },
-        "quay_distance_km": 0.07,
-        "at_quay": true,
-        "destination_raw": "SIKOP > HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-18T04:00:00.000Z",
-        "previous_port": {
-          "locode": "SIKOP",
-          "name": "Koper",
-          "country": "Slovenia",
-          "arrived_at": "2026-12-16T20:45:27.000Z",
-          "departed_at": "2026-12-17T13:31:12.000Z",
-          "url": "https://shiptrail.io/port/sikop-koper"
-        },
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-18T04:51:26.000Z",
-            "departed_at": null
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-16T20:45:27.000Z",
-            "departed_at": "2026-12-17T13:31:12.000Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-15T07:47:15.000Z",
-            "departed_at": "2026-12-16T20:09:27.000Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-11T21:44:58.000Z",
-            "departed_at": "2026-12-12T10:29:13.000Z"
-          },
-          {
-            "locode": "MTMLA",
-            "name": "Valletta",
-            "country": "Malta",
-            "arrived_at": "2026-12-11T20:45:18.000Z",
-            "departed_at": "2026-12-11T21:01:18.000Z"
-          },
-          {
-            "locode": "MTDIS",
-            "name": "Malta Freeport Distripark",
-            "country": "Malta",
-            "arrived_at": "2026-12-11T13:43:07.000Z",
-            "departed_at": "2026-12-11T17:30:57.000Z"
-          }
-        ],
-        "particulars": {
-          "built": "1998",
-          "grossTonnage": 25219,
-          "builder": "Howaldtswerke-Deutsche Werft",
-          "operator": "MSC Shipmanagement",
-          "registry": "Liberia",
-          "portOfRegistry": "Monrovia",
-          "yardNumber": "338"
-        },
-        "still_in_port": null
-      }
-    },
     "CINZIA A|BMS0R0E19": {
       "call_id": "CINZIA A|BMS0R0E19",
       "name": "CINZIA A",
@@ -123,7 +13,7 @@
       "atd": "2026-12-21T05:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T09:15:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -236,7 +126,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -329,7 +219,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -436,7 +326,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -545,7 +435,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -653,7 +543,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -763,7 +653,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -871,7 +761,7 @@
       "atd": "2026-12-28T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -971,13 +861,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-28T23:45:00+01:00",
+        "checked_at": "2026-12-29T00:00:00+01:00",
         "found": false
       },
       "trail": {
@@ -1079,13 +969,13 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-28T23:45:00+01:00",
+      "last_seen": "2026-12-29T00:00:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-        "checked_at": "2026-12-28T23:45:00+01:00",
+        "checked_at": "2026-12-29T00:00:00+01:00",
         "found": true,
         "mmsi": "249840000",
         "distance_km": 236,
@@ -1163,6 +1053,116 @@
           "portOfRegistry": "Valletta",
           "description": "container ship",
           "yardNumber": "C16K-16"
+        },
+        "still_in_port": null
+      }
+    },
+    "MSC CAITLIN II|AH649A": {
+      "call_id": "MSC CAITLIN II|AH649A",
+      "name": "MSC CAITLIN II",
+      "shipper": "MSC",
+      "voyage_in": "AH649A",
+      "voyage_out": "AH649A",
+      "status": "DEPARTED",
+      "eta": "2026-12-18T06:30:00+01:00",
+      "etd": "2026-12-19T10:30:00+01:00",
+      "ata": "2026-12-18T05:30:00+01:00",
+      "atd": "2026-12-19T18:30:00+01:00",
+      "phase": "departed",
+      "first_seen": "2026-12-14T09:15:01+01:00",
+      "last_seen": "2026-12-28T23:45:00+01:00",
+      "listed": false,
+      "imo": "9169043",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-19T18:15:00+01:00",
+        "found": false
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636018323-msc-caitlin-ii",
+        "fetched_at": "2026-12-19T18:15:00+01:00",
+        "mmsi": "636018323",
+        "imo": "9169043",
+        "name": "MSC CAITLIN II",
+        "last_heard": "2026-12-19T17:09:17.000Z",
+        "position": {
+          "lat": 45.31973,
+          "lon": 14.45366,
+          "at": "2026-12-19T17:09:17.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 0.07,
+        "at_quay": true,
+        "destination_raw": "SIKOP > HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-18T04:00:00.000Z",
+        "previous_port": {
+          "locode": "SIKOP",
+          "name": "Koper",
+          "country": "Slovenia",
+          "arrived_at": "2026-12-16T20:45:27.000Z",
+          "departed_at": "2026-12-17T13:31:12.000Z",
+          "url": "https://shiptrail.io/port/sikop-koper"
+        },
+        "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-18T04:51:26.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-16T20:45:27.000Z",
+            "departed_at": "2026-12-17T13:31:12.000Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-15T07:47:15.000Z",
+            "departed_at": "2026-12-16T20:09:27.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-11T21:44:58.000Z",
+            "departed_at": "2026-12-12T10:29:13.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-11T20:45:18.000Z",
+            "departed_at": "2026-12-11T21:01:18.000Z"
+          },
+          {
+            "locode": "MTDIS",
+            "name": "Malta Freeport Distripark",
+            "country": "Malta",
+            "arrived_at": "2026-12-11T13:43:07.000Z",
+            "departed_at": "2026-12-11T17:30:57.000Z"
+          }
+        ],
+        "particulars": {
+          "built": "1998",
+          "grossTonnage": 25219,
+          "builder": "Howaldtswerke-Deutsche Werft",
+          "operator": "MSC Shipmanagement",
+          "registry": "Liberia",
+          "portOfRegistry": "Monrovia",
+          "yardNumber": "338"
         },
         "still_in_port": null
       }
