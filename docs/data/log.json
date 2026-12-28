@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-17T21:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-17T21:45:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5838,6 +5829,17 @@
         "MSC GRETA III"
       ],
       "events": 1,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-28T19:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [
+        "MSC GRETA III"
+      ],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
