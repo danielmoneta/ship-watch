@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-18T07:15:01+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "MSC CAITLIN II"
-      ],
-      "events": 1,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-18T07:30:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5886,6 +5875,19 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-29T08:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "MSC GRETA III"
+      ],
+      "events": 3,
+      "research_needed": [
+        "CMA CGM SALAMANQUE"
+      ],
+      "errors": []
     }
   ],
   "events": [
@@ -7556,6 +7558,28 @@
       "from": "ARRIVED",
       "to": "UNDER OPS",
       "observed": "2026-12-28T19:30:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "from": "2026-12-29T15:00:00+01:00",
+      "to": "2026-12-29T16:00:00+01:00",
+      "observed": "2026-12-29T08:15:00+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "CMA CGM SALAMANQUE|BMS170E19",
+      "name": "CMA CGM SALAMANQUE",
+      "at": "2027-01-01T14:30:00+01:00",
+      "observed": "2026-12-29T08:15:00+01:00"
+    },
+    {
+      "type": "listed",
+      "call_id": "CONTSHIP IVY|250W",
+      "name": "CONTSHIP IVY",
+      "at": "2027-01-02T14:30:00+01:00",
+      "observed": "2026-12-29T08:15:00+01:00"
     }
   ]
 }
