@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-18T13:45:01+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "OCEAN LEADER",
-        "MSC CAITLIN II"
-      ],
-      "events": 3,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-18T13:51:43+01:00",
       "terminal_ok": false,
       "rows": null,
@@ -5870,6 +5858,17 @@
       "research_needed": [
         "CONTSHIP IVY"
       ],
+      "errors": []
+    },
+    {
+      "at": "2026-12-29T17:15:01+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "CMA CGM MONTE CRISTO"
+      ],
+      "events": 0,
+      "research_needed": [],
       "errors": []
     }
   ],

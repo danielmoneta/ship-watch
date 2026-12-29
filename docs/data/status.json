@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T17:00:00+01:00",
+  "generated_at": "2026-12-29T17:15:01+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=19.12.2026&to=19.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-29T17:00:00+01:00",
-    "last_attempt_at": "2026-12-29T17:00:00+01:00",
+    "fetched_at": "2026-12-29T17:15:01+01:00",
+    "last_attempt_at": "2026-12-29T17:15:01+01:00",
     "rows": 12,
     "error": null
   },
@@ -30,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-29T17:00:00+01:00",
+          "checked_at": "2026-12-29T17:15:01+01:00",
           "found": false
         },
         "trail": {
@@ -247,7 +247,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-29T17:00:00+01:00",
+        "checked_at": "2026-12-29T17:15:01+01:00",
         "found": false
       },
       "imo": "9961348",
@@ -445,10 +445,181 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-29T17:00:00+01:00",
+        "checked_at": "2026-12-29T17:15:01+01:00",
         "found": false
       },
-      "profile": null
+      "imo": "9371402",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+        "fetched_at": "2026-12-29T17:15:01+01:00",
+        "mmsi": "212267000",
+        "imo": "9371402",
+        "name": "CONTSHIP IVY",
+        "last_heard": "2026-12-29T16:11:37.000Z",
+        "position": {
+          "lat": 37.95473,
+          "lon": 23.58019,
+          "at": "2026-12-29T16:11:37.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 1114.74,
+        "at_quay": false,
+        "destination_raw": "GRPIR",
+        "bound_for": {
+          "locode": "GRPIR",
+          "name": "Piraeus",
+          "country": "Greece"
+        },
+        "destination_eta": "2026-12-24T12:00:00.000Z",
+        "previous_port": null,
+        "still_in_port": {
+          "locode": "GRPIR",
+          "name": "Piraeus"
+        },
+        "recent_calls": [
+          {
+            "locode": "GRPIR",
+            "name": "Piraeus",
+            "country": "Greece",
+            "arrived_at": "2026-12-28T21:55:25.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "GRPIR",
+            "name": "Piraeus",
+            "country": "Greece",
+            "arrived_at": "2026-12-24T12:17:32.000Z",
+            "departed_at": "2026-12-28T21:17:37.000Z"
+          },
+          {
+            "locode": "MACAS",
+            "name": "Casablanca",
+            "country": "Morocco",
+            "arrived_at": "2026-12-17T17:11:08.000Z",
+            "departed_at": "2026-12-18T18:43:03.000Z"
+          },
+          {
+            "locode": "MACAS",
+            "name": "Casablanca",
+            "country": "Morocco",
+            "arrived_at": "2026-12-17T14:48:49.000Z",
+            "departed_at": "2026-12-17T15:57:09.000Z"
+          },
+          {
+            "locode": "ESVLC",
+            "name": "Valencia",
+            "country": "Spain",
+            "arrived_at": "2026-12-14T04:57:19.000Z",
+            "departed_at": "2026-12-15T17:00:09.050Z"
+          },
+          {
+            "locode": "ESVLC",
+            "name": "Valencia",
+            "country": "Spain",
+            "arrived_at": "2026-12-10T10:12:06.000Z",
+            "departed_at": "2026-12-14T03:45:59.012Z"
+          }
+        ]
+      },
+      "profile": {
+        "imo": "9371402",
+        "name": "CONTSHIP IVY",
+        "aliases": [],
+        "mmsi": "212267000",
+        "fields": {
+          "type": {
+            "value": "Container ship",
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "high"
+          },
+          "flag": {
+            "value": "Cyprus",
+            "source": "Shiptrail (AIS); VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "high"
+          },
+          "year_built": {
+            "value": 2007,
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "high"
+          },
+          "length_m": {
+            "value": 140.42,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9371402",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "medium",
+            "note": "Shiptrail AIS shows 141 m (rounded)."
+          },
+          "beam_m": {
+            "value": 22.8,
+            "source": "VesselFinder",
+            "source_url": "https://www.vesselfinder.com/vessels/details/9371402",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "medium",
+            "note": "Shiptrail AIS broadcast shows 20 m, probably a rough crew entry."
+          },
+          "gross_tonnage": {
+            "value": 10965,
+            "source": "Shiptrail; VesselFinder",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "high"
+          },
+          "builder": {
+            "value": "Naval Gijón",
+            "source": "Shiptrail",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "medium"
+          },
+          "callsign": {
+            "value": "5BES4",
+            "source": "Shiptrail (AIS)",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "medium"
+          },
+          "former_names": {
+            "value": [
+              "Tongan"
+            ],
+            "source": "Shiptrail; Wikimedia Commons IMO category",
+            "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+            "retrieved_at": "2026-12-29T17:05:00+01:00",
+            "confidence": "medium"
+          }
+        },
+        "photo": {
+          "file": "data/photos/9371402.jpg",
+          "title": "Navire conteneur CONTSHIP IVY à Casablanca.jpg",
+          "author": "Farid mernissi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_name": "Wikimedia Commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_CONTSHIP_IVY_%C3%A0_Casablanca.jpg",
+          "taken": "2022-05-14",
+          "width": 4160,
+          "height": 3120,
+          "retrieved_at": "2026-12-29T17:02:06+01:00"
+        },
+        "facts": [],
+        "research": {
+          "status": "partial",
+          "researched_at": "2026-12-29T17:05:00+01:00",
+          "missing": [
+            "teu"
+          ],
+          "notes": "Identified by Shiptrail (IMO 9371402, MMSI 212267000) and the Commons IMO category, VesselFinder agrees. TEU only given as about 900 by one weak source (ship-photos.de), so not recorded. Deadweight sources disagree (12,508 vs 11,261 t), so omitted."
+        }
+      }
     }
   ],
   "recent_departures": [
@@ -1021,8 +1192,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-29T17:00:00+01:00",
-      "last_attempt_at": "2026-12-29T17:00:00+01:00",
+      "fetched_at": "2026-12-29T17:15:01+01:00",
+      "last_attempt_at": "2026-12-29T17:15:01+01:00",
       "error": null,
       "summary": "39 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 31
@@ -1031,8 +1202,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-29T17:00:00+01:00",
-      "last_attempt_at": "2026-12-29T17:00:00+01:00",
+      "fetched_at": "2026-12-29T17:15:01+01:00",
+      "last_attempt_at": "2026-12-29T17:15:01+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1043,8 +1214,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-29T17:00:00+01:00",
-      "last_attempt_at": "2026-12-29T17:00:00+01:00",
+      "fetched_at": "2026-12-29T17:15:01+01:00",
+      "last_attempt_at": "2026-12-29T17:15:01+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1126,24 +1297,8 @@
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [
-    {
-      "name": "CONTSHIP IVY",
-      "imo": null,
-      "priority": "next_arrival"
-    }
-  ],
-  "research_needed": [
-    {
-      "name": "CONTSHIP IVY",
-      "imo": null,
-      "call_id": "CONTSHIP IVY|250W",
-      "priority": "next_arrival",
-      "reasons": [
-        "unidentified: no IMO known for this name"
-      ]
-    }
-  ],
-  "next_check_at": "2026-12-29T18:00:00+01:00",
+  "research_pending": [],
+  "research_needed": [],
+  "next_check_at": "2026-12-29T18:15:01+01:00",
   "stale_grace_minutes": 100
 }
