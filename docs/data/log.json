@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-18T07:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "MSC CAITLIN II"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-18T07:45:01+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5887,6 +5876,17 @@
       "research_needed": [
         "CMA CGM SALAMANQUE"
       ],
+      "errors": []
+    },
+    {
+      "at": "2026-12-29T08:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [
+        "MSC GRETA III"
+      ],
+      "events": 0,
+      "research_needed": [],
       "errors": []
     }
   ],
