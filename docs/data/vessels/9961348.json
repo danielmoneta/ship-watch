@@ -1,0 +1,85 @@
+{
+  "imo": "9961348",
+  "name": "CMA CGM SALAMANQUE",
+  "aliases": [],
+  "mmsi": "249087000",
+  "fields": {
+    "flag": {
+      "value": "Malta",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail and web-search summaries of tracker listings agree"
+    },
+    "type": {
+      "value": "Container ship",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "medium"
+    },
+    "year_built": {
+      "value": 2024,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "high",
+      "note": "Shiptrail and web-search summary of tracker listings agree"
+    },
+    "length_m": {
+      "value": 205,
+      "source": "Shiptrail (AIS dimensions)",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "medium"
+    },
+    "beam_m": {
+      "value": 30,
+      "source": "Shiptrail (AIS dimensions)",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "medium"
+    },
+    "gross_tonnage": {
+      "value": 32245,
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "medium"
+    },
+    "builder": {
+      "value": "HD Hyundai Mipo",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "medium"
+    },
+    "operator": {
+      "value": "CMA CGM",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "9HA6102",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
+      "retrieved_at": "2026-12-29T08:20:00+01:00",
+      "confidence": "high",
+      "note": "Tradlinx lists the same call sign"
+    }
+  },
+  "photo": null,
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-29T08:20:00+01:00",
+    "missing": [
+      "teu",
+      "photo"
+    ],
+    "notes": "IMO confirmed by Shiptrail plus several tracker listings. TEU not found for this ship by name (sister series of 2,000 TEU LNG feeders from HD Hyundai Mipo), so omitted. No Commons photo."
+  }
+}
