@@ -1,20 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-18T12:30:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "OCEAN LEADER",
-        "MSC CAITLIN II"
-      ],
-      "events": 1,
-      "research_needed": [
-        "CMA CGM OSIRIS"
-      ],
-      "errors": []
-    },
-    {
       "at": "2026-12-18T12:45:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5882,6 +5868,15 @@
       "rows": 12,
       "berth": [],
       "events": 1,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-29T15:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [],
+      "events": 0,
       "research_needed": [],
       "errors": []
     }
