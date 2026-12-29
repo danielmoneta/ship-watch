@@ -1,21 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-18T16:00:01+01:00",
-      "terminal_ok": false,
-      "rows": null,
-      "berth": [
-        "OCEAN LEADER",
-        "MSC CAITLIN II"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": [
-        "terminal: fetch failed: curl: (28) Connection timed out after 40001 milliseconds",
-        "aiscatcher: HTTP 403"
-      ]
-    },
-    {
       "at": "2026-12-18T16:15:00+01:00",
       "terminal_ok": false,
       "rows": null,
@@ -5834,6 +5819,17 @@
     },
     {
       "at": "2026-12-29T19:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "CMA CGM MONTE CRISTO"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-29T19:45:01+01:00",
       "terminal_ok": true,
       "rows": 13,
       "berth": [
