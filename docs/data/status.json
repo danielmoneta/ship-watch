@@ -1,232 +1,237 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T16:45:01+01:00",
+  "generated_at": "2026-12-29T17:00:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=19.12.2026&to=19.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-29T16:45:01+01:00",
-    "last_attempt_at": "2026-12-29T16:45:01+01:00",
+    "fetched_at": "2026-12-29T17:00:00+01:00",
+    "last_attempt_at": "2026-12-29T17:00:00+01:00",
     "rows": 12,
     "error": null
   },
   "berth": {
-    "state": "empty",
-    "vessels": []
-  },
-  "upcoming": [
-    {
-      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
-      "name": "CMA CGM MONTE CRISTO",
-      "shipper": "CMA",
-      "voyage_in": "PHX090E19",
-      "voyage_out": "PHX090E19",
-      "status": "IN ARRIVAL",
-      "eta": "2026-12-29T16:00:00+01:00",
-      "etd": "2026-12-31T06:30:00+01:00",
-      "ata": null,
-      "atd": null,
-      "phase": "expected",
-      "imo": "1021051",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-29T16:45:01+01:00",
-        "found": false
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-        "fetched_at": "2026-12-29T16:45:01+01:00",
-        "mmsi": "249840000",
-        "imo": "1021051",
+    "state": "occupied",
+    "vessels": [
+      {
+        "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
         "name": "CMA CGM MONTE CRISTO",
-        "last_heard": "2026-12-29T15:42:05.000Z",
-        "position": {
-          "lat": 45.31929,
-          "lon": 14.45583,
-          "at": "2026-12-29T15:42:05.000Z",
-          "status": "Moored",
-          "speed_kn": 0
+        "shipper": "CMA",
+        "voyage_in": "PHX090E19",
+        "voyage_out": "PHX090E19",
+        "status": "ARRIVED",
+        "eta": "2026-12-29T16:00:00+01:00",
+        "etd": "2026-12-31T06:30:00+01:00",
+        "ata": "2026-12-29T16:45:00+01:00",
+        "atd": null,
+        "phase": "at_berth",
+        "imo": "1021051",
+        "ais": {
+          "source": "Wingo Marine",
+          "source_url": "https://wingo-marine.com/port/rijeka-2263",
+          "checked_at": "2026-12-29T17:00:00+01:00",
+          "found": false
         },
-        "quay_distance_km": 0.13,
-        "at_quay": true,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-29T12:00:00.000Z",
-        "previous_port": {
-          "locode": "SGSIN",
-          "name": "Singapore",
-          "country": "Singapore",
-          "arrived_at": "2026-11-30T11:13:12.471Z",
-          "departed_at": "2026-12-01T09:24:16.279Z",
-          "url": "https://shiptrail.io/port/sgsin-singapore"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-29T15:03:15.000Z",
-            "departed_at": null
+        "trail": {
+          "source": "Shiptrail",
+          "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+          "fetched_at": "2026-12-29T16:45:01+01:00",
+          "mmsi": "249840000",
+          "imo": "1021051",
+          "name": "CMA CGM MONTE CRISTO",
+          "last_heard": "2026-12-29T15:42:05.000Z",
+          "position": {
+            "lat": 45.31929,
+            "lon": 14.45583,
+            "at": "2026-12-29T15:42:05.000Z",
+            "status": "Moored",
+            "speed_kn": 0
           },
-          {
+          "quay_distance_km": 0.13,
+          "at_quay": true,
+          "destination_raw": "HRRJK",
+          "bound_for": {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia"
+          },
+          "destination_eta": "2026-12-29T12:00:00.000Z",
+          "previous_port": {
             "locode": "SGSIN",
             "name": "Singapore",
             "country": "Singapore",
             "arrived_at": "2026-11-30T11:13:12.471Z",
-            "departed_at": "2026-12-01T09:24:16.279Z"
+            "departed_at": "2026-12-01T09:24:16.279Z",
+            "url": "https://shiptrail.io/port/sgsin-singapore"
           },
-          {
-            "locode": "CNSHK",
-            "name": "Shekou Pt",
-            "country": "China",
-            "arrived_at": "2026-11-25T05:40:51.000Z",
-            "departed_at": "2026-11-26T04:32:39.000Z"
-          },
-          {
-            "locode": "HKLAM",
-            "name": "Lamma Island",
-            "country": "Hong Kong SAR China",
-            "arrived_at": "2026-11-24T02:06:23.000Z",
-            "departed_at": "2026-11-25T00:26:38.000Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Singapore",
-          "locode": "SGSIN",
-          "country": "Singapore",
-          "arrived_at": "2026-11-30T12:13:12+01:00",
-          "departed_at": "2026-12-01T10:24:16+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-          "retrieved_at": "2026-12-29T16:45:01+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": {
-        "imo": "1021051",
-        "name": "CMA CGM MONTE CRISTO",
-        "aliases": [],
-        "mmsi": "249840000",
-        "fields": {
-          "flag": {
-            "value": "Malta",
-            "source": "Shiptrail; Wingo Marine (AIS); Maritime Executive",
+          "still_in_port": null,
+          "recent_calls": [
+            {
+              "locode": "HRKOS",
+              "name": "Kostrena",
+              "country": "Croatia",
+              "arrived_at": "2026-12-29T15:03:15.000Z",
+              "departed_at": null
+            },
+            {
+              "locode": "SGSIN",
+              "name": "Singapore",
+              "country": "Singapore",
+              "arrived_at": "2026-11-30T11:13:12.471Z",
+              "departed_at": "2026-12-01T09:24:16.279Z"
+            },
+            {
+              "locode": "CNSHK",
+              "name": "Shekou Pt",
+              "country": "China",
+              "arrived_at": "2026-11-25T05:40:51.000Z",
+              "departed_at": "2026-11-26T04:32:39.000Z"
+            },
+            {
+              "locode": "HKLAM",
+              "name": "Lamma Island",
+              "country": "Hong Kong SAR China",
+              "arrived_at": "2026-11-24T02:06:23.000Z",
+              "departed_at": "2026-11-25T00:26:38.000Z"
+            }
+          ]
+        },
+        "voyage": {
+          "previous_port": {
+            "name": "Singapore",
+            "locode": "SGSIN",
+            "country": "Singapore",
+            "arrived_at": "2026-11-30T12:13:12+01:00",
+            "departed_at": "2026-12-01T10:24:16+01:00",
+            "kind": "actual",
+            "source": "Shiptrail (AIS port-call history)",
             "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "length_m": {
-            "value": 366,
-            "source": "Shiptrail; press reports (gCaptain)",
-            "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "beam_m": {
-            "value": 51,
-            "source": "Shiptrail; press reports (gCaptain)",
-            "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "callsign": {
-            "value": "9HA6402",
-            "source": "Wingo Marine (AIS)",
-            "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
-            "retrieved_at": "2026-12-26T10:45:00+01:00",
+            "retrieved_at": "2026-12-29T16:45:01+01:00",
+            "auto": true,
             "confidence": "medium"
-          },
-          "type": {
-            "value": "Container ship",
-            "source": "Shiptrail; Bureau Veritas",
-            "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "year_built": {
-            "value": 2026,
-            "source": "Bureau Veritas / CMA CGM (naming 21 Jan 2026, Tianjin)",
-            "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "medium",
-            "note": "Shipnext lists 2025; delivery and naming reported January 2026."
-          },
-          "teu": {
-            "value": 16204,
-            "source": "CMA CGM / gCaptain (maximum capacity, ~1,000 reefer plugs)",
-            "source_url": "https://gcaptain.com/cma-cgm-reaches-400-vessel-milestone-with-delivery-of-methanol-powered-containership/",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "medium"
-          },
-          "deadweight_t": {
-            "value": 156100,
-            "source": "Maritime Executive",
-            "source_url": "https://maritime-executive.com/article/cma-cgm-on-track-with-growth-as-it-puts-400th-owned-ship-in-service",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "low",
-            "note": "Single source; not corroborated."
-          },
-          "builder": {
-            "value": "Dalian Shipbuilding Industry Co. (DSIC), Tianjin",
-            "source": "Bureau Veritas",
-            "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "class": {
-            "value": "Bureau Veritas",
-            "source": "Bureau Veritas",
-            "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "operator": {
-            "value": "CMA CGM",
-            "source": "CMA CGM / Bureau Veritas",
-            "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
-          },
-          "owner": {
-            "value": "CMA CGM",
-            "source": "CMA CGM (400th owned vessel announcement)",
-            "source_url": "https://gcaptain.com/cma-cgm-reaches-400-vessel-milestone-with-delivery-of-methanol-powered-containership/",
-            "retrieved_at": "2026-12-26T10:50:00+01:00",
-            "confidence": "high"
           }
         },
-        "photo": null,
-        "facts": [
-          {
-            "text": "Delivered in January 2026 as CMA CGM's 400th owned ship and the first of a six-ship series of methanol dual-fuel container ships.",
-            "source": "gCaptain; Bureau Veritas",
-            "source_url": "https://gcaptain.com/cma-cgm-reaches-400-vessel-milestone-with-delivery-of-methanol-powered-containership/",
-            "confidence": "high"
-          }
-        ],
-        "research": {
-          "status": "partial",
-          "researched_at": "2026-12-26T10:50:00+01:00",
-          "missing": [
-            "gross_tonnage",
-            "photo"
+        "profile": {
+          "imo": "1021051",
+          "name": "CMA CGM MONTE CRISTO",
+          "aliases": [],
+          "mmsi": "249840000",
+          "fields": {
+            "flag": {
+              "value": "Malta",
+              "source": "Shiptrail; Wingo Marine (AIS); Maritime Executive",
+              "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "length_m": {
+              "value": 366,
+              "source": "Shiptrail; press reports (gCaptain)",
+              "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "beam_m": {
+              "value": 51,
+              "source": "Shiptrail; press reports (gCaptain)",
+              "source_url": "https://shiptrail.io/vessel/249840000-cma-cgm-monte-cristo",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "callsign": {
+              "value": "9HA6402",
+              "source": "Wingo Marine (AIS)",
+              "source_url": "https://wingo-marine.com/ship/cma-cgm-monte-cristo-249840000",
+              "retrieved_at": "2026-12-26T10:45:00+01:00",
+              "confidence": "medium"
+            },
+            "type": {
+              "value": "Container ship",
+              "source": "Shiptrail; Bureau Veritas",
+              "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "year_built": {
+              "value": 2026,
+              "source": "Bureau Veritas / CMA CGM (naming 21 Jan 2026, Tianjin)",
+              "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "medium",
+              "note": "Shipnext lists 2025; delivery and naming reported January 2026."
+            },
+            "teu": {
+              "value": 16204,
+              "source": "CMA CGM / gCaptain (maximum capacity, ~1,000 reefer plugs)",
+              "source_url": "https://gcaptain.com/cma-cgm-reaches-400-vessel-milestone-with-delivery-of-methanol-powered-containership/",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "medium"
+            },
+            "deadweight_t": {
+              "value": 156100,
+              "source": "Maritime Executive",
+              "source_url": "https://maritime-executive.com/article/cma-cgm-on-track-with-growth-as-it-puts-400th-owned-ship-in-service",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "low",
+              "note": "Single source; not corroborated."
+            },
+            "builder": {
+              "value": "Dalian Shipbuilding Industry Co. (DSIC), Tianjin",
+              "source": "Bureau Veritas",
+              "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "class": {
+              "value": "Bureau Veritas",
+              "source": "Bureau Veritas",
+              "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "operator": {
+              "value": "CMA CGM",
+              "source": "CMA CGM / Bureau Veritas",
+              "source_url": "https://marine-offshore.bureauveritas.com/newsroom/bureau-veritas-classed-cma-cgm-monte-cristo-first-15000-teu-methanol-dual-fuel-container",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            },
+            "owner": {
+              "value": "CMA CGM",
+              "source": "CMA CGM (400th owned vessel announcement)",
+              "source_url": "https://gcaptain.com/cma-cgm-reaches-400-vessel-milestone-with-delivery-of-methanol-powered-containership/",
+              "retrieved_at": "2026-12-26T10:50:00+01:00",
+              "confidence": "high"
+            }
+          },
+          "photo": null,
+          "facts": [
+            {
+              "text": "Delivered in January 2026 as CMA CGM's 400th owned ship and the first of a six-ship series of methanol dual-fuel container ships.",
+              "source": "gCaptain; Bureau Veritas",
+              "source_url": "https://gcaptain.com/cma-cgm-reaches-400-vessel-milestone-with-delivery-of-methanol-powered-containership/",
+              "confidence": "high"
+            }
           ],
-          "notes": "Shiptrail has no particulars; Commons has no image for this IMO or name. Bureau Veritas/Marine Insight pages not fetchable, used search summaries."
+          "research": {
+            "status": "partial",
+            "researched_at": "2026-12-26T10:50:00+01:00",
+            "missing": [
+              "gross_tonnage",
+              "photo"
+            ],
+            "notes": "Shiptrail has no particulars; Commons has no image for this IMO or name. Bureau Veritas/Marine Insight pages not fetchable, used search summaries."
+          }
+        },
+        "corroboration": {
+          "level": "ais_consistent",
+          "note": "AIS position 130 m from the Brajdica quay, Moored (Shiptrail)."
         }
       }
-    },
+    ]
+  },
+  "upcoming": [
     {
       "call_id": "CMA CGM SALAMANQUE|BMS170E19",
       "name": "CMA CGM SALAMANQUE",
@@ -242,7 +247,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-29T16:45:01+01:00",
+        "checked_at": "2026-12-29T17:00:00+01:00",
         "found": false
       },
       "imo": "9961348",
@@ -437,6 +442,12 @@
       "ata": null,
       "atd": null,
       "phase": "expected",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-29T17:00:00+01:00",
+        "found": false
+      },
       "profile": null
     }
   ],
@@ -1010,18 +1021,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-29T16:45:01+01:00",
-      "last_attempt_at": "2026-12-29T16:45:01+01:00",
+      "fetched_at": "2026-12-29T17:00:00+01:00",
+      "last_attempt_at": "2026-12-29T17:00:00+01:00",
       "error": null,
       "summary": "39 vessels reported within 15 km in the last 24 hours",
-      "vessels_listed": 30
+      "vessels_listed": 31
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-29T16:45:01+01:00",
-      "last_attempt_at": "2026-12-29T16:45:01+01:00",
+      "fetched_at": "2026-12-29T17:00:00+01:00",
+      "last_attempt_at": "2026-12-29T17:00:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1032,21 +1043,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-29T16:45:01+01:00",
-      "last_attempt_at": "2026-12-29T16:45:01+01:00",
+      "fetched_at": "2026-12-29T17:00:00+01:00",
+      "last_attempt_at": "2026-12-29T17:00:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "eta_changed",
-      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
-      "name": "CMA CGM MONTE CRISTO",
-      "from": "2026-12-29T14:30:00+01:00",
-      "to": "2026-12-29T15:00:00+01:00",
-      "observed": "2026-12-28T11:15:00+01:00"
-    },
     {
       "type": "departed",
       "call_id": "MSC MONICA CRISTINA|QX650E",
@@ -1113,11 +1116,34 @@
       "from": "COMPLETE",
       "to": "DEPARTED",
       "observed": "2026-12-29T15:30:00+01:00"
+    },
+    {
+      "type": "arrived",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "at": "2026-12-29T16:45:00+01:00",
+      "observed": "2026-12-29T17:00:00+01:00"
     }
   ],
   "stale_after_hours": 3,
-  "research_pending": [],
-  "research_needed": [],
-  "next_check_at": "2026-12-29T17:45:01+01:00",
+  "research_pending": [
+    {
+      "name": "CONTSHIP IVY",
+      "imo": null,
+      "priority": "next_arrival"
+    }
+  ],
+  "research_needed": [
+    {
+      "name": "CONTSHIP IVY",
+      "imo": null,
+      "call_id": "CONTSHIP IVY|250W",
+      "priority": "next_arrival",
+      "reasons": [
+        "unidentified: no IMO known for this name"
+      ]
+    }
+  ],
+  "next_check_at": "2026-12-29T18:00:00+01:00",
   "stale_grace_minutes": 100
 }
