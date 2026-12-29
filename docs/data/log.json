@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-18T12:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "MSC CAITLIN II"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-18T12:15:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5888,6 +5877,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-29T15:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7580,6 +7578,13 @@
       "name": "CONTSHIP IVY",
       "at": "2027-01-02T14:30:00+01:00",
       "observed": "2026-12-29T08:15:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "at": "2026-12-29T15:00:00+01:00",
+      "observed": "2026-12-29T15:15:00+01:00"
     }
   ]
 }

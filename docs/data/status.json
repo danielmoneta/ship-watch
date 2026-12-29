@@ -1,223 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T14:45:00+01:00",
+  "generated_at": "2026-12-29T15:15:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=19.12.2026&to=19.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-29T14:45:00+01:00",
-    "last_attempt_at": "2026-12-29T14:45:00+01:00",
+    "fetched_at": "2026-12-29T15:15:00+01:00",
+    "last_attempt_at": "2026-12-29T15:15:00+01:00",
     "rows": 12,
     "error": null
   },
   "berth": {
-    "state": "occupied",
-    "vessels": [
-      {
-        "call_id": "MSC GRETA III|AH650A",
-        "name": "MSC GRETA III",
-        "shipper": "MSC",
-        "voyage_in": "AH650A",
-        "voyage_out": "AH650A",
-        "status": "UNDER OPS",
-        "eta": "2026-12-28T17:30:00+01:00",
-        "etd": "2026-12-29T14:30:00+01:00",
-        "ata": "2026-12-28T17:15:00+01:00",
-        "atd": null,
-        "phase": "at_berth",
-        "imo": "9415296",
-        "ais": {
-          "source": "Wingo Marine",
-          "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-29T14:45:00+01:00",
-          "found": false
-        },
-        "trail": {
-          "source": "Shiptrail",
-          "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-          "fetched_at": "2026-12-29T14:30:01+01:00",
-          "mmsi": "636021356",
-          "imo": "9415296",
-          "name": "MSC GRETA III",
-          "last_heard": "2026-12-29T13:27:14.000Z",
-          "position": {
-            "lat": 45.31965,
-            "lon": 14.45397,
-            "at": "2026-12-29T13:27:14.000Z",
-            "status": "Moored",
-            "speed_kn": 0
-          },
-          "quay_distance_km": 0.06,
-          "at_quay": true,
-          "destination_raw": "HRRJK",
-          "bound_for": {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia"
-          },
-          "destination_eta": "2026-12-28T09:30:00.000Z",
-          "previous_port": {
-            "locode": "HRMOD",
-            "name": "Moscenicka Draga",
-            "country": "Croatia",
-            "arrived_at": "2026-12-28T08:03:24.000Z",
-            "departed_at": "2026-12-28T10:31:34.000Z",
-            "url": "https://shiptrail.io/port/hrmod-moscenicka-draga"
-          },
-          "still_in_port": null,
-          "recent_calls": [
-            {
-              "locode": "HRKOS",
-              "name": "Kostrena",
-              "country": "Croatia",
-              "arrived_at": "2026-12-28T15:49:37.000Z",
-              "departed_at": null
-            },
-            {
-              "locode": "HRRJK",
-              "name": "Rijeka",
-              "country": "Croatia",
-              "arrived_at": "2026-12-28T11:37:13.000Z",
-              "departed_at": "2026-12-28T14:41:08.000Z"
-            },
-            {
-              "locode": "HRMOD",
-              "name": "Moscenicka Draga",
-              "country": "Croatia",
-              "arrived_at": "2026-12-28T08:03:24.000Z",
-              "departed_at": "2026-12-28T10:31:34.000Z"
-            },
-            {
-              "locode": "SIKOP",
-              "name": "Koper",
-              "country": "Slovenia",
-              "arrived_at": "2026-12-26T01:03:31.000Z",
-              "departed_at": "2026-12-27T12:09:04.000Z"
-            },
-            {
-              "locode": "SIKOP",
-              "name": "Koper",
-              "country": "Slovenia",
-              "arrived_at": "2026-12-22T23:43:00.000Z",
-              "departed_at": "2026-12-26T00:21:25.000Z"
-            },
-            {
-              "locode": "MTMLA",
-              "name": "Valletta",
-              "country": "Malta",
-              "arrived_at": "2026-12-19T16:01:08.000Z",
-              "departed_at": "2026-12-20T05:35:29.000Z"
-            }
-          ]
-        },
-        "voyage": {
-          "previous_port": {
-            "name": "Moscenicka Draga",
-            "locode": "HRMOD",
-            "country": "Croatia",
-            "arrived_at": "2026-12-28T09:03:24+01:00",
-            "departed_at": "2026-12-28T11:31:34+01:00",
-            "kind": "actual",
-            "source": "Shiptrail (AIS port-call history)",
-            "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-            "retrieved_at": "2026-12-29T14:30:01+01:00",
-            "auto": true,
-            "confidence": "medium"
-          }
-        },
-        "profile": {
-          "imo": "9415296",
-          "name": "MSC GRETA III",
-          "aliases": [],
-          "mmsi": "636021356",
-          "fields": {
-            "flag": {
-              "value": "Liberia",
-              "source": "Shiptrail + Wingo Marine (AIS)",
-              "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-              "retrieved_at": "2026-12-27T10:35:00+01:00",
-              "confidence": "high"
-            },
-            "length_m": {
-              "value": 211,
-              "source": "Wingo Marine (AIS broadcast dimensions)",
-              "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
-              "retrieved_at": "2026-12-27T10:30:00+01:00",
-              "confidence": "medium"
-            },
-            "beam_m": {
-              "value": 32,
-              "source": "Wingo Marine (AIS broadcast dimensions)",
-              "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
-              "retrieved_at": "2026-12-27T10:30:00+01:00",
-              "confidence": "medium"
-            },
-            "callsign": {
-              "value": "D5PT8",
-              "source": "Wingo Marine (AIS)",
-              "source_url": "https://wingo-marine.com/ship/msc-greta-iii-636021356",
-              "retrieved_at": "2026-12-27T10:30:00+01:00",
-              "confidence": "medium"
-            },
-            "type": {
-              "value": "Container ship",
-              "source": "Shiptrail / Flexport Atlas",
-              "source_url": "https://atlas.flexport.com/vessel/imo:9415296/mmsi:636021356/name:msc-greta-iii",
-              "retrieved_at": "2026-12-27T10:35:00+01:00",
-              "confidence": "medium"
-            },
-            "year_built": {
-              "value": 2008,
-              "source": "Shiptrail + Flexport Atlas",
-              "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-              "retrieved_at": "2026-12-27T10:35:00+01:00",
-              "confidence": "high"
-            },
-            "gross_tonnage": {
-              "value": 32269,
-              "source": "Shiptrail + VesselFinder",
-              "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-              "retrieved_at": "2026-12-27T10:35:00+01:00",
-              "confidence": "high"
-            },
-            "builder": {
-              "value": "Gdańsk Shipyard",
-              "source": "Shiptrail (Flexport Atlas lists build country Poland)",
-              "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
-              "retrieved_at": "2026-12-27T10:35:00+01:00",
-              "confidence": "medium"
-            },
-            "teu": {
-              "value": 2732,
-              "source": "Flexport Atlas",
-              "source_url": "https://atlas.flexport.com/vessel/imo:9415296/mmsi:636021356/name:msc-greta-iii",
-              "retrieved_at": "2026-12-27T10:35:00+01:00",
-              "confidence": "low",
-              "note": "Single source; not confirmed by class society or operator."
-            }
-          },
-          "photo": null,
-          "facts": [],
-          "research": {
-            "status": "partial",
-            "researched_at": "2026-12-27T10:35:00+01:00",
-            "missing": [
-              "photo",
-              "deadweight_t",
-              "operator",
-              "owner",
-              "class"
-            ],
-            "notes": "Shiptrail particulars plus Flexport Atlas. No Commons photo found. TEU single-sourced."
-          }
-        },
-        "corroboration": {
-          "level": "ais_consistent",
-          "note": "AIS position 60 m from the Brajdica quay, Moored (Shiptrail)."
-        }
-      }
-    ]
+    "state": "empty",
+    "vessels": []
   },
   "upcoming": [
     {
@@ -236,7 +32,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-29T14:45:00+01:00",
+        "checked_at": "2026-12-29T15:15:00+01:00",
         "found": false
       },
       "trail": {
@@ -439,7 +235,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-29T14:45:00+01:00",
+        "checked_at": "2026-12-29T15:15:00+01:00",
         "found": false
       },
       "imo": "9961348",
@@ -638,6 +434,120 @@
     }
   ],
   "recent_departures": [
+    {
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "shipper": "MSC",
+      "voyage_in": "AH650A",
+      "voyage_out": "AH650A",
+      "status": "COMPLETE",
+      "eta": "2026-12-28T17:30:00+01:00",
+      "etd": "2026-12-29T14:30:00+01:00",
+      "ata": "2026-12-28T17:15:00+01:00",
+      "atd": "2026-12-29T15:00:00+01:00",
+      "phase": "departed",
+      "imo": "9415296",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-29T14:45:00+01:00",
+        "found": false
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
+        "fetched_at": "2026-12-29T14:30:01+01:00",
+        "mmsi": "636021356",
+        "imo": "9415296",
+        "name": "MSC GRETA III",
+        "last_heard": "2026-12-29T13:27:14.000Z",
+        "position": {
+          "lat": 45.31965,
+          "lon": 14.45397,
+          "at": "2026-12-29T13:27:14.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 0.06,
+        "at_quay": true,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-28T09:30:00.000Z",
+        "previous_port": {
+          "locode": "HRMOD",
+          "name": "Moscenicka Draga",
+          "country": "Croatia",
+          "arrived_at": "2026-12-28T08:03:24.000Z",
+          "departed_at": "2026-12-28T10:31:34.000Z",
+          "url": "https://shiptrail.io/port/hrmod-moscenicka-draga"
+        },
+        "still_in_port": null,
+        "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-28T15:49:37.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia",
+            "arrived_at": "2026-12-28T11:37:13.000Z",
+            "departed_at": "2026-12-28T14:41:08.000Z"
+          },
+          {
+            "locode": "HRMOD",
+            "name": "Moscenicka Draga",
+            "country": "Croatia",
+            "arrived_at": "2026-12-28T08:03:24.000Z",
+            "departed_at": "2026-12-28T10:31:34.000Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-26T01:03:31.000Z",
+            "departed_at": "2026-12-27T12:09:04.000Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-22T23:43:00.000Z",
+            "departed_at": "2026-12-26T00:21:25.000Z"
+          },
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-19T16:01:08.000Z",
+            "departed_at": "2026-12-20T05:35:29.000Z"
+          }
+        ]
+      },
+      "voyage": {
+        "previous_port": {
+          "name": "Moscenicka Draga",
+          "locode": "HRMOD",
+          "country": "Croatia",
+          "arrived_at": "2026-12-28T09:03:24+01:00",
+          "departed_at": "2026-12-28T11:31:34+01:00",
+          "kind": "actual",
+          "source": "Shiptrail (AIS port-call history)",
+          "source_url": "https://shiptrail.io/vessel/636021356-msc-greta-iii",
+          "retrieved_at": "2026-12-29T14:30:01+01:00",
+          "auto": true,
+          "confidence": "medium"
+        }
+      },
+      "profile": null
+    },
     {
       "call_id": "MSC MONICA CRISTINA|QX650E",
       "name": "MSC MONICA CRISTINA",
@@ -1086,120 +996,6 @@
         }
       },
       "profile": null
-    },
-    {
-      "call_id": "SC MEDFORD|155W",
-      "name": "SC MEDFORD",
-      "shipper": "COS",
-      "voyage_in": "155W",
-      "voyage_out": "155E",
-      "status": "DEPARTED",
-      "eta": "2026-12-22T22:30:00+01:00",
-      "etd": "2026-12-23T14:30:00+01:00",
-      "ata": "2026-12-22T22:10:00+01:00",
-      "atd": "2026-12-23T12:45:00+01:00",
-      "phase": "departed",
-      "imo": "9275103",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T11:15:01+01:00",
-        "found": false
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-23T11:15:01+01:00",
-        "mmsi": "636020667",
-        "imo": "9275103",
-        "name": "SC MEDFORD",
-        "last_heard": "2026-12-23T10:04:11.000Z",
-        "position": {
-          "lat": 45.31982,
-          "lon": 14.45334,
-          "at": "2026-12-23T10:04:11.000Z",
-          "status": "Moored",
-          "speed_kn": 0
-        },
-        "quay_distance_km": 0.09,
-        "at_quay": true,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-20T14:00:00.000Z",
-        "previous_port": {
-          "locode": "GRPIR",
-          "name": "Piraeus",
-          "country": "Greece",
-          "arrived_at": "2026-12-15T22:03:03.000Z",
-          "departed_at": "2026-12-17T05:02:18.377Z",
-          "url": "https://shiptrail.io/port/grpir-piraeus"
-        },
-        "still_in_port": null,
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-22T20:47:08.000Z",
-            "departed_at": null
-          },
-          {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia",
-            "arrived_at": "2026-12-20T12:32:08.000Z",
-            "departed_at": "2026-12-22T19:33:08.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-12-15T22:03:03.000Z",
-            "departed_at": "2026-12-17T05:02:18.377Z"
-          },
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-12T04:40:54.000Z",
-            "departed_at": "2026-12-13T01:49:15.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-12-08T02:35:49.000Z",
-            "departed_at": "2026-12-09T05:05:21.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-12-08T00:45:08.491Z",
-            "departed_at": "2026-12-08T02:01:59.000Z"
-          }
-        ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Piraeus",
-          "locode": "GRPIR",
-          "country": "Greece",
-          "arrived_at": "2026-12-15T23:03:03+01:00",
-          "departed_at": "2026-12-17T06:02:18+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-          "retrieved_at": "2026-12-23T11:15:01+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
-      },
-      "profile": null
     }
   ],
   "ais": {
@@ -1207,18 +1003,18 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-29T14:45:00+01:00",
-      "last_attempt_at": "2026-12-29T14:45:00+01:00",
+      "fetched_at": "2026-12-29T15:15:00+01:00",
+      "last_attempt_at": "2026-12-29T15:15:00+01:00",
       "error": null,
-      "summary": "43 vessels reported within 15 km in the last 24 hours",
-      "vessels_listed": 28
+      "summary": "41 vessels reported within 15 km in the last 24 hours",
+      "vessels_listed": 29
     },
     "aiscatcher": {
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-29T14:45:00+01:00",
-      "last_attempt_at": "2026-12-29T14:45:00+01:00",
+      "fetched_at": "2026-12-29T15:15:00+01:00",
+      "last_attempt_at": "2026-12-29T15:15:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1229,21 +1025,13 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-29T14:45:00+01:00",
-      "last_attempt_at": "2026-12-29T14:45:00+01:00",
+      "fetched_at": "2026-12-29T15:15:00+01:00",
+      "last_attempt_at": "2026-12-29T15:15:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
   },
   "last_events": [
-    {
-      "type": "status_changed",
-      "call_id": "MSC MONICA CRISTINA|QX650E",
-      "name": "MSC MONICA CRISTINA",
-      "from": "ARRIVED",
-      "to": "UNDER OPS",
-      "observed": "2026-12-27T23:45:00+01:00"
-    },
     {
       "type": "eta_changed",
       "call_id": "MSC GRETA III|AH650A",
@@ -1311,11 +1099,18 @@
       "name": "CONTSHIP IVY",
       "at": "2027-01-02T14:30:00+01:00",
       "observed": "2026-12-29T08:15:00+01:00"
+    },
+    {
+      "type": "departed",
+      "call_id": "MSC GRETA III|AH650A",
+      "name": "MSC GRETA III",
+      "at": "2026-12-29T15:00:00+01:00",
+      "observed": "2026-12-29T15:15:00+01:00"
     }
   ],
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-29T15:45:00+01:00",
+  "next_check_at": "2026-12-29T16:15:00+01:00",
   "stale_grace_minutes": 100
 }
