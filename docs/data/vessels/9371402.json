@@ -1,0 +1,97 @@
+{
+  "imo": "9371402",
+  "name": "CONTSHIP IVY",
+  "aliases": [],
+  "mmsi": "212267000",
+  "fields": {
+    "type": {
+      "value": "Container ship",
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "high"
+    },
+    "flag": {
+      "value": "Cyprus",
+      "source": "Shiptrail (AIS); VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "high"
+    },
+    "year_built": {
+      "value": 2007,
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "high"
+    },
+    "length_m": {
+      "value": 140.42,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9371402",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "medium",
+      "note": "Shiptrail AIS shows 141 m (rounded)."
+    },
+    "beam_m": {
+      "value": 22.8,
+      "source": "VesselFinder",
+      "source_url": "https://www.vesselfinder.com/vessels/details/9371402",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "medium",
+      "note": "Shiptrail AIS broadcast shows 20 m, probably a rough crew entry."
+    },
+    "gross_tonnage": {
+      "value": 10965,
+      "source": "Shiptrail; VesselFinder",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "high"
+    },
+    "builder": {
+      "value": "Naval Gijón",
+      "source": "Shiptrail",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "medium"
+    },
+    "callsign": {
+      "value": "5BES4",
+      "source": "Shiptrail (AIS)",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "medium"
+    },
+    "former_names": {
+      "value": [
+        "Tongan"
+      ],
+      "source": "Shiptrail; Wikimedia Commons IMO category",
+      "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
+      "retrieved_at": "2026-12-29T17:05:00+01:00",
+      "confidence": "medium"
+    }
+  },
+  "photo": {
+    "file": "data/photos/9371402.jpg",
+    "title": "Navire conteneur CONTSHIP IVY à Casablanca.jpg",
+    "author": "Farid mernissi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_name": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_CONTSHIP_IVY_%C3%A0_Casablanca.jpg",
+    "taken": "2022-05-14",
+    "width": 4160,
+    "height": 3120,
+    "retrieved_at": "2026-12-29T17:02:06+01:00"
+  },
+  "facts": [],
+  "research": {
+    "status": "partial",
+    "researched_at": "2026-12-29T17:05:00+01:00",
+    "missing": [
+      "teu"
+    ],
+    "notes": "Identified by Shiptrail (IMO 9371402, MMSI 212267000) and the Commons IMO category, VesselFinder agrees. TEU only given as about 900 by one weak source (ship-photos.de), so not recorded. Deadweight sources disagree (12,508 vs 11,261 t), so omitted."
+  }
+}
