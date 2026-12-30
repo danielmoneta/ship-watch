@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-19T22:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CINZIA A",
-        "OCEAN LEADER"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-19T22:45:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5767,6 +5755,17 @@
     },
     {
       "at": "2026-12-30T18:30:01+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [
+        "CMA CGM MONTE CRISTO"
+      ],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2026-12-30T18:45:01+01:00",
       "terminal_ok": true,
       "rows": 13,
       "berth": [
