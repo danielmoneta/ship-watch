@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T17:15:00+01:00",
+  "generated_at": "2026-12-30T17:30:00+01:00",
   "timezone": "Europe/Zagreb",
   "terminal": {
     "url": "https://webusercorner.ictsi.hr/?language=EN",
     "query_url": "https://webusercorner.ictsi.hr/?language=EN&from=20.12.2026&to=20.01.2027",
     "ok": true,
-    "fetched_at": "2026-12-30T17:15:00+01:00",
-    "last_attempt_at": "2026-12-30T17:15:00+01:00",
+    "fetched_at": "2026-12-30T17:30:00+01:00",
+    "last_attempt_at": "2026-12-30T17:30:00+01:00",
     "rows": 13,
     "error": null
   },
@@ -30,7 +30,7 @@
         "ais": {
           "source": "Wingo Marine",
           "source_url": "https://wingo-marine.com/port/rijeka-2263",
-          "checked_at": "2026-12-30T17:15:00+01:00",
+          "checked_at": "2026-12-30T17:30:00+01:00",
           "found": false
         },
         "trail": {
@@ -247,7 +247,7 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/contship-ivy-212267000",
-        "checked_at": "2026-12-30T17:15:00+01:00",
+        "checked_at": "2026-12-30T17:30:00+01:00",
         "found": true,
         "mmsi": "212267000",
         "distance_km": 1174,
@@ -468,26 +468,26 @@
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-30T17:15:00+01:00",
+        "checked_at": "2026-12-30T17:30:00+01:00",
         "found": false
       },
       "imo": "9961348",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
-        "fetched_at": "2026-12-30T16:30:00+01:00",
+        "fetched_at": "2026-12-30T17:30:00+01:00",
         "mmsi": "249087000",
         "imo": "9961348",
         "name": "CMA CGM SALAMANQUE",
-        "last_heard": "2026-12-30T15:29:32.000Z",
+        "last_heard": "2026-12-30T16:24:05.000Z",
         "position": {
-          "lat": 35.8077,
-          "lon": 14.59381,
-          "at": "2026-12-30T15:29:32.000Z",
-          "status": "Under way under engine power",
-          "speed_kn": 7.1
+          "lat": 35.82037,
+          "lon": 14.53578,
+          "at": "2026-12-30T16:24:05.000Z",
+          "status": "Moored",
+          "speed_kn": 0
         },
-        "quay_distance_km": 1057.78,
+        "quay_distance_km": 1056.33,
         "at_quay": false,
         "destination_raw": "MTMAR",
         "bound_for": {
@@ -496,16 +496,19 @@
           "country": "Malta"
         },
         "destination_eta": "2026-12-23T07:00:00.000Z",
-        "previous_port": {
-          "locode": "MTDIS",
-          "name": "Malta Freeport Distripark",
-          "country": "Malta",
-          "arrived_at": "2026-12-30T14:03:04.000Z",
-          "departed_at": "2026-12-30T14:35:36.000Z",
-          "url": "https://shiptrail.io/port/mtdis-malta-freeport-distripark"
+        "previous_port": null,
+        "still_in_port": {
+          "locode": "MTMLA",
+          "name": "Valletta"
         },
-        "still_in_port": null,
         "recent_calls": [
+          {
+            "locode": "MTMLA",
+            "name": "Valletta",
+            "country": "Malta",
+            "arrived_at": "2026-12-30T16:07:22.000Z",
+            "departed_at": null
+          },
           {
             "locode": "MTDIS",
             "name": "Malta Freeport Distripark",
@@ -540,30 +543,8 @@
             "country": "Türkiye",
             "arrived_at": "2026-12-17T11:54:07.362Z",
             "departed_at": "2026-12-17T12:56:25.562Z"
-          },
-          {
-            "locode": "TRYAL",
-            "name": "Yalova",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-16T19:15:26.225Z",
-            "departed_at": "2026-12-17T08:25:02.000Z"
           }
         ]
-      },
-      "voyage": {
-        "previous_port": {
-          "name": "Malta Freeport Distripark",
-          "locode": "MTDIS",
-          "country": "Malta",
-          "arrived_at": "2026-12-30T15:03:04+01:00",
-          "departed_at": "2026-12-30T15:35:36+01:00",
-          "kind": "actual",
-          "source": "Shiptrail (AIS port-call history)",
-          "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
-          "retrieved_at": "2026-12-30T16:30:00+01:00",
-          "auto": true,
-          "confidence": "medium"
-        }
       },
       "profile": {
         "imo": "9961348",
@@ -1251,8 +1232,8 @@
       "name": "Wingo Marine",
       "url": "https://wingo-marine.com/port/rijeka-2263",
       "ok": true,
-      "fetched_at": "2026-12-30T17:15:00+01:00",
-      "last_attempt_at": "2026-12-30T17:15:00+01:00",
+      "fetched_at": "2026-12-30T17:30:00+01:00",
+      "last_attempt_at": "2026-12-30T17:30:00+01:00",
       "error": null,
       "summary": "40 vessels reported within 15 km in the last 24 hours",
       "vessels_listed": 31
@@ -1261,8 +1242,8 @@
       "name": "AIS-catcher",
       "url": "https://www.aiscatcher.org/place/6398/brajdica-container-terminal",
       "ok": true,
-      "fetched_at": "2026-12-30T17:15:00+01:00",
-      "last_attempt_at": "2026-12-30T17:15:00+01:00",
+      "fetched_at": "2026-12-30T17:30:00+01:00",
+      "last_attempt_at": "2026-12-30T17:30:00+01:00",
       "error": null,
       "receiving_stations": 0,
       "vessels_inside": 0,
@@ -1273,8 +1254,8 @@
       "name": "Shiptrail",
       "url": "https://shiptrail.io/",
       "ok": true,
-      "fetched_at": "2026-12-30T17:15:00+01:00",
-      "last_attempt_at": "2026-12-30T17:15:00+01:00",
+      "fetched_at": "2026-12-30T17:30:00+01:00",
+      "last_attempt_at": "2026-12-30T17:30:00+01:00",
       "error": null,
       "note": "AIS-derived port calls and positions. Data: Shiptrail, shiptrail.io"
     }
@@ -1358,6 +1339,6 @@
   "stale_after_hours": 3,
   "research_pending": [],
   "research_needed": [],
-  "next_check_at": "2026-12-30T18:15:00+01:00",
+  "next_check_at": "2026-12-30T18:30:00+01:00",
   "stale_grace_minutes": 100
 }
