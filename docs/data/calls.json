@@ -13,7 +13,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -106,7 +106,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -213,7 +213,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -322,7 +322,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -430,7 +430,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -540,7 +540,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -648,7 +648,7 @@
       "atd": "2026-12-28T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -748,7 +748,7 @@
       "atd": "2026-12-29T15:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
@@ -856,13 +856,13 @@
       "atd": null,
       "phase": "at_berth",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-30T15:15:00+01:00",
+        "checked_at": "2026-12-30T15:30:01+01:00",
         "found": false
       },
       "trail": {
@@ -953,12 +953,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/contship-ivy-212267000",
-        "checked_at": "2026-12-30T15:15:00+01:00",
+        "checked_at": "2026-12-30T15:30:01+01:00",
         "found": true,
         "mmsi": "212267000",
         "distance_km": 1151,
@@ -1077,31 +1077,31 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-30T15:15:00+01:00",
+        "checked_at": "2026-12-30T15:30:01+01:00",
         "found": false
       },
       "imo": "9961348",
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
-        "fetched_at": "2026-12-30T14:30:00+01:00",
+        "fetched_at": "2026-12-30T15:30:01+01:00",
         "mmsi": "249087000",
         "imo": "9961348",
         "name": "CMA CGM SALAMANQUE",
-        "last_heard": "2026-12-30T13:29:04.000Z",
+        "last_heard": "2026-12-30T14:27:53.000Z",
         "position": {
-          "lat": 35.78004,
-          "lon": 14.71936,
-          "at": "2026-12-30T13:29:04.000Z",
+          "lat": 35.80315,
+          "lon": 14.70094,
+          "at": "2026-12-30T14:27:53.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 10.1
+          "speed_kn": 0.4
         },
-        "quay_distance_km": 1061.03,
+        "quay_distance_km": 1058.43,
         "at_quay": false,
         "destination_raw": "MTMAR",
         "bound_for": {
@@ -1110,15 +1110,15 @@
           "country": "Malta"
         },
         "destination_eta": "2026-12-23T07:00:00.000Z",
-        "previous_port": {
-          "locode": "TRYPO",
-          "name": "Yilport",
-          "country": "Türkiye",
-          "arrived_at": "2026-12-18T16:25:59.000Z",
-          "departed_at": "2026-12-19T05:10:55.000Z",
-          "url": "https://shiptrail.io/port/trypo-yilport"
-        },
+        "previous_port": null,
         "recent_calls": [
+          {
+            "locode": "MTDIS",
+            "name": "Malta Freeport Distripark",
+            "country": "Malta",
+            "arrived_at": "2026-12-30T14:03:04.000Z",
+            "departed_at": null
+          },
           {
             "locode": "TRYPO",
             "name": "Yilport",
@@ -1153,13 +1153,6 @@
             "country": "Türkiye",
             "arrived_at": "2026-12-16T19:15:26.225Z",
             "departed_at": "2026-12-17T08:25:02.000Z"
-          },
-          {
-            "locode": "TRYAL",
-            "name": "Yalova",
-            "country": "Türkiye",
-            "arrived_at": "2026-11-17T01:45:10.000Z",
-            "departed_at": "2026-11-17T11:25:21.000Z"
           }
         ],
         "particulars": {
@@ -1172,7 +1165,10 @@
           "description": "container ship",
           "yardNumber": "4221"
         },
-        "still_in_port": null
+        "still_in_port": {
+          "locode": "MTDIS",
+          "name": "Malta Freeport Distripark"
+        }
       }
     },
     "MSC CAITLIN II|AH651A": {
@@ -1188,7 +1184,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-30T09:30:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true,
       "imo": "9169043"
     },
@@ -1205,7 +1201,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T18:45:00+01:00",
-      "last_seen": "2026-12-30T15:15:00+01:00",
+      "last_seen": "2026-12-30T15:30:01+01:00",
       "listed": true
     },
     "CINZIA A|BMS0R0E19": {
