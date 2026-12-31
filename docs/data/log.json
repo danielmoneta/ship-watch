@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-20T18:15:00+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CINZIA A",
-        "OCEAN LEADER"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-20T19:15:01+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5745,6 +5733,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2026-12-31T02:45:01+01:00",
+      "terminal_ok": true,
+      "rows": 13,
+      "berth": [],
+      "events": 1,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7496,6 +7493,14 @@
       "name": "CMA CGM MONTE CRISTO",
       "at": "2026-12-31T03:30:00+01:00",
       "observed": "2026-12-31T01:45:01+01:00"
+    },
+    {
+      "type": "status_changed",
+      "call_id": "CMA CGM MONTE CRISTO|PHX090E19",
+      "name": "CMA CGM MONTE CRISTO",
+      "from": "UNDER OPS",
+      "to": "COMPLETE",
+      "observed": "2026-12-31T02:45:01+01:00"
     }
   ]
 }
