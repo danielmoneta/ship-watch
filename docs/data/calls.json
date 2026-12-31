@@ -13,7 +13,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -106,7 +106,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -213,7 +213,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -322,7 +322,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -430,7 +430,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -540,7 +540,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -648,7 +648,7 @@
       "atd": "2026-12-28T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -748,7 +748,7 @@
       "atd": "2026-12-29T15:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
@@ -856,7 +856,7 @@
       "atd": "2026-12-31T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
@@ -953,15 +953,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/contship-ivy-212267000",
-        "checked_at": "2026-12-31T15:30:00+01:00",
+        "checked_at": "2026-12-31T16:15:00+01:00",
         "found": true,
         "mmsi": "212267000",
-        "distance_km": 923,
+        "distance_km": 907,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -976,7 +976,7 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/212267000-contship-ivy",
-        "fetched_at": "2026-12-31T15:15:01+01:00",
+        "fetched_at": "2026-12-31T16:15:00+01:00",
         "mmsi": "212267000",
         "imo": "9371402",
         "name": "CONTSHIP IVY",
@@ -1077,12 +1077,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-31T15:30:00+01:00",
+        "checked_at": "2026-12-31T16:15:00+01:00",
         "found": false
       },
       "imo": "9961348",
@@ -1188,7 +1188,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-30T09:30:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true,
       "imo": "9169043"
     },
@@ -1205,7 +1205,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T18:45:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true
     },
     "CMA CGM FORT STE MARIE|BMS190E19": {
@@ -1221,7 +1221,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-31T12:15:00+01:00",
-      "last_seen": "2026-12-31T15:30:00+01:00",
+      "last_seen": "2026-12-31T16:15:00+01:00",
       "listed": true
     },
     "CINZIA A|BMS0R0E19": {
