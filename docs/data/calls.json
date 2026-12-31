@@ -1,205 +1,5 @@
 {
   "calls": {
-    "CMA CGM OSIRIS|PHX070E19": {
-      "call_id": "CMA CGM OSIRIS|PHX070E19",
-      "name": "CMA CGM OSIRIS",
-      "shipper": "CMA",
-      "voyage_in": "PHX070E19",
-      "voyage_out": "PHX070E19",
-      "status": "DEPARTED",
-      "eta": "2026-12-21T03:00:00+01:00",
-      "etd": "2026-12-22T22:30:00+01:00",
-      "ata": "2026-12-21T07:50:00+01:00",
-      "atd": "2026-12-22T20:30:00+01:00",
-      "phase": "departed",
-      "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
-      "listed": true,
-      "imo": "9882504",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-22T19:15:00+01:00",
-        "found": false
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/229592000-cma-cgm-osiris",
-        "fetched_at": "2026-12-22T19:15:00+01:00",
-        "mmsi": "229592000",
-        "imo": "9882504",
-        "name": "CMA CGM OSIRIS",
-        "last_heard": "2026-12-22T18:09:41.000Z",
-        "position": {
-          "lat": 45.31925,
-          "lon": 14.4555,
-          "at": "2026-12-22T18:09:41.000Z",
-          "status": "Moored",
-          "speed_kn": 0
-        },
-        "quay_distance_km": 0.11,
-        "at_quay": true,
-        "destination_raw": "ITTRS",
-        "bound_for": {
-          "locode": "ITTRS",
-          "name": "Trieste",
-          "country": "Italy"
-        },
-        "destination_eta": "2026-12-19T15:00:00.000Z",
-        "previous_port": {
-          "locode": "SGSIN",
-          "name": "Singapore",
-          "country": "Singapore",
-          "arrived_at": "2026-11-20T07:35:00.000Z",
-          "departed_at": "2026-11-20T23:46:10.000Z",
-          "url": "https://shiptrail.io/port/sgsin-singapore"
-        },
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-21T06:05:17.000Z",
-            "departed_at": null
-          },
-          {
-            "locode": "HROPA",
-            "name": "Opatija",
-            "country": "Croatia",
-            "arrived_at": "2026-12-20T20:32:04.000Z",
-            "departed_at": "2026-12-21T04:59:26.000Z"
-          },
-          {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia",
-            "arrived_at": "2026-12-19T14:51:09.000Z",
-            "departed_at": "2026-12-20T18:57:20.000Z"
-          },
-          {
-            "locode": "SGSIN",
-            "name": "Singapore",
-            "country": "Singapore",
-            "arrived_at": "2026-11-20T07:35:00.000Z",
-            "departed_at": "2026-11-20T23:46:10.000Z"
-          }
-        ],
-        "particulars": {
-          "grossTonnage": 154995,
-          "netTonnage": 72841,
-          "deadweight": 156199,
-          "service": "Public Freight"
-        },
-        "still_in_port": null
-      }
-    },
-    "OCEAN LEADER|17": {
-      "call_id": "OCEAN LEADER|17",
-      "name": "OCEAN LEADER",
-      "shipper": "SOC",
-      "voyage_in": "17",
-      "voyage_out": "17",
-      "status": "DEPARTED",
-      "eta": "2026-12-21T06:30:00+01:00",
-      "etd": "2026-12-21T14:30:00+01:00",
-      "ata": "2026-12-21T10:30:00+01:00",
-      "atd": "2026-12-21T15:30:00+01:00",
-      "phase": "departed",
-      "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
-      "listed": true,
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-21T14:30:00+01:00",
-        "found": false
-      },
-      "imo": "9647344",
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
-        "fetched_at": "2026-12-21T14:15:00+01:00",
-        "mmsi": "671591100",
-        "imo": "9647344",
-        "name": "OCEAN LEADER",
-        "last_heard": "2026-12-21T12:01:13.000Z",
-        "position": {
-          "lat": 45.32032,
-          "lon": 14.45073,
-          "at": "2026-12-21T12:01:13.000Z",
-          "status": "Moored",
-          "speed_kn": 0
-        },
-        "quay_distance_km": 0.3,
-        "at_quay": true,
-        "destination_raw": "HR RJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-17T22:00:00.000Z",
-        "previous_port": {
-          "locode": "MEBAR",
-          "name": "Bar",
-          "country": "Montenegro",
-          "arrived_at": "2026-12-16T16:59:28.220Z",
-          "departed_at": "2026-12-17T14:06:58.414Z",
-          "url": "https://shiptrail.io/port/mebar-bar"
-        },
-        "recent_calls": [
-          {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia",
-            "arrived_at": "2026-12-21T09:27:22.000Z",
-            "departed_at": null
-          },
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-19T04:31:18.000Z",
-            "departed_at": "2026-12-21T08:03:05.000Z"
-          },
-          {
-            "locode": "MEBAR",
-            "name": "Bar",
-            "country": "Montenegro",
-            "arrived_at": "2026-12-16T16:59:28.220Z",
-            "departed_at": "2026-12-17T14:06:58.414Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-14T03:33:36.844Z",
-            "departed_at": "2026-12-14T14:28:49.677Z"
-          },
-          {
-            "locode": "SIKOP",
-            "name": "Koper",
-            "country": "Slovenia",
-            "arrived_at": "2026-12-12T23:00:05.290Z",
-            "departed_at": "2026-12-14T02:39:05.611Z"
-          },
-          {
-            "locode": "TRAMR",
-            "name": "Ambarli",
-            "country": "Türkiye",
-            "arrived_at": "2026-12-04T22:46:47.000Z",
-            "departed_at": "2026-12-06T12:59:54.000Z"
-          }
-        ],
-        "particulars": {
-          "built": "2011",
-          "grossTonnage": 3745,
-          "registry": "Jamaica",
-          "description": "cargo ship"
-        },
-        "still_in_port": null
-      }
-    },
     "SC MEDFORD|155W": {
       "call_id": "SC MEDFORD|155W",
       "name": "SC MEDFORD",
@@ -213,7 +13,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -322,7 +122,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -430,7 +230,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -540,7 +340,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -648,7 +448,7 @@
       "atd": "2026-12-28T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -748,7 +548,7 @@
       "atd": "2026-12-29T15:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
@@ -856,7 +656,7 @@
       "atd": "2026-12-31T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
@@ -953,15 +753,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/contship-ivy-212267000",
-        "checked_at": "2026-12-31T23:30:00+01:00",
+        "checked_at": "2027-01-01T00:00:00+01:00",
         "found": true,
         "mmsi": "212267000",
-        "distance_km": 752,
+        "distance_km": 738,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1077,15 +877,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-salamanque-249087000",
-        "checked_at": "2026-12-31T23:30:00+01:00",
+        "checked_at": "2027-01-01T00:00:00+01:00",
         "found": true,
         "mmsi": "249087000",
-        "distance_km": 891,
+        "distance_km": 878,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1199,7 +999,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-30T09:30:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true,
       "imo": "9169043"
     },
@@ -1216,7 +1016,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T18:45:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true
     },
     "CMA CGM FORT STE MARIE|BMS190E19": {
@@ -1232,8 +1032,208 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-31T12:15:00+01:00",
-      "last_seen": "2026-12-31T23:30:00+01:00",
+      "last_seen": "2027-01-01T00:00:00+01:00",
       "listed": true
+    },
+    "CMA CGM OSIRIS|PHX070E19": {
+      "call_id": "CMA CGM OSIRIS|PHX070E19",
+      "name": "CMA CGM OSIRIS",
+      "shipper": "CMA",
+      "voyage_in": "PHX070E19",
+      "voyage_out": "PHX070E19",
+      "status": "DEPARTED",
+      "eta": "2026-12-21T03:00:00+01:00",
+      "etd": "2026-12-22T22:30:00+01:00",
+      "ata": "2026-12-21T07:50:00+01:00",
+      "atd": "2026-12-22T20:30:00+01:00",
+      "phase": "departed",
+      "first_seen": "2026-12-14T12:45:01+01:00",
+      "last_seen": "2026-12-31T23:30:00+01:00",
+      "listed": false,
+      "imo": "9882504",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-22T19:15:00+01:00",
+        "found": false
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/229592000-cma-cgm-osiris",
+        "fetched_at": "2026-12-22T19:15:00+01:00",
+        "mmsi": "229592000",
+        "imo": "9882504",
+        "name": "CMA CGM OSIRIS",
+        "last_heard": "2026-12-22T18:09:41.000Z",
+        "position": {
+          "lat": 45.31925,
+          "lon": 14.4555,
+          "at": "2026-12-22T18:09:41.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 0.11,
+        "at_quay": true,
+        "destination_raw": "ITTRS",
+        "bound_for": {
+          "locode": "ITTRS",
+          "name": "Trieste",
+          "country": "Italy"
+        },
+        "destination_eta": "2026-12-19T15:00:00.000Z",
+        "previous_port": {
+          "locode": "SGSIN",
+          "name": "Singapore",
+          "country": "Singapore",
+          "arrived_at": "2026-11-20T07:35:00.000Z",
+          "departed_at": "2026-11-20T23:46:10.000Z",
+          "url": "https://shiptrail.io/port/sgsin-singapore"
+        },
+        "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-21T06:05:17.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "HROPA",
+            "name": "Opatija",
+            "country": "Croatia",
+            "arrived_at": "2026-12-20T20:32:04.000Z",
+            "departed_at": "2026-12-21T04:59:26.000Z"
+          },
+          {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia",
+            "arrived_at": "2026-12-19T14:51:09.000Z",
+            "departed_at": "2026-12-20T18:57:20.000Z"
+          },
+          {
+            "locode": "SGSIN",
+            "name": "Singapore",
+            "country": "Singapore",
+            "arrived_at": "2026-11-20T07:35:00.000Z",
+            "departed_at": "2026-11-20T23:46:10.000Z"
+          }
+        ],
+        "particulars": {
+          "grossTonnage": 154995,
+          "netTonnage": 72841,
+          "deadweight": 156199,
+          "service": "Public Freight"
+        },
+        "still_in_port": null
+      }
+    },
+    "OCEAN LEADER|17": {
+      "call_id": "OCEAN LEADER|17",
+      "name": "OCEAN LEADER",
+      "shipper": "SOC",
+      "voyage_in": "17",
+      "voyage_out": "17",
+      "status": "DEPARTED",
+      "eta": "2026-12-21T06:30:00+01:00",
+      "etd": "2026-12-21T14:30:00+01:00",
+      "ata": "2026-12-21T10:30:00+01:00",
+      "atd": "2026-12-21T15:30:00+01:00",
+      "phase": "departed",
+      "first_seen": "2026-12-16T08:30:01+01:00",
+      "last_seen": "2026-12-31T23:30:00+01:00",
+      "listed": false,
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-21T14:30:00+01:00",
+        "found": false
+      },
+      "imo": "9647344",
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/671591100-ocean-leader",
+        "fetched_at": "2026-12-21T14:15:00+01:00",
+        "mmsi": "671591100",
+        "imo": "9647344",
+        "name": "OCEAN LEADER",
+        "last_heard": "2026-12-21T12:01:13.000Z",
+        "position": {
+          "lat": 45.32032,
+          "lon": 14.45073,
+          "at": "2026-12-21T12:01:13.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 0.3,
+        "at_quay": true,
+        "destination_raw": "HR RJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-17T22:00:00.000Z",
+        "previous_port": {
+          "locode": "MEBAR",
+          "name": "Bar",
+          "country": "Montenegro",
+          "arrived_at": "2026-12-16T16:59:28.220Z",
+          "departed_at": "2026-12-17T14:06:58.414Z",
+          "url": "https://shiptrail.io/port/mebar-bar"
+        },
+        "recent_calls": [
+          {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia",
+            "arrived_at": "2026-12-21T09:27:22.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-19T04:31:18.000Z",
+            "departed_at": "2026-12-21T08:03:05.000Z"
+          },
+          {
+            "locode": "MEBAR",
+            "name": "Bar",
+            "country": "Montenegro",
+            "arrived_at": "2026-12-16T16:59:28.220Z",
+            "departed_at": "2026-12-17T14:06:58.414Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-14T03:33:36.844Z",
+            "departed_at": "2026-12-14T14:28:49.677Z"
+          },
+          {
+            "locode": "SIKOP",
+            "name": "Koper",
+            "country": "Slovenia",
+            "arrived_at": "2026-12-12T23:00:05.290Z",
+            "departed_at": "2026-12-14T02:39:05.611Z"
+          },
+          {
+            "locode": "TRAMR",
+            "name": "Ambarli",
+            "country": "Türkiye",
+            "arrived_at": "2026-12-04T22:46:47.000Z",
+            "departed_at": "2026-12-06T12:59:54.000Z"
+          }
+        ],
+        "particulars": {
+          "built": "2011",
+          "grossTonnage": 3745,
+          "registry": "Jamaica",
+          "description": "cargo ship"
+        },
+        "still_in_port": null
+      }
     },
     "CINZIA A|BMS0R0E19": {
       "call_id": "CINZIA A|BMS0R0E19",
