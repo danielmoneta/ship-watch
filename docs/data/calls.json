@@ -13,7 +13,7 @@
       "atd": "2026-12-22T20:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T12:45:01+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "9882504",
       "ais": {
@@ -106,7 +106,7 @@
       "atd": "2026-12-21T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-16T08:30:01+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -213,7 +213,7 @@
       "atd": "2026-12-23T12:45:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "9275103",
       "ais": {
@@ -322,7 +322,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -430,7 +430,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -540,7 +540,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -648,7 +648,7 @@
       "atd": "2026-12-28T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -748,7 +748,7 @@
       "atd": "2026-12-29T15:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
@@ -856,7 +856,7 @@
       "atd": "2026-12-31T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
@@ -953,12 +953,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/contship-ivy-212267000",
-        "checked_at": "2026-12-31T19:15:00+01:00",
+        "checked_at": "2026-12-31T19:30:00+01:00",
         "found": true,
         "mmsi": "212267000",
         "distance_km": 834,
@@ -1077,15 +1077,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-salamanque-249087000",
-        "checked_at": "2026-12-31T19:15:00+01:00",
+        "checked_at": "2026-12-31T19:30:00+01:00",
         "found": true,
         "mmsi": "249087000",
-        "distance_km": 954,
+        "distance_km": 961,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -1100,27 +1100,27 @@
       "trail": {
         "source": "Shiptrail",
         "source_url": "https://shiptrail.io/vessel/249087000-cma-cgm-salamanque",
-        "fetched_at": "2026-12-31T18:30:00+01:00",
+        "fetched_at": "2026-12-31T19:30:00+01:00",
         "mmsi": "249087000",
         "imo": "9961348",
         "name": "CMA CGM SALAMANQUE",
-        "last_heard": "2026-12-31T17:29:13.000Z",
+        "last_heard": "2026-12-31T18:29:53.000Z",
         "position": {
-          "lat": 36.70045,
-          "lon": 15.74767,
-          "at": "2026-12-31T17:29:13.000Z",
+          "lat": 36.87321,
+          "lon": 15.91617,
+          "at": "2026-12-31T18:29:53.000Z",
           "status": "Under way under engine power",
-          "speed_kn": 13
+          "speed_kn": 13.2
         },
-        "quay_distance_km": 964.53,
+        "quay_distance_km": 947.15,
         "at_quay": false,
-        "destination_raw": "MTMAR",
+        "destination_raw": "HRRJK",
         "bound_for": {
-          "locode": "MTMAR",
-          "name": "Marsaxlokk",
-          "country": "Malta"
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
         },
-        "destination_eta": "2026-12-23T07:00:00.000Z",
+        "destination_eta": "2027-01-02T21:00:00.000Z",
         "previous_port": {
           "locode": "MTMLA",
           "name": "Valletta",
@@ -1199,7 +1199,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-30T09:30:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true,
       "imo": "9169043"
     },
@@ -1216,7 +1216,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T18:45:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true
     },
     "CMA CGM FORT STE MARIE|BMS190E19": {
@@ -1232,7 +1232,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-31T12:15:00+01:00",
-      "last_seen": "2026-12-31T19:15:00+01:00",
+      "last_seen": "2026-12-31T19:30:00+01:00",
       "listed": true
     },
     "CINZIA A|BMS0R0E19": {
