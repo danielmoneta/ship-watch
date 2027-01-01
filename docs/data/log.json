@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-21T21:30:01+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "CMA CGM OSIRIS"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-21T22:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5538,6 +5527,15 @@
     },
     {
       "at": "2027-01-01T04:30:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2027-01-01T05:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
       "berth": [],
