@@ -1,114 +1,5 @@
 {
   "calls": {
-    "SC MEDFORD|155W": {
-      "call_id": "SC MEDFORD|155W",
-      "name": "SC MEDFORD",
-      "shipper": "COS",
-      "voyage_in": "155W",
-      "voyage_out": "155E",
-      "status": "DEPARTED",
-      "eta": "2026-12-22T22:30:00+01:00",
-      "etd": "2026-12-23T14:30:00+01:00",
-      "ata": "2026-12-22T22:10:00+01:00",
-      "atd": "2026-12-23T12:45:00+01:00",
-      "phase": "departed",
-      "first_seen": "2026-12-14T19:45:01+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
-      "listed": true,
-      "imo": "9275103",
-      "ais": {
-        "source": "Wingo Marine",
-        "source_url": "https://wingo-marine.com/port/rijeka-2263",
-        "checked_at": "2026-12-23T11:15:01+01:00",
-        "found": false
-      },
-      "trail": {
-        "source": "Shiptrail",
-        "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
-        "fetched_at": "2026-12-23T11:15:01+01:00",
-        "mmsi": "636020667",
-        "imo": "9275103",
-        "name": "SC MEDFORD",
-        "last_heard": "2026-12-23T10:04:11.000Z",
-        "position": {
-          "lat": 45.31982,
-          "lon": 14.45334,
-          "at": "2026-12-23T10:04:11.000Z",
-          "status": "Moored",
-          "speed_kn": 0
-        },
-        "quay_distance_km": 0.09,
-        "at_quay": true,
-        "destination_raw": "HRRJK",
-        "bound_for": {
-          "locode": "HRRJK",
-          "name": "Rijeka",
-          "country": "Croatia"
-        },
-        "destination_eta": "2026-12-20T14:00:00.000Z",
-        "previous_port": {
-          "locode": "GRPIR",
-          "name": "Piraeus",
-          "country": "Greece",
-          "arrived_at": "2026-12-15T22:03:03.000Z",
-          "departed_at": "2026-12-17T05:02:18.377Z",
-          "url": "https://shiptrail.io/port/grpir-piraeus"
-        },
-        "recent_calls": [
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-22T20:47:08.000Z",
-            "departed_at": null
-          },
-          {
-            "locode": "HRRJK",
-            "name": "Rijeka",
-            "country": "Croatia",
-            "arrived_at": "2026-12-20T12:32:08.000Z",
-            "departed_at": "2026-12-22T19:33:08.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-12-15T22:03:03.000Z",
-            "departed_at": "2026-12-17T05:02:18.377Z"
-          },
-          {
-            "locode": "HRKOS",
-            "name": "Kostrena",
-            "country": "Croatia",
-            "arrived_at": "2026-12-12T04:40:54.000Z",
-            "departed_at": "2026-12-13T01:49:15.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-12-08T02:35:49.000Z",
-            "departed_at": "2026-12-09T05:05:21.000Z"
-          },
-          {
-            "locode": "GRPIR",
-            "name": "Piraeus",
-            "country": "Greece",
-            "arrived_at": "2026-12-08T00:45:08.491Z",
-            "departed_at": "2026-12-08T02:01:59.000Z"
-          }
-        ],
-        "particulars": {
-          "built": "2004",
-          "grossTonnage": 14308,
-          "builder": "Rolandwerft",
-          "registry": "Madeira",
-          "portOfRegistry": "Madeira",
-          "yardNumber": "216"
-        },
-        "still_in_port": null
-      }
-    },
     "MSC VICTORIA|QX649E": {
       "call_id": "MSC VICTORIA|QX649E",
       "name": "MSC VICTORIA",
@@ -122,7 +13,7 @@
       "atd": "2026-12-24T12:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T16:00:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "imo": "9932907",
       "ais": {
@@ -230,7 +121,7 @@
       "atd": "2026-12-27T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -340,7 +231,7 @@
       "atd": "2026-12-27T11:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T14:15:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "imo": "9298129",
       "ais": {
@@ -448,7 +339,7 @@
       "atd": "2026-12-28T15:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
@@ -548,7 +439,7 @@
       "atd": "2026-12-29T15:00:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-22T13:15:01+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "imo": "9415296",
       "ais": {
@@ -656,7 +547,7 @@
       "atd": "2026-12-31T03:30:00+01:00",
       "phase": "departed",
       "first_seen": "2026-12-14T13:15:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "imo": "1021051",
       "ais": {
@@ -753,12 +644,12 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/contship-ivy-212267000",
-        "checked_at": "2027-01-01T23:45:00+01:00",
+        "checked_at": "2027-01-02T00:00:00+01:00",
         "found": true,
         "mmsi": "212267000",
         "distance_km": 255,
@@ -877,15 +768,15 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T08:15:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "ais": {
         "source": "Wingo Marine",
         "source_url": "https://wingo-marine.com/ship/cma-cgm-salamanque-249087000",
-        "checked_at": "2027-01-01T23:45:00+01:00",
+        "checked_at": "2027-01-02T00:00:00+01:00",
         "found": true,
         "mmsi": "249087000",
-        "distance_km": 468,
+        "distance_km": 487,
         "nav": "Underway",
         "destination_raw": "HRRJK",
         "destination": {
@@ -999,7 +890,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-30T09:30:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true,
       "imo": "9169043"
     },
@@ -1016,7 +907,7 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-29T18:45:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true
     },
     "CMA CGM FORT STE MARIE|BMS190E19": {
@@ -1032,8 +923,117 @@
       "atd": null,
       "phase": "expected",
       "first_seen": "2026-12-31T12:15:00+01:00",
-      "last_seen": "2027-01-01T23:45:00+01:00",
+      "last_seen": "2027-01-02T00:00:00+01:00",
       "listed": true
+    },
+    "SC MEDFORD|155W": {
+      "call_id": "SC MEDFORD|155W",
+      "name": "SC MEDFORD",
+      "shipper": "COS",
+      "voyage_in": "155W",
+      "voyage_out": "155E",
+      "status": "DEPARTED",
+      "eta": "2026-12-22T22:30:00+01:00",
+      "etd": "2026-12-23T14:30:00+01:00",
+      "ata": "2026-12-22T22:10:00+01:00",
+      "atd": "2026-12-23T12:45:00+01:00",
+      "phase": "departed",
+      "first_seen": "2026-12-14T19:45:01+01:00",
+      "last_seen": "2027-01-01T23:45:00+01:00",
+      "listed": false,
+      "imo": "9275103",
+      "ais": {
+        "source": "Wingo Marine",
+        "source_url": "https://wingo-marine.com/port/rijeka-2263",
+        "checked_at": "2026-12-23T11:15:01+01:00",
+        "found": false
+      },
+      "trail": {
+        "source": "Shiptrail",
+        "source_url": "https://shiptrail.io/vessel/636020667-sc-medford",
+        "fetched_at": "2026-12-23T11:15:01+01:00",
+        "mmsi": "636020667",
+        "imo": "9275103",
+        "name": "SC MEDFORD",
+        "last_heard": "2026-12-23T10:04:11.000Z",
+        "position": {
+          "lat": 45.31982,
+          "lon": 14.45334,
+          "at": "2026-12-23T10:04:11.000Z",
+          "status": "Moored",
+          "speed_kn": 0
+        },
+        "quay_distance_km": 0.09,
+        "at_quay": true,
+        "destination_raw": "HRRJK",
+        "bound_for": {
+          "locode": "HRRJK",
+          "name": "Rijeka",
+          "country": "Croatia"
+        },
+        "destination_eta": "2026-12-20T14:00:00.000Z",
+        "previous_port": {
+          "locode": "GRPIR",
+          "name": "Piraeus",
+          "country": "Greece",
+          "arrived_at": "2026-12-15T22:03:03.000Z",
+          "departed_at": "2026-12-17T05:02:18.377Z",
+          "url": "https://shiptrail.io/port/grpir-piraeus"
+        },
+        "recent_calls": [
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-22T20:47:08.000Z",
+            "departed_at": null
+          },
+          {
+            "locode": "HRRJK",
+            "name": "Rijeka",
+            "country": "Croatia",
+            "arrived_at": "2026-12-20T12:32:08.000Z",
+            "departed_at": "2026-12-22T19:33:08.000Z"
+          },
+          {
+            "locode": "GRPIR",
+            "name": "Piraeus",
+            "country": "Greece",
+            "arrived_at": "2026-12-15T22:03:03.000Z",
+            "departed_at": "2026-12-17T05:02:18.377Z"
+          },
+          {
+            "locode": "HRKOS",
+            "name": "Kostrena",
+            "country": "Croatia",
+            "arrived_at": "2026-12-12T04:40:54.000Z",
+            "departed_at": "2026-12-13T01:49:15.000Z"
+          },
+          {
+            "locode": "GRPIR",
+            "name": "Piraeus",
+            "country": "Greece",
+            "arrived_at": "2026-12-08T02:35:49.000Z",
+            "departed_at": "2026-12-09T05:05:21.000Z"
+          },
+          {
+            "locode": "GRPIR",
+            "name": "Piraeus",
+            "country": "Greece",
+            "arrived_at": "2026-12-08T00:45:08.491Z",
+            "departed_at": "2026-12-08T02:01:59.000Z"
+          }
+        ],
+        "particulars": {
+          "built": "2004",
+          "grossTonnage": 14308,
+          "builder": "Rolandwerft",
+          "registry": "Madeira",
+          "portOfRegistry": "Madeira",
+          "yardNumber": "216"
+        },
+        "still_in_port": null
+      }
     },
     "CMA CGM OSIRIS|PHX070E19": {
       "call_id": "CMA CGM OSIRIS|PHX070E19",
