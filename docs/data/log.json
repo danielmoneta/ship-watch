@@ -1,20 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-22T22:00:00+01:00",
-      "terminal_ok": true,
-      "rows": 14,
-      "berth": [
-        "SC MEDFORD",
-        "GANDA"
-      ],
-      "events": 1,
-      "research_needed": [
-        "MSC MONICA CRISTINA"
-      ],
-      "errors": []
-    },
-    {
       "at": "2026-12-22T22:15:00+01:00",
       "terminal_ok": true,
       "rows": 14,
@@ -5451,6 +5437,15 @@
     },
     {
       "at": "2027-01-01T21:15:00+01:00",
+      "terminal_ok": true,
+      "rows": 12,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2027-01-01T21:45:00+01:00",
       "terminal_ok": true,
       "rows": 12,
       "berth": [],
