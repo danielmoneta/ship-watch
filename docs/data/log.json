@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-23T16:15:01+01:00",
-      "terminal_ok": true,
-      "rows": 13,
-      "berth": [
-        "MSC VICTORIA",
-        "GANDA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-23T16:30:00+01:00",
       "terminal_ok": true,
       "rows": 13,
@@ -5377,6 +5365,15 @@
       "events": 0,
       "research_needed": [],
       "errors": []
+    },
+    {
+      "at": "2027-01-02T10:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [],
+      "events": 5,
+      "research_needed": [],
+      "errors": []
     }
   ],
   "events": [
@@ -7167,6 +7164,46 @@
       "name": "CMA CGM FORT STE MARIE",
       "at": "2027-01-06T06:30:00+01:00",
       "observed": "2026-12-31T12:15:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CONTSHIP IVY|250W",
+      "name": "CONTSHIP IVY",
+      "from": "2027-01-02T14:30:00+01:00",
+      "to": "2027-01-03T22:30:00+01:00",
+      "observed": "2027-01-02T10:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM SALAMANQUE|BMS170E19",
+      "name": "CMA CGM SALAMANQUE",
+      "from": "2027-01-03T06:30:00+01:00",
+      "to": "2027-01-04T11:30:00+01:00",
+      "observed": "2027-01-02T10:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "MSC CAITLIN II|AH651A",
+      "name": "MSC CAITLIN II",
+      "from": "2027-01-03T14:30:00+01:00",
+      "to": "2027-01-04T22:30:00+01:00",
+      "observed": "2027-01-02T10:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM D'ARTAGNAN|PHX0D0E19",
+      "name": "CMA CGM D'ARTAGNAN",
+      "from": "2027-01-04T14:30:00+01:00",
+      "to": "2027-01-05T22:30:00+01:00",
+      "observed": "2027-01-02T10:45:00+01:00"
+    },
+    {
+      "type": "eta_changed",
+      "call_id": "CMA CGM FORT STE MARIE|BMS190E19",
+      "name": "CMA CGM FORT STE MARIE",
+      "from": "2027-01-06T06:30:00+01:00",
+      "to": "2027-01-07T14:30:00+01:00",
+      "observed": "2027-01-02T10:45:00+01:00"
     }
   ]
 }
