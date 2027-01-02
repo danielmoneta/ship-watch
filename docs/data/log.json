@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-24T00:15:01+01:00",
-      "terminal_ok": true,
-      "rows": 12,
-      "berth": [
-        "MSC VICTORIA",
-        "GANDA"
-      ],
-      "events": 0,
-      "research_needed": [],
-      "errors": []
-    },
-    {
       "at": "2026-12-24T01:15:00+01:00",
       "terminal_ok": true,
       "rows": 12,
@@ -5323,6 +5311,15 @@
     },
     {
       "at": "2027-01-02T17:45:00+01:00",
+      "terminal_ok": true,
+      "rows": 11,
+      "berth": [],
+      "events": 0,
+      "research_needed": [],
+      "errors": []
+    },
+    {
+      "at": "2027-01-02T18:15:00+01:00",
       "terminal_ok": true,
       "rows": 11,
       "berth": [],
